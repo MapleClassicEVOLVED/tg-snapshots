@@ -53,6 +53,38 @@
         "grain": 1.15,
         "gold": 1.00
       },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["aegean_scrub_olive", "aegean_karst_cypress"],
+          "temperate": ["aegean_olive_grove", "aegean_cypress_copse"],
+          "moist_lowland": ["aegean_riparian_willow", "aegean_ancient_cypress"]
+        },
+        "iron": {
+          "dry_highland": ["aegean_hematite_ridge", "aegean_red_ore_bluff"],
+          "temperate": ["aegean_hillside_iron", "aegean_weathered_mine"],
+          "moist_lowland": ["aegean_alluvial_iron", "aegean_creek_ore_dig"]
+        },
+        "stone": {
+          "dry_highland": ["aegean_pentelic_marble", "aegean_limestone_crag"],
+          "temperate": ["aegean_terraced_quarry", "aegean_chalk_ledge"],
+          "moist_lowland": ["aegean_river_cobble", "aegean_mossy_ashlar"]
+        },
+        "grain": {
+          "dry_highland": ["aegean_barley_terrace", "aegean_upland_emmer"],
+          "temperate": ["aegean_golden_wheat", "aegean_sunlit_grain"],
+          "moist_lowland": ["aegean_valley_wheat", "aegean_irrigated_grain"]
+        },
+        "gold": {
+          "dry_highland": ["aegean_quartz_vein", "aegean_sunlit_placer"],
+          "temperate": ["aegean_auric_outcrop", "aegean_imperial_vein"],
+          "moist_lowland": ["aegean_river_placer", "aegean_silt_gold"]
+        },
+        "wilds": {
+          "dry_highland": ["aegean_maquis_scrub", "aegean_limestone_heath"],
+          "temperate": ["aegean_sunlit_meadow", "aegean_thyme_grassland"],
+          "moist_lowland": ["aegean_riparian_meadow", "aegean_sedge_valley"]
+        }
+      },
       "weighted_scatter_props": [
         {
           "id": "aegean_olive_1",
@@ -198,6 +230,38 @@
         "grain": 0.80,
         "gold": 0.90
       },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["fjord_windswept_pine", "fjord_frost_larch"],
+          "temperate": ["fjord_spruce_stand", "fjord_dark_taiga"],
+          "moist_lowland": ["fjord_birch_hollow", "fjord_ancient_spruce"]
+        },
+        "iron": {
+          "dry_highland": ["fjord_basalt_iron", "fjord_crag_magnetite"],
+          "temperate": ["fjord_glacial_vein", "fjord_slate_mine"],
+          "moist_lowland": ["fjord_bog_iron", "fjord_thaw_ore_pit"]
+        },
+        "stone": {
+          "dry_highland": ["fjord_sheer_basalt", "fjord_granite_cliff"],
+          "temperate": ["fjord_rime_quarry", "fjord_grey_slab"],
+          "moist_lowland": ["fjord_shingle_quarry", "fjord_moss_basalt"]
+        },
+        "grain": {
+          "dry_highland": ["fjord_hardy_rye", "fjord_upland_oats"],
+          "temperate": ["fjord_barley_croft", "fjord_valley_rye"],
+          "moist_lowland": ["fjord_meltwater_barley", "fjord_clover_meadow"]
+        },
+        "gold": {
+          "dry_highland": ["fjord_runic_lode", "fjord_frost_quartz"],
+          "temperate": ["fjord_skald_vein", "fjord_glacier_gold"],
+          "moist_lowland": ["fjord_stream_placer", "fjord_gravel_gold"]
+        },
+        "wilds": {
+          "dry_highland": ["fjord_lichen_scree", "fjord_frost_heath"],
+          "temperate": ["fjord_slate_tundra", "fjord_moss_steppe"],
+          "moist_lowland": ["fjord_fen_grass", "fjord_thaw_meadow"]
+        }
+      },
       "weighted_scatter_props": [
         {
           "id": "fjord_spruce_cluster",
@@ -313,6 +377,38 @@
         "grain": 1.35,
         "gold": 1.15
       },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["nile_acacia_scrub", "nile_tamarisk_stand"],
+          "temperate": ["nile_date_palm_grove", "nile_sycamore_copse"],
+          "moist_lowland": ["nile_oasis_palm_canopy", "nile_river_papyrus_wood"]
+        },
+        "iron": {
+          "dry_highland": ["nile_red_sandstone_iron", "nile_nubian_ore"],
+          "temperate": ["nile_desert_slag_pit", "nile_ochre_vein"],
+          "moist_lowland": ["nile_silt_iron_seam", "nile_wadi_iron"]
+        },
+        "stone": {
+          "dry_highland": ["nile_aswan_granite", "nile_sandstone_bluff"],
+          "temperate": ["nile_limestone_quarry", "nile_obelisk_cut"],
+          "moist_lowland": ["nile_river_alabaster", "nile_mudstone_ledge"]
+        },
+        "grain": {
+          "dry_highland": ["nile_dune_millet", "nile_dry_barley"],
+          "temperate": ["nile_emmer_basin", "nile_canal_wheat"],
+          "moist_lowland": ["nile_black_silt_wheat", "nile_delta_harvest"]
+        },
+        "gold": {
+          "dry_highland": ["nile_nubian_gold_ridge", "nile_solar_quartz"],
+          "temperate": ["nile_pharaoh_vein", "nile_desert_lode"],
+          "moist_lowland": ["nile_alluvial_gold", "nile_wadi_placer"]
+        },
+        "wilds": {
+          "dry_highland": ["nile_sandstone_hammada", "nile_sun_dunes"],
+          "temperate": ["nile_savanna_scrub", "nile_dry_alluvium"],
+          "moist_lowland": ["nile_papyrus_marsh", "nile_lush_silt_plain"]
+        }
+      },
       "weighted_scatter_props": [
         {
           "id": "nile_date_palm",
@@ -427,6 +523,38 @@
         "stone": 1.10,
         "grain": 1.25,
         "gold": 1.05
+      },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["jade_karst_pine", "jade_mountain_cedar"],
+          "temperate": ["jade_emerald_bamboo", "jade_camphor_grove"],
+          "moist_lowland": ["jade_weeping_willow", "jade_ancient_bamboo"]
+        },
+        "iron": {
+          "dry_highland": ["jade_karst_iron", "jade_peak_ore_seam"],
+          "temperate": ["jade_terrace_iron", "jade_forge_pit"],
+          "moist_lowland": ["jade_river_iron_sand", "jade_valley_ore"]
+        },
+        "stone": {
+          "dry_highland": ["jade_karst_spire_stone", "jade_cliff_slate"],
+          "temperate": ["jade_emerald_quarry", "jade_stepped_stone"],
+          "moist_lowland": ["jade_mossy_riverstone", "jade_bridge_quarry"]
+        },
+        "grain": {
+          "dry_highland": ["jade_millet_terrace", "jade_tea_slope"],
+          "temperate": ["jade_stepped_rice_paddy", "jade_valley_grain"],
+          "moist_lowland": ["jade_flooded_rice_basin", "jade_lotus_paddy"]
+        },
+        "gold": {
+          "dry_highland": ["jade_dragon_vein", "jade_celestial_quartz"],
+          "temperate": ["jade_imperial_lode", "jade_ridge_gold"],
+          "moist_lowland": ["jade_sandbar_gold", "jade_river_placer"]
+        },
+        "wilds": {
+          "dry_highland": ["jade_misty_karst_grass", "jade_fern_slope"],
+          "temperate": ["jade_verdant_meadow", "jade_bamboo_clearing"],
+          "moist_lowland": ["jade_reed_wetland", "jade_river_meadow"]
+        }
       },
       "weighted_scatter_props": [
         {
