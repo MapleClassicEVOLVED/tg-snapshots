@@ -1,0 +1,1648 @@
+{
+  "generated_at_gmt": "Sat, 19 Dec 2026 13:07:16 GMT",
+  "counts": {
+    "immortals": 515,
+    "beasts": 49,
+    "outlaws": 48,
+    "skins": 32,
+    "extra_immortals": 4
+  },
+  "beasts": [
+    {
+      "id": "outlaw_aegean_corsair",
+      "name": "Aegean Corsair",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Roamer — Mediterranean sea-pirate prowling coastal coves.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_aegean_corsair.webp"
+    },
+    {
+      "id": "outlaw_aegean_outrider",
+      "name": "Aegean Outrider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Roamer — Greek outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_aegean_outrider.webp"
+    },
+    {
+      "id": "outlaw_ash_shaman",
+      "name": "Ash Shaman",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Roamer — Norse outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_ash_shaman.webp"
+    },
+    {
+      "id": "beast_astral_caravan",
+      "name": "Astral Caravan",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Frontier Wilds",
+      "role_identity": "Roaming Loot Target (Cavalry) — Regional wild beast guarding Frontier Wilds.",
+      "portrait_webp": "assets/beasts/beast_astral_caravan.webp"
+    },
+    {
+      "id": "outlaw_briar_hedge_witch",
+      "name": "Briar Hedge Witch",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Roamer — Celtic outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_briar_hedge_witch.webp"
+    },
+    {
+      "id": "beast_bronze_automaton",
+      "name": "Bronze Automaton",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Ancient Ruins",
+      "role_identity": "Ruin Construct — Tireless bronze sentinel guarding forgotten relic vaults.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_bronze_automaton.webp"
+    },
+    {
+      "id": "beast_cinder_hounds",
+      "name": "Cinder Hounds",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 1,
+      "region": "Deva AI Territory",
+      "role_identity": "Feral Pack — Ember-jawed shock-hounds charging frontline formations at point-blank range.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_cinder_hounds.webp"
+    },
+    {
+      "id": "outlaw_cretan_slinger",
+      "name": "Cretan Bowman",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Roamer — Greek outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_cretan_slinger.webp"
+    },
+    {
+      "id": "beast_cu_sith_pack",
+      "name": "Cu Sith Pack",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Feral Pack — Spectral highland hounds darting out of the mist to flank vanguards.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_cu_sith_pack.webp"
+    },
+    {
+      "id": "outlaw_desert_cutthroat",
+      "name": "Desert Cutthroat",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Roamer — Egyptian outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_desert_cutthroat.webp"
+    },
+    {
+      "id": "beast_draugr_warband",
+      "name": "Draugr Warband",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Retinue Fighter (Infantry) — Regional wild beast guarding Frost-Fjord (Norse).",
+      "portrait_webp": "assets/beasts/beast_draugr_warband.webp"
+    },
+    {
+      "id": "outlaw_dune_marauder",
+      "name": "Dune Marauder",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Roamer — Swift desert bandit scout raiding caravan trails.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_dune_marauder.webp"
+    },
+    {
+      "id": "beast_dune_scarab_swarm",
+      "name": "Dune Scarab Swarm",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Feral Pack — Chitinous desert swarm overwhelming careless early-game garrisons.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_dune_scarab_swarm.webp"
+    },
+    {
+      "id": "outlaw_exiled_oracle",
+      "name": "Exiled Oracle",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Roamer — Greek outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_exiled_oracle.webp"
+    },
+    {
+      "id": "beast_feathered_jaguar",
+      "name": "Feathered Jaguar",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 1,
+      "region": "Solaris AI Territory",
+      "role_identity": "Feral Pack — Fast jungle stalker ambushing overextended paving squads.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_feathered_jaguar.webp"
+    },
+    {
+      "id": "outlaw_fjord_reaver",
+      "name": "Fjord Reaver",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Roamer — Scarred northern raider ambushing snowy pine passes.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_fjord_reaver.webp"
+    },
+    {
+      "id": "outlaw_fjord_trapper",
+      "name": "Fjord Trapper",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Roamer — Norse outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_fjord_trapper.webp"
+    },
+    {
+      "id": "beast_frost_wolf_pack",
+      "name": "Frost Wolf Pack",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Feral Pack — Swift northern wolf pack ambushing isolated resource harvesters.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_frost_wolf_pack.webp"
+    },
+    {
+      "id": "outlaw_heath_rider",
+      "name": "Heath Rider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Roamer — Celtic outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_heath_rider.webp"
+    },
+    {
+      "id": "outlaw_highland_poacher",
+      "name": "Highland Poacher",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Roamer — Grim forest outlaw ambushing patrols from misty woods.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_highland_poacher.webp"
+    },
+    {
+      "id": "beast_jade_mist_yaoguai",
+      "name": "Jade Mist Yaoguai",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Feral Pack — Shifting river-mist spirits hexing unwary scouts along lowland paths.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_jade_mist_yaoguai.webp"
+    },
+    {
+      "id": "beast_jiangshi",
+      "name": "Jiangshi",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Feral Pack (Infantry) — Regional wild beast guarding Jade Riverlands (Huaxia).",
+      "portrait_webp": "assets/beasts/beast_jiangshi.webp"
+    },
+    {
+      "id": "beast_kappa_pack",
+      "name": "Kappa Pack",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Feral Pack — Amphibious river-imp pack ambushing shoreline paving expeditions.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_kappa_pack.webp"
+    },
+    {
+      "id": "outlaw_mire_footpad",
+      "name": "Mire Footpad",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Roamer — Celtic outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_mire_footpad.webp"
+    },
+    {
+      "id": "outlaw_mountain_poacher",
+      "name": "Mountain Poacher",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Roamer — Huaxia outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_mountain_poacher.webp"
+    },
+    {
+      "id": "beast_naga_sentinel",
+      "name": "Naga Sentinel",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Deva AI Territory",
+      "role_identity": "Retinue Fighter (Infantry) — Regional wild beast guarding Deva AI Territory.",
+      "portrait_webp": "assets/beasts/beast_naga_sentinel.webp"
+    },
+    {
+      "id": "outlaw_nukenin_stalker",
+      "name": "Nukenin Stalker",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Roamer — Kami outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_nukenin_stalker.webp"
+    },
+    {
+      "id": "outlaw_oasis_skirmisher",
+      "name": "Oasis Skirmisher",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Roamer — Egyptian outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_oasis_skirmisher.webp"
+    },
+    {
+      "id": "outlaw_pass_outrider",
+      "name": "Pass Outrider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Roamer — Kami outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_pass_outrider.webp"
+    },
+    {
+      "id": "outlaw_rogue_fangshi",
+      "name": "Rogue Fangshi",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Roamer — Huaxia outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_rogue_fangshi.webp"
+    },
+    {
+      "id": "beast_runic_stone_golem",
+      "name": "Runic Stone Golem",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Ancient Ruins",
+      "role_identity": "Ruin Construct — Heavy runic monolith absorbing early siege and melee strikes.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_runic_stone_golem.webp"
+    },
+    {
+      "id": "outlaw_sand_hexer",
+      "name": "Sand Hexer",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Roamer — Egyptian outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_sand_hexer.webp"
+    },
+    {
+      "id": "beast_snow_lion",
+      "name": "Snow Lion",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 1,
+      "region": "Bodhisattva AI Territory",
+      "role_identity": "Feral Pack — Peaceful mountain shrine guardian that retaliates fiercely if raided.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_snow_lion.webp"
+    },
+    {
+      "id": "outlaw_snow_raider",
+      "name": "Snow Raider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Roamer — Norse outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_snow_raider.webp"
+    },
+    {
+      "id": "beast_spriggan",
+      "name": "Spriggan",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Retinue Fighter (Mystic) — Regional wild beast guarding Avalon Highlands (Celtic).",
+      "portrait_webp": "assets/beasts/beast_spriggan.webp"
+    },
+    {
+      "id": "outlaw_steppe_rustler",
+      "name": "Steppe Rustler",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Roamer — Huaxia outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_steppe_rustler.webp"
+    },
+    {
+      "id": "outlaw_stray_yamabushi",
+      "name": "Stray Yamabushi",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Roamer — Kami outlaw raider prowling frontier roads.",
+      "portrait_webp": "assets/beasts/outlaw_stray_yamabushi.webp"
+    },
+    {
+      "id": "beast_stymphalian_flock",
+      "name": "Stymphalian Flock",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Feral Pack — Bronze-beaked aerial flock harrying early paving squads from afar.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_stymphalian_flock.webp"
+    },
+    {
+      "id": "beast_tengu_skirmisher",
+      "name": "Tengu Skirmisher",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Archers",
+      "attack_range": 3,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Retinue Fighter (Archers) — Regional wild beast guarding Storm Archipelago (Kami).",
+      "portrait_webp": "assets/beasts/beast_tengu_skirmisher.webp"
+    },
+    {
+      "id": "beast_terracotta_sentinel",
+      "name": "Terracotta Sentinel",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 2,
+      "region": "Ancient Ruins",
+      "role_identity": "Ruin Construct — Polearm-wielding clay guardian holding ancient tomb corridors.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_terracotta_sentinel.webp"
+    },
+    {
+      "id": "outlaw_wokou_raider",
+      "name": "Wokou Raider",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Roamer — Grim coastal pirate raiding foggy island shores.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_wokou_raider.webp"
+    },
+    {
+      "id": "outlaw_yellow_scarf_bandit",
+      "name": "Yellow-Scarf Bandit",
+      "faction": "outlaw",
+      "tier": 1,
+      "filledSkulls": 1,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Roamer — Rugged Han-era mountain bandit raiding river roads.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_yellow_scarf_bandit.webp"
+    },
+    {
+      "id": "beast_airavata",
+      "name": "Airavata",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Deva AI Territory",
+      "role_identity": "White War-Elephant marching alongside Deva AI armies as a living Siege ram.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_airavata.webp"
+    },
+    {
+      "id": "outlaw_peloponnesian_poacher",
+      "name": "Arcadian Poacher",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Captain — Veteran Greek bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_peloponnesian_poacher.webp"
+    },
+    {
+      "id": "beast_bennu_phoenix",
+      "name": "Bennu Phoenix",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Lair Guardian — Support guardian that heals nearby allied Wounded Pools.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_bennu_phoenix.webp"
+    },
+    {
+      "id": "outlaw_black_wind_raider",
+      "name": "Black Wind Raider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Captain — Veteran Huaxia bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_black_wind_raider.webp"
+    },
+    {
+      "id": "outlaw_blight_seidr",
+      "name": "Blight Seidr",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Captain — Veteran Norse bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_blight_seidr.webp"
+    },
+    {
+      "id": "outlaw_blood_soothsayer",
+      "name": "Blood Soothsayer",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Captain — Veteran Greek bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_blood_soothsayer.webp"
+    },
+    {
+      "id": "outlaw_bog_pillager",
+      "name": "Bog Pillager",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Captain — Grizzled chieftain holding highland palisade camps.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_bog_pillager.webp"
+    },
+    {
+      "id": "outlaw_border_reiver",
+      "name": "Border Reiver",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Captain — Veteran Celtic bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_border_reiver.webp"
+    },
+    {
+      "id": "outlaw_cataract_reaver",
+      "name": "Cataract Reaver",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Captain — Veteran Egyptian bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_cataract_reaver.webp"
+    },
+    {
+      "id": "outlaw_cilician_marauder",
+      "name": "Cilician Marauder",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Captain — Veteran Greek bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_cilician_marauder.webp"
+    },
+    {
+      "id": "beast_cipactli",
+      "name": "Cipactli",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Solaris AI Territory",
+      "role_identity": "Primordial Crocodile-Monster guarding wetland and swamp passes.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_cipactli.webp"
+    },
+    {
+      "id": "outlaw_crag_ambusher",
+      "name": "Crag Ambusher",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Captain — Veteran Celtic bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_crag_ambusher.webp"
+    },
+    {
+      "id": "outlaw_cursed_embalmer",
+      "name": "Cursed Embalmer",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Captain — Veteran Egyptian bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_cursed_embalmer.webp"
+    },
+    {
+      "id": "beast_cyclops",
+      "name": "Cyclops",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Lair Guardian (Infantry) — Regional wild beast guarding Aegean Coast (Greek).",
+      "portrait_webp": "assets/beasts/beast_cyclops.webp"
+    },
+    {
+      "id": "beast_desert_scorpion",
+      "name": "Desert Scorpion",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Lair Guardian (Infantry) — Regional wild beast guarding Nile Basin (Egyptian).",
+      "portrait_webp": "assets/beasts/beast_desert_scorpion.webp"
+    },
+    {
+      "id": "outlaw_fallen_onmyoji",
+      "name": "Fallen Onmyoji",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Captain — Veteran Kami bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_fallen_onmyoji.webp"
+    },
+    {
+      "id": "outlaw_frost_lancer",
+      "name": "Frost Lancer",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Captain — Veteran Norse bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_frost_lancer.webp"
+    },
+    {
+      "id": "beast_frost_troll",
+      "name": "Frost Troll",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Lair Guardian — Heavy Siege wall-breaker ideal for cracking fort durability.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_frost_troll.webp"
+    },
+    {
+      "id": "beast_golden_garuda",
+      "name": "Golden Garuda",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Bodhisattva AI Territory",
+      "role_identity": "Sacred mountain shrine guardian commanding sky-piercing aerial strikes.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_golden_garuda.webp"
+    },
+    {
+      "id": "outlaw_heretic_alchemist",
+      "name": "Heretic Alchemist",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Captain — Veteran Huaxia bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_heretic_alchemist.webp"
+    },
+    {
+      "id": "outlaw_iron_brigand",
+      "name": "Iron Brigand",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Captain — Veteran Huaxia bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_iron_brigand.webp"
+    },
+    {
+      "id": "beast_kelpie",
+      "name": "Kelpie",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Lair Guardian — Swift water-horse boosting allied Cavalry march & combat speed.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_kelpie.webp"
+    },
+    {
+      "id": "beast_komainu",
+      "name": "Komainu",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Lair Guardian — Fierce 3×3 garrison defender protecting allied tiles and forts.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_komainu.webp"
+    },
+    {
+      "id": "beast_minotaur_brute",
+      "name": "Minotaur Brute",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Retinue Fighter (Infantry) — Regional wild beast guarding Aegean Coast (Greek).",
+      "portrait_webp": "assets/beasts/beast_minotaur_brute.webp"
+    },
+    {
+      "id": "beast_nagual",
+      "name": "Nagual",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Solaris AI Territory",
+      "role_identity": "Lair Guardian (Mystic) — Regional wild beast guarding Solaris AI Territory.",
+      "portrait_webp": "assets/beasts/beast_nagual.webp"
+    },
+    {
+      "id": "beast_nemean_lion",
+      "name": "Nemean Lion",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Lair Guardian — Armor-wall tank absorbing frontline burst damage.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_nemean_lion.webp"
+    },
+    {
+      "id": "beast_oni_brute",
+      "name": "Oni Brute",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Lair Guardian (Infantry) — Regional wild beast guarding Storm Archipelago (Kami).",
+      "portrait_webp": "assets/beasts/beast_oni_brute.webp"
+    },
+    {
+      "id": "beast_qilin",
+      "name": "Qilin",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Lair Guardian — Auspicious guardian boosting march speed & cleansing debuffs.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_qilin.webp"
+    },
+    {
+      "id": "beast_rakshasa_marauder",
+      "name": "Rakshasa Marauder",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Deva AI Territory",
+      "role_identity": "Lair Guardian (Cavalry) — Regional wild beast guarding Deva AI Territory.",
+      "portrait_webp": "assets/beasts/beast_rakshasa_marauder.webp"
+    },
+    {
+      "id": "outlaw_rime_berserker",
+      "name": "Rime Berserker",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Captain — Hulking exiled berserker boss commanding winter camps.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_rime_berserker.webp"
+    },
+    {
+      "id": "outlaw_river_junk_pirate",
+      "name": "River-Junk Pirate",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Outlaw Captain — Veteran Yangtze crossbow pirate captain.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_river_junk_pirate.webp"
+    },
+    {
+      "id": "outlaw_rogue_kunoichi",
+      "name": "Rogue Kunoichi",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Captain — Veteran Kami bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_rogue_kunoichi.webp"
+    },
+    {
+      "id": "outlaw_ronin_highwayman",
+      "name": "Ronin Highwayman",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Captain — Masterless outlaw samurai guarding mountain passes.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_ronin_highwayman.webp"
+    },
+    {
+      "id": "outlaw_shadow_marksman",
+      "name": "Shadow Marksman",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Outlaw Captain — Veteran Kami bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_shadow_marksman.webp"
+    },
+    {
+      "id": "outlaw_sirocco_raider",
+      "name": "Sirocco Raider",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Captain — Veteran Egyptian bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_sirocco_raider.webp"
+    },
+    {
+      "id": "outlaw_skald_hunter",
+      "name": "Skald Hunter",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Outlaw Captain — Veteran Norse bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_skald_hunter.webp"
+    },
+    {
+      "id": "outlaw_thracian_brigand",
+      "name": "Thracian Brigand",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Outlaw Captain — Mountain highwayman leading fortified brigand camps.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_thracian_brigand.webp"
+    },
+    {
+      "id": "outlaw_tomb_plunderer",
+      "name": "Tomb Plunderer",
+      "faction": "outlaw",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Outlaw Captain — Cunning ruin-raider archer defending desert camps.",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "portrait_webp": "assets/beasts/outlaw_tomb_plunderer.webp"
+    },
+    {
+      "id": "outlaw_wickerman_heretic",
+      "name": "Wickerman Heretic",
+      "faction": "outlaw",
+      "isOutlaw": true,
+      "pantheon": "Outlaws",
+      "tier": 2,
+      "filledSkulls": 2,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Outlaw Captain — Veteran Celtic bandit commander leading fortified camps.",
+      "portrait_webp": "assets/beasts/outlaw_wickerman_heretic.webp"
+    },
+    {
+      "id": "beast_baihu",
+      "name": "Baihu",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "White Tiger of the West — Compass Pass Warden with lethal ambush fangs.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_baihu.webp"
+    },
+    {
+      "id": "beast_chimera",
+      "name": "Chimera",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Pass Warden (Cavalry) — Regional wild beast guarding Aegean Coast (Greek).",
+      "portrait_webp": "assets/beasts/beast_chimera.webp"
+    },
+    {
+      "id": "beast_dullahan",
+      "name": "Dullahan",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Pass Warden (Cavalry) — Regional wild beast guarding Avalon Highlands (Celtic).",
+      "portrait_webp": "assets/beasts/beast_dullahan.webp"
+    },
+    {
+      "id": "beast_gashadokuro",
+      "name": "Gashadokuro",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Storm Archipelago (Kami)",
+      "role_identity": "Roaming Skeleton — Heavy melee terror roaming coastal storm ruins.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_gashadokuro.webp"
+    },
+    {
+      "id": "beast_hraesvelgr",
+      "name": "Hraesvelgr",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Roaming Eagle — Fast-moving wind AoE threat patrolling northern fjord approaches.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_hraesvelgr.webp"
+    },
+    {
+      "id": "beast_lernaean_hydra",
+      "name": "Lernaean Hydra",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Aegean Coast (Greek)",
+      "role_identity": "Pass Warden — Regenerates troops every round, punishing low-DPS attrition.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_lernaean_hydra.webp"
+    },
+    {
+      "id": "beast_lindworm",
+      "name": "Lindworm",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Pass Warden (Infantry) — Regional wild beast guarding Frost-Fjord (Norse).",
+      "portrait_webp": "assets/beasts/beast_lindworm.webp"
+    },
+    {
+      "id": "beast_naga_king",
+      "name": "Naga King",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Deva AI Territory",
+      "role_identity": "River-crossing warden guarding key ferry and bridge chokepoints.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_naga_king.webp"
+    },
+    {
+      "id": "beast_qinglong",
+      "name": "Qinglong",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Azure Dragon of the East — Compass Pass Warden unleashing storm-lightning.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_qinglong.webp"
+    },
+    {
+      "id": "beast_serpopard",
+      "name": "Serpopard",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Nile Basin (Egyptian)",
+      "role_identity": "Pass Warden — High Fortitude & venom-inflicting chokepoint defender.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_serpopard.webp"
+    },
+    {
+      "id": "beast_welsh_red_dragon",
+      "name": "Welsh Red Dragon",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "region": "Avalon Highlands (Celtic)",
+      "role_identity": "Pass Warden — Fiery AoE guardian holding highland mountain passes.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_welsh_red_dragon.webp"
+    },
+    {
+      "id": "beast_xuanwu",
+      "name": "Xuanwu",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Infantry",
+      "attack_range": 1,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Black Tortoise of the North — Unbreakable Compass Pass Warden bastion.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_xuanwu.webp"
+    },
+    {
+      "id": "beast_zhuque",
+      "name": "Zhuque",
+      "tier": 3,
+      "filledSkulls": 3,
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "region": "Jade Riverlands (Huaxia)",
+      "role_identity": "Vermilion Bird of the South — Compass Pass Warden raining solar embers.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_zhuque.webp"
+    },
+    {
+      "id": "beast_hecatoncheires",
+      "name": "Hecatoncheires",
+      "tier": 4,
+      "filledSkulls": 4,
+      "troop_type": "Infantry",
+      "attack_range": 2,
+      "region": "Central Titan Basin",
+      "role_identity": "Multi-hit AoE colossus guarding inner approaches toward Titan's Gate.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_hecatoncheires.webp"
+    },
+    {
+      "id": "beast_kraken",
+      "name": "Kraken",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "tier": 4,
+      "filledSkulls": 4,
+      "troop_type": "Mystic",
+      "attack_range": 3,
+      "region": "Frost-Fjord (Norse)",
+      "role_identity": "Cataclysm Behemoth (Mystic) — Regional wild beast guarding Frost-Fjord (Norse).",
+      "portrait_webp": "assets/beasts/beast_kraken.webp"
+    },
+    {
+      "id": "beast_void_wyrm",
+      "name": "Void Wyrm",
+      "tier": 4,
+      "filledSkulls": 4,
+      "troop_type": "Mystic",
+      "attack_range": 4,
+      "region": "Central Titan Basin",
+      "role_identity": "Cataclysm Behemoth — Roams central basin leylines, threatening paving lines.",
+      "faction": "beast",
+      "isOutlaw": false,
+      "pantheon": "Wild Beasts",
+      "portrait_webp": "assets/beasts/beast_void_wyrm.webp"
+    }
+  ],
+  "skins": {
+    "abe_no_seimei": [
+      {
+        "id": "abe_no_seimei_classic",
+        "label": "Classic"
+      }
+    ],
+    "ajax": [
+      {
+        "id": "ajax_classic",
+        "label": "Classic"
+      }
+    ],
+    "ammit": [
+      {
+        "id": "ammit_warlord",
+        "label": "Warlord"
+      }
+    ],
+    "anubis": [
+      {
+        "id": "anubis_1",
+        "label": "Variant I"
+      },
+      {
+        "id": "anubis_2",
+        "label": "Variant II"
+      },
+      {
+        "id": "anubis_3",
+        "label": "Variant III"
+      }
+    ],
+    "anuket": [
+      {
+        "id": "anuket_classic",
+        "label": "Classic"
+      }
+    ],
+    "bedivere": [
+      {
+        "id": "bedivere_classic",
+        "label": "Classic"
+      }
+    ],
+    "bellerophon": [
+      {
+        "id": "bellerophon_classic",
+        "label": "Classic"
+      }
+    ],
+    "benkei": [
+      {
+        "id": "benkei_classic",
+        "label": "Classic"
+      }
+    ],
+    "boudica": [
+      {
+        "id": "boudica_classic",
+        "label": "Classic"
+      }
+    ],
+    "durga": [
+      {
+        "id": "durga_lion_crest",
+        "label": "Lion Crest"
+      }
+    ],
+    "eir": [
+      {
+        "id": "eir_classic",
+        "label": "Classic"
+      }
+    ],
+    "galahad": [
+      {
+        "id": "galahad_classic",
+        "label": "Classic"
+      }
+    ],
+    "hachiman": [
+      {
+        "id": "hachiman_vermilion_warlord",
+        "label": "Vermilion Warlord"
+      }
+    ],
+    "hector": [
+      {
+        "id": "hector_classic",
+        "label": "Classic"
+      }
+    ],
+    "hermod": [
+      {
+        "id": "hermod_classic",
+        "label": "Classic"
+      }
+    ],
+    "hua_mulan": [
+      {
+        "id": "hua_mulan_classic",
+        "label": "Classic"
+      }
+    ],
+    "huang_zhong": [
+      {
+        "id": "huang_zhong_classic",
+        "label": "Classic"
+      }
+    ],
+    "lagertha": [
+      {
+        "id": "lagertha_classic",
+        "label": "Classic"
+      }
+    ],
+    "leonidas": [
+      {
+        "id": "leonidas_classic",
+        "label": "Classic"
+      }
+    ],
+    "nasu_no_yoichi": [
+      {
+        "id": "nasu_no_yoichi_classic",
+        "label": "Classic"
+      }
+    ],
+    "neith": [
+      {
+        "id": "neith_classic",
+        "label": "Classic"
+      }
+    ],
+    "odysseus": [
+      {
+        "id": "odysseus_classic",
+        "label": "Classic"
+      },
+      {
+        "id": "odysseus_scout",
+        "label": "Scout"
+      }
+    ],
+    "ragnar_lothbrok": [
+      {
+        "id": "ragnar_lothbrok_classic",
+        "label": "Classic"
+      }
+    ],
+    "ratatoskr": [
+      {
+        "id": "ratatoskr_yggdrasil_rider",
+        "label": "Yggdrasil Rider"
+      }
+    ],
+    "sphinx": [
+      {
+        "id": "sphinx_mortal_avatar",
+        "label": "Mortal Avatar"
+      }
+    ],
+    "sun_tzu": [
+      {
+        "id": "sun_tzu_classic",
+        "label": "Classic"
+      }
+    ],
+    "tsukuyomi": [
+      {
+        "id": "tsukuyomi_lunar_ronin",
+        "label": "Lunar Ronin"
+      }
+    ],
+    "typhon": [
+      {
+        "id": "typhon_volcanic_overlord",
+        "label": "Volcanic Overlord"
+      }
+    ],
+    "zhao_yun": [
+      {
+        "id": "zhao_yun_classic",
+        "label": "Classic"
+      }
+    ]
+  },
+  "extra_immortals": [
+    {
+      "id": "arthurian_guard_3star",
+      "name": "Arthurian Guard",
+      "pantheon": "Celtic",
+      "rarity": 3,
+      "star_rank": 3,
+      "sub_tier": "Elite",
+      "troop_type": "Infantry",
+      "attack_range": 2,
+      "cost": 1.5,
+      "preferred_slot": "Front",
+      "portrait_webp": "assets/gods/full/arthurian_guard_3star.webp",
+      "debut_tag": "Upcoming",
+      "role_identity": "Celtic 3★ Rare Infantry — Armored Camelot Vanguard.",
+      "base_stats": {
+        "might": 78,
+        "fortitude": 84,
+        "wisdom": 65,
+        "agility": 70,
+        "siege": 62
+      }
+    },
+    {
+      "id": "balor",
+      "name": "Balor",
+      "pantheon": "Titan",
+      "rarity": 5,
+      "star_rank": 9,
+      "sub_tier": "Synergy",
+      "troop_type": "Archers",
+      "attack_range": 5,
+      "cost": 3.5,
+      "preferred_slot": "Rear",
+      "portrait_webp": "assets/gods/balor.webp",
+      "debut_tag": "S1 Titan Boss",
+      "role_identity": "Celtic/Titan Synergy Archer — Evil Eye Heavy Nuke (S1 Titan Coalition Boss Debut).",
+      "base_stats": {
+        "might": 98,
+        "fortitude": 84,
+        "wisdom": 102,
+        "agility": 86,
+        "siege": 78
+      }
+    },
+    {
+      "id": "heimdall",
+      "name": "Heimdall",
+      "pantheon": "Norse",
+      "rarity": 5,
+      "star_rank": 10,
+      "sub_tier": "Apex",
+      "troop_type": "Cavalry",
+      "attack_range": 2,
+      "cost": 2.5,
+      "preferred_slot": "Center",
+      "portrait_webp": "assets/gods/heimdall.webp",
+      "debut_tag": "Upcoming",
+      "role_identity": "Norse Apex Cavalry — Bifrost Damage Reduction & Watchman of Asgard.",
+      "base_stats": {
+        "might": 104,
+        "fortitude": 110,
+        "wisdom": 92,
+        "agility": 98,
+        "siege": 80
+      }
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "pantheon": "Norse",
+      "rarity": 5,
+      "star_rank": 10,
+      "sub_tier": "Apex",
+      "troop_type": "Archers",
+      "attack_range": 4,
+      "cost": 2.5,
+      "preferred_slot": "Rear",
+      "portrait_webp": "assets/gods/loki.webp",
+      "debut_tag": "Season 2",
+      "role_identity": "Norse Apex Archers — Chaos & Debuff Disruption (Season 2 Titan Enemy).",
+      "base_stats": {
+        "might": 92,
+        "fortitude": 82,
+        "wisdom": 112,
+        "agility": 106,
+        "siege": 74
+      }
+    }
+  ]
+}

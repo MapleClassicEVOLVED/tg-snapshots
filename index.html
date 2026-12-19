@@ -1,0 +1,2095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titans Gate — Official Web Wiki & Compendium</title>
+  <style>
+    :root {
+      --bg-main: #0a0b0e;
+      --bg-card: #14161f;
+      --bg-card-hover: #1c1f2e;
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #aa8c2c;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2a2e3d;
+      --border-gold: rgba(212, 175, 55, 0.4);
+      --accent-glow: rgba(212, 175, 55, 0.15);
+      --cavalry: #3b82f6;
+      --infantry: #ef4444;
+      --archers: #10b981;
+      --active: #f59e0b;
+      --command: #8b5cf6;
+      --passive: #06b6d4;
+      --chase: #ec4899;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: linear-gradient(180deg, #12141d 0%, #0a0b0e 100%);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 1.5rem 1rem 1rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      text-shadow: 0 2px 8px rgba(212, 175, 55, 0.3);
+    }
+
+    .subtitle-row {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gmt-clock {
+      color: var(--gold);
+      font-weight: 600;
+      font-family: monospace;
+    }
+
+    /* Tabs Bar */
+    .tabs-bar {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.75rem 1.25rem;
+      min-height: 44px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--gold);
+      color: var(--text-main);
+      background: var(--bg-card-hover);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(212, 175, 55, 0.05));
+      border-color: var(--gold);
+      color: var(--gold-light);
+      box-shadow: 0 0 15px var(--accent-glow);
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Controls & Filters */
+    .controls-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+      min-height: 44px;
+    }
+
+    .search-box:focus {
+      border-color: var(--gold);
+    }
+
+    .filter-groups {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .filter-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .pills-container {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.4rem 0.8rem;
+      min-height: 38px;
+      font-size: 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--gold);
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--bg-main);
+      font-weight: 700;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* V7.4 Locked ImmortalCard Styles for Web Compendium */
+    .v74-card-wrap {
+      padding: 1rem 1rem 0.75rem;
+      display: flex;
+      justify-content: center;
+      background: radial-gradient(ellipse at top, rgba(255,255,255,0.03), transparent 70%);
+    }
+    .v74-card {
+      position: relative;
+      width: 240px;
+      aspect-ratio: 2 / 3;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #060911;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .v74-portrait-box {
+      position: absolute;
+      inset: 6px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #020617;
+      z-index: 10;
+    }
+    .v74-portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .v74-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.28) 40%, transparent 100%);
+      pointer-events: none;
+    }
+    .v74-line2 {
+      position: absolute;
+      inset: 1px;
+      border-radius: 13px;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .v74-line3 {
+      position: absolute;
+      inset: 3.5px;
+      border-radius: 10px;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .v74-line3-sovereign {
+      padding: 2px;
+      background: conic-gradient(from 0deg, #FACC15 0deg, #10B981 36deg, #38BDF8 72deg, #A855F7 108deg, #EF4444 144deg, #FACC15 180deg, #10B981 216deg, #38BDF8 252deg, #A855F7 288deg, #EF4444 324deg, #FACC15 360deg);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+    }
+    .v74-line4 {
+      position: absolute;
+      inset: 6px;
+      border-radius: 8px;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .v74-header {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      right: 6px;
+      height: 36px;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+      z-index: 30;
+      pointer-events: none;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.82), rgba(0,0,0,0.42) 65%, transparent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .v74-title {
+      font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      max-width: 88%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-shadow: 0 1px 2px #000, 0 2px 5px #000;
+    }
+    .v74-underline {
+      position: absolute;
+      bottom: 4px;
+      left: 10px;
+      right: 10px;
+      height: 1.5px;
+      border-radius: 999px;
+    }
+    .v74-stars {
+      position: absolute;
+      top: 37px;
+      left: 10px;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      pointer-events: none;
+    }
+    .v74-stars-row {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .v74-stars-row.row2 {
+      padding-left: 6px;
+    }
+    .v74-stars img {
+      width: 16px;
+      height: 16px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.95));
+    }
+    .v74-lv-box {
+      position: absolute;
+      top: 37px;
+      right: 7px;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      padding: 2px 6px 3px;
+      border-bottom-left-radius: 8px;
+      background: rgba(0,0,0,0.68);
+      border-left: 1px solid;
+      border-bottom: 1px solid;
+      pointer-events: none;
+    }
+    .v74-lv {
+      font-family: 'Cinzel', Georgia, serif;
+      font-style: italic;
+      font-weight: 800;
+      font-size: 12px;
+      line-height: 1;
+      text-shadow: 0 1px 2px #000, 0 2px 4px #000;
+    }
+    .v74-troops {
+      font-size: 9px;
+      font-weight: 700;
+      color: #f8fafc;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 1px 2px #000;
+    }
+    .v74-bottom-hud {
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      height: 38px;
+      padding: 0 22px;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .v74-hud-side {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .v74-hud-side.right {
+      justify-content: flex-end;
+    }
+    .v74-hud-side img {
+      height: 20px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.95));
+    }
+    .v74-hud-num {
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 800;
+      font-size: 13px;
+      color: #f7e7b4;
+      text-shadow: 0 1px 3px #000, 0 2px 6px rgba(0,0,0,0.95);
+    }
+    .v74-medallion {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .v74-medallion-rim {
+      position: absolute;
+      inset: -2px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+    .v74-medallion img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.95));
+    }
+    .v74-skulls {
+      position: absolute;
+      top: 39px;
+      left: 10px;
+      z-index: 35;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      pointer-events: none;
+    }
+    .v74-skull-icon {
+      width: 15px;
+      height: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .v74-tier-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 4px;
+      border: 1px solid;
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 900;
+      font-size: 11px;
+      line-height: 1;
+      letter-spacing: 0.05em;
+      text-shadow: 0 1px 2px #000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.95), inset 0 1px 0 rgba(255,255,255,0.22);
+    }
+    .debut-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .debut-badge.s1 { border-color: rgba(16,185,129,0.45); background: rgba(16,185,129,0.12); color: #6ee7b7; }
+    .debut-badge.ai { border-color: rgba(245,158,11,0.45); background: rgba(245,158,11,0.12); color: #fcd34d; }
+    .debut-badge.boss { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.14); color: #fca5a5; }
+    .debut-badge.s2 { border-color: rgba(56,189,248,0.45); background: rgba(56,189,248,0.12); color: #7dd3fc; }
+    .debut-badge.upcoming { border-color: rgba(168,85,247,0.45); background: rgba(168,85,247,0.12); color: #d8b4fe; }
+    .debut-badge.beast { border-color: rgba(251,146,60,0.5); background: rgba(251,146,60,0.14); color: #fdba74; }
+    .skin-toggle-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 0.75rem 0.5rem;
+    }
+    .skin-pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(212,175,55,0.35);
+      background: rgba(15,23,42,0.85);
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .skin-pill:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+    .skin-pill.active {
+      background: rgba(212,175,55,0.22);
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px var(--accent-glow);
+    }
+
+    .card-locked {
+      border-color: rgba(239, 68, 68, 0.45) !important;
+    }
+
+    .locked-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(185, 28, 28, 0.88);
+      color: #fff;
+      font-size: 8px;
+      font-weight: 800;
+      text-align: center;
+      padding: 2px 0;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+
+    .god-header {
+      display: flex;
+      gap: 1rem;
+      padding: 1rem;
+      background: linear-gradient(180deg, rgba(20,22,31,0.8) 0%, rgba(10,11,14,0.9) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .portrait-wrapper {
+      width: 64px;
+      height: 96px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-main);
+      border: 1px solid var(--gold);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .portrait-fallback {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--gold);
+    }
+
+    .god-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      flex: 1;
+    }
+
+    .god-name-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .god-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .rarity-badge {
+      color: #f59e0b;
+      font-size: 0.9rem;
+    }
+
+    .badges-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .badge-pantheon {
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+
+    .badge-troop {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+    }
+
+    .badge-cavalry { border-left: 3px solid var(--cavalry); }
+    .badge-infantry { border-left: 3px solid var(--infantry); }
+    .badge-archers { border-left: 3px solid var(--archers); }
+
+    .god-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.25rem;
+      background: var(--bg-main);
+      padding: 0.5rem;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .stat-box {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-label {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .stat-val {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .skill-box {
+      background: rgba(0, 0, 0, 0.3);
+      border-left: 3px solid var(--gold);
+      padding: 0.75rem;
+      border-radius: 0 6px 6px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .skill-title {
+      font-weight: 700;
+      color: var(--gold-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .skill-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .dismantle-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      cursor: pointer;
+    }
+
+    .dismantle-link:hover {
+      text-decoration: underline;
+      color: var(--gold-light);
+    }
+
+    /* Skills Tab Layout */
+    .skills-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .range-visualizer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .visualizer-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .range-slider-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .range-slider-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--gold);
+      height: 6px;
+      cursor: pointer;
+    }
+
+    .range-slots-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      background: var(--bg-main);
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .battle-slot {
+      background: rgba(20, 22, 31, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      transition: all 0.2s;
+    }
+
+    .battle-slot.targeted {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.1);
+      box-shadow: 0 0 15px var(--accent-glow);
+    }
+
+    .slot-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+
+    .slot-status {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    /* Tables */
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: rgba(20, 22, 31, 0.9);
+      color: var(--gold-light);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+    }
+
+    tr:hover td {
+      background: var(--bg-card-hover);
+    }
+
+    .badge-type {
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .badge-type.Active { background: rgba(245, 158, 11, 0.2); color: var(--active); border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-type.Command { background: rgba(139, 92, 246, 0.2); color: var(--command); border: 1px solid rgba(139, 92, 246, 0.4); }
+    .badge-type.Passive { background: rgba(6, 182, 212, 0.2); color: var(--passive); border: 1px solid rgba(6, 182, 212, 0.4); }
+    .badge-type.Chase { background: rgba(236, 72, 153, 0.2); color: var(--chase); border: 1px solid rgba(236, 72, 153, 0.4); }
+
+    .source-god-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .source-god-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Charter & Pity styles */
+    .charter-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .charter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .charter-card h3 {
+      color: var(--gold-light);
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .charter-card p, .charter-card li {
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .charter-card ul {
+      padding-left: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .highlight-box {
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid var(--border-gold);
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>Titans Gate Compendium</h1>
+      <div class="subtitle-row">
+        <span>Single-Source Web Wiki & Interactive Engine</span>
+        <span>•</span>
+        <span>GMT Time: <span id="gmtClock" class="gmt-clock">--:--:-- GMT</span></span>
+      </div>
+      <nav class="tabs-bar">
+        <button class="tab-btn active" onclick="switchTab('gods', this)">⚡ Immortals Compendium</button>
+        <button class="tab-btn" onclick="switchTab('skills', this)">📜 Skills & Range Matrix</button>
+        <button class="tab-btn" onclick="switchTab('tiles', this)">🏛️ World Tiles & Buildings</button>
+        <button class="tab-btn" onclick="switchTab('charter', this)">🛡️ Ethical Charter & Pity</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- TAB 1: GODS COMPENDIUM -->
+    <div id="tab-gods" class="tab-pane active">
+      <div class="controls-panel">
+        <input type="text" id="godSearch" class="search-box" placeholder="Search immortals by name, pantheon, or skill..." oninput="filterGods()">
+        <div class="filter-groups">
+          <div class="filter-group">
+            <span class="filter-label">Pantheon</span>
+            <div id="pantheonFilters" class="pills-container">
+              <button class="filter-pill active" onclick="setGodFilter('pantheon', 'All', this)">All</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">Star Rank / Beast Tier</span>
+            <div id="starFilters" class="pills-container">
+              <button class="filter-pill active" onclick="setGodFilter('star', 'All', this)">All</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '10', this)">10★ Sovereign</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '9', this)">9★ Deity</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '8', this)">8★ Ascendant</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '7', this)">7★ Paragon</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '6', this)">6★ Exalted</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '5', this)">5★ Hero</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '4', this)">4★ Champion</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '3', this)">3★ Vanguard</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '2', this)">2★ Veteran</button>
+              <button class="filter-pill" onclick="setGodFilter('star', '1', this)">1★ Levy</button>
+              <button class="filter-pill" onclick="setGodFilter('star', 'tier4', this)">Tier IV</button>
+              <button class="filter-pill" onclick="setGodFilter('star', 'tier3', this)">Tier III</button>
+              <button class="filter-pill" onclick="setGodFilter('star', 'tier2', this)">Tier II</button>
+              <button class="filter-pill" onclick="setGodFilter('star', 'tier1', this)">Tier I</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">Troop Class</span>
+            <div id="troopFilters" class="pills-container">
+              <button class="filter-pill active" onclick="setGodFilter('troop', 'All', this)">All</button>
+              <button class="filter-pill" onclick="setGodFilter('troop', 'Infantry', this)">Infantry</button>
+              <button class="filter-pill" onclick="setGodFilter('troop', 'Cavalry', this)">Cavalry</button>
+              <button class="filter-pill" onclick="setGodFilter('troop', 'Archers', this)">Archers</button>
+              <button class="filter-pill" onclick="setGodFilter('troop', 'Mystic', this)">Mystic</button>
+            </div>
+          </div>
+        </div>
+        <div id="rosterCountBar" style="font-size: 0.85rem; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center;">
+          <span>Showing <strong id="rosterShownCount" style="color: var(--gold-light);">0</strong> / <span id="rosterTotalCount">0</span> Compendium Cards (Immortals, Troops, Bosses, Wild Beasts &amp; Outlaws)</span>
+        </div>
+      </div>
+      <div id="godsGrid" class="cards-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <!-- TAB 2: SKILLS & RANGE MATRIX -->
+    <div id="tab-skills" class="tab-pane">
+      <div class="skills-layout">
+        <!-- Range Visualizer Card -->
+        <div class="range-visualizer-card">
+          <div class="visualizer-title">🎯 3-Slot Range Visualizer (Front / Center / Rear)</div>
+          <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">
+            Test target validity across enemy formation slots based on skill Range (1 to 5).
+          </p>
+          <div class="range-slider-row">
+            <label style="font-weight: 600; color: var(--gold);">Range: <span id="rangeValDisplay">3</span></label>
+            <input type="range" id="rangeSlider" min="1" max="5" value="3" oninput="updateRangeVisualizer(this.value)">
+          </div>
+          <div class="range-slots-container">
+            <div id="slotFront" class="battle-slot">
+              <span class="slot-title">Front Slot</span>
+              <span id="statFront" class="slot-status">Reachable</span>
+            </div>
+            <div id="slotCenter" class="battle-slot">
+              <span class="slot-title">Center Slot</span>
+              <span id="statCenter" class="slot-status">Reachable</span>
+            </div>
+            <div id="slotRear" class="battle-slot">
+              <span class="slot-title">Rear Slot</span>
+              <span id="statRear" class="slot-status">Out of Range</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills Database Panel -->
+        <div class="controls-panel">
+          <input type="text" id="skillSearch" class="search-box" placeholder="Search skills by name, type, scaling, or description..." oninput="filterSkills()">
+          <div class="filter-group">
+            <span class="filter-label">Skill Type</span>
+            <div id="skillTypeFilters" class="pills-container">
+              <button class="filter-pill active" onclick="setSkillFilter('All', this)">All</button>
+              <button class="filter-pill" onclick="setSkillFilter('Active', this)">Active</button>
+              <button class="filter-pill" onclick="setSkillFilter('Command', this)">Command</button>
+              <button class="filter-pill" onclick="setSkillFilter('Passive', this)">Passive</button>
+              <button class="filter-pill" onclick="setSkillFilter('Chase', this)">Chase</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Skill Name</th>
+                <th>Type</th>
+                <th>Scaling</th>
+                <th>Range</th>
+                <th>Proc / Prep</th>
+                <th>Power</th>
+                <th>Description & Source</th>
+              </tr>
+            </thead>
+            <tbody id="skillsTableBody">
+              <!-- Rendered dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: WORLD TILES & BUILDINGS -->
+    <div id="tab-tiles" class="tab-pane">
+      <div style="display: flex; flex-direction: column; gap: 2rem;">
+        <div>
+          <h2 style="color: var(--gold-light); margin-bottom: 1rem; font-size: 1.3rem;">🏛️ World Resource Tiles (Lv. 1 – 9 Yield & Garrison)</h2>
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Lv</th>
+                  <th>Name</th>
+                  <th>Base Yield / hr</th>
+                  <th>Garrison Squads</th>
+                  <th>Hero Lv</th>
+                  <th>Garrison Troops</th>
+                  <th>Durability</th>
+                  <th>Fame / Drill EXP</th>
+                </tr>
+              </thead>
+              <tbody id="tilesTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h2 style="color: var(--gold-light); margin-bottom: 1rem; font-size: 1.3rem;">🏰 City Building Caps & Unlock Guide</h2>
+          <div id="buildingsGrid" class="cards-grid">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: ETHICAL CHARTER & PITY -->
+    <div id="tab-charter" class="tab-pane">
+      <div class="charter-container">
+        <div class="charter-card">
+          <h3>🛡️ Titans Gate Fair Play & Pity Guarantee</h3>
+          <p>Titans Gate is engineered strictly for tactical depth, strategic maneuvering, and fair competitive mastery. We reject pay-to-win acceleration mechanics in favor of transparent odds and deterministic safety nets.</p>
+          <div class="highlight-box">
+            ✨ 30-Pull 5★ Hard Pity & 100-Pull Apex Core 5★ Hard Pity across all permanent and temple coin packs.
+          </div>
+          <ul>
+            <li><strong>Hard Pity Protection:</strong> Guaranteed 5★ legendary unit every 30 pulls. Apex Core elite units guaranteed at 100 pulls.</li>
+            <li><strong>Zero March Speedups:</strong> Strategic positioning and geographic movement are absolute. No instant teleportation or paid speedups.</li>
+            <li><strong>Zero Paid Combat Buffs:</strong> Cash shops never sell stat boosts or combat multipliers. Victory belongs exclusively to squad synergy, skill rotation, and tactical range execution.</li>
+          </ul>
+        </div>
+
+        <div class="charter-card">
+          <h3>🔄 Season Carryover & Skill Refund Rules</h3>
+          <p>When competitive seasons conclude, your progress and tactical investments are fully honored:</p>
+          <ul>
+            <li><strong>Skill EXP Refund Window:</strong> 72-hour refund window at season start allowing 100% reallocation of skill experience points without penalty.</li>
+            <li><strong>Progress Continuity:</strong> Unlocked immortal rosters, architectural masteries, and permanent pantheon ranks persist across seasonal transitions.</li>
+            <li><strong>Temple Unlocks:</strong> Once a Pantheon Temple reaches Level 5, its dedicated Coin Pack remains unlocked permanently.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Titans Gate Web Wiki & Compendium Engineer — Obsidian & Gold Theme • Powered by Local JSON Data</p>
+  </footer>
+
+  <script>
+    // Live GMT Clock
+    function updateClock() {
+      const now = new Date();
+      document.getElementById('gmtClock').textContent = now.toUTCString().replace('GMT', '').trim() + ' GMT';
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Tab Switching
+    function switchTab(tabId, btnElement) {
+      document.querySelectorAll('.tab-pane').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const pane = document.getElementById('tab-' + tabId);
+      if (pane) pane.classList.add('active');
+      const btn = btnElement || Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick')?.includes(`'${tabId}'`));
+      if (btn) btn.classList.add('active');
+    }
+
+    let globalData = {
+      gods: [],
+      compendium: [],
+      skills: [],
+      buildings: [],
+      tiles: {},
+      banners: {},
+      artCatalog: []
+    };
+
+    let activeGodFilters = { pantheon: 'All', star: 'All', troop: 'All', search: '' };
+    let activeSkillType = 'All';
+    let activeSkillSearch = '';
+
+    // Clean alternate skins in public/assets/gods/skins/ (overridden automatically by ./data/wiki-sync.json)
+    let WIKI_SKINS = {
+      abe_no_seimei: [{ id: 'abe_no_seimei_classic', label: 'Classic' }],
+      ajax: [{ id: 'ajax_classic', label: 'Classic' }],
+      ammit: [{ id: 'ammit_warlord', label: 'Warlord' }],
+      anubis: [
+        { id: 'anubis_1', label: 'Variant I' },
+        { id: 'anubis_2', label: 'Variant II' },
+        { id: 'anubis_3', label: 'Variant III' }
+      ],
+      anuket: [{ id: 'anuket_classic', label: 'Classic' }],
+      bedivere: [{ id: 'bedivere_classic', label: 'Classic' }],
+      bellerophon: [{ id: 'bellerophon_classic', label: 'Classic' }],
+      benkei: [{ id: 'benkei_classic', label: 'Classic' }],
+      boudica: [{ id: 'boudica_classic', label: 'Classic' }],
+      durga: [{ id: 'durga_lion_crest', label: 'Lion Crest' }],
+      eir: [{ id: 'eir_classic', label: 'Classic' }],
+      galahad: [{ id: 'galahad_classic', label: 'Classic' }],
+      hachiman: [{ id: 'hachiman_vermilion_warlord', label: 'Vermilion Warlord' }],
+      hector: [{ id: 'hector_classic', label: 'Classic' }],
+      hermod: [{ id: 'hermod_classic', label: 'Classic' }],
+      hua_mulan: [{ id: 'hua_mulan_classic', label: 'Classic' }],
+      huang_zhong: [{ id: 'huang_zhong_classic', label: 'Classic' }],
+      lagertha: [{ id: 'lagertha_classic', label: 'Classic' }],
+      leonidas: [{ id: 'leonidas_classic', label: 'Classic' }],
+      nasu_no_yoichi: [{ id: 'nasu_no_yoichi_classic', label: 'Classic' }],
+      neith: [{ id: 'neith_classic', label: 'Classic' }],
+      odysseus: [
+        { id: 'odysseus_classic', label: 'Classic' },
+        { id: 'odysseus_scout', label: 'Scout' }
+      ],
+      ragnar_lothbrok: [{ id: 'ragnar_lothbrok_classic', label: 'Classic' }],
+      ratatoskr: [{ id: 'ratatoskr_yggdrasil_rider', label: 'Yggdrasil Rider' }],
+      sphinx: [{ id: 'sphinx_mortal_avatar', label: 'Mortal Avatar' }],
+      sun_tzu: [{ id: 'sun_tzu_classic', label: 'Classic' }],
+      tsukuyomi: [{ id: 'tsukuyomi_lunar_ronin', label: 'Lunar Ronin' }],
+      typhon: [{ id: 'typhon_volcanic_overlord', label: 'Volcanic Overlord' }],
+      zhao_yun: [{ id: 'zhao_yun_classic', label: 'Classic' }]
+    };
+
+    // Fallback Wild Beasts list (overridden automatically by ./data/wiki-sync.json from publish-snapshots.mjs)
+    let WIKI_BEASTS = [
+      { id: 'beast_feathered_jaguar', name: 'Feathered Jaguar', tier: 1, filledSkulls: 1, troop_type: 'Cavalry', attack_range: 1, region: 'Solaris AI Territory', role_identity: 'Feral Pack — Fast jungle stalker ambushing overextended paving squads.' },
+      { id: 'beast_snow_lion', name: 'Snow Lion', tier: 1, filledSkulls: 1, troop_type: 'Cavalry', attack_range: 1, region: 'Bodhisattva AI Territory', role_identity: 'Feral Pack — Peaceful mountain shrine guardian that retaliates fiercely if raided.' },
+      { id: 'beast_stymphalian_flock', name: 'Stymphalian Flock', tier: 1, filledSkulls: 1, troop_type: 'Archers', attack_range: 3, region: 'Aegean Coast (Greek)', role_identity: 'Feral Pack — Bronze-beaked aerial flock harrying early paving squads from afar.' },
+      { id: 'beast_frost_wolf_pack', name: 'Frost Wolf Pack', tier: 1, filledSkulls: 1, troop_type: 'Cavalry', attack_range: 2, region: 'Frost-Fjord (Norse)', role_identity: 'Feral Pack — Swift northern wolf pack ambushing isolated resource harvesters.' },
+      { id: 'beast_dune_scarab_swarm', name: 'Dune Scarab Swarm', tier: 1, filledSkulls: 1, troop_type: 'Infantry', attack_range: 1, region: 'Nile Basin (Egyptian)', role_identity: 'Feral Pack — Chitinous desert swarm overwhelming careless early-game garrisons.' },
+      { id: 'beast_cu_sith_pack', name: 'Cu Sith Pack', tier: 1, filledSkulls: 1, troop_type: 'Cavalry', attack_range: 2, region: 'Avalon Highlands (Celtic)', role_identity: 'Feral Pack — Spectral highland hounds darting out of the mist to flank vanguards.' },
+      { id: 'beast_jade_mist_yaoguai', name: 'Jade Mist Yaoguai', tier: 1, filledSkulls: 1, troop_type: 'Mystic', attack_range: 3, region: 'Jade Riverlands (Huaxia)', role_identity: 'Feral Pack — Shifting river-mist spirits hexing unwary scouts along lowland paths.' },
+      { id: 'beast_kappa_pack', name: 'Kappa Pack', tier: 1, filledSkulls: 1, troop_type: 'Infantry', attack_range: 1, region: 'Storm Archipelago (Kami)', role_identity: 'Feral Pack — Amphibious river-imp pack ambushing shoreline paving expeditions.' },
+      { id: 'beast_cinder_hounds', name: 'Cinder Hounds', tier: 1, filledSkulls: 1, troop_type: 'Cavalry', attack_range: 1, region: 'Deva AI Territory', role_identity: 'Feral Pack — Ember-jawed shock-hounds charging frontline formations at point-blank range.' },
+      { id: 'beast_bronze_automaton', name: 'Bronze Automaton', tier: 1, filledSkulls: 1, troop_type: 'Infantry', attack_range: 1, region: 'Ancient Ruins', role_identity: 'Ruin Construct — Tireless bronze sentinel guarding forgotten relic vaults.' },
+      { id: 'beast_runic_stone_golem', name: 'Runic Stone Golem', tier: 1, filledSkulls: 1, troop_type: 'Infantry', attack_range: 1, region: 'Ancient Ruins', role_identity: 'Ruin Construct — Heavy runic monolith absorbing early siege and melee strikes.' },
+      { id: 'beast_terracotta_sentinel', name: 'Terracotta Sentinel', tier: 1, filledSkulls: 1, troop_type: 'Infantry', attack_range: 2, region: 'Ancient Ruins', role_identity: 'Ruin Construct — Polearm-wielding clay guardian holding ancient tomb corridors.' },
+      { id: 'beast_nemean_lion', name: 'Nemean Lion', tier: 2, filledSkulls: 2, troop_type: 'Infantry', attack_range: 1, region: 'Aegean Coast (Greek)', role_identity: 'Lair Guardian — Armor-wall tank absorbing frontline burst damage.' },
+      { id: 'beast_frost_troll', name: 'Frost Troll', tier: 2, filledSkulls: 2, troop_type: 'Infantry', attack_range: 1, region: 'Frost-Fjord (Norse)', role_identity: 'Lair Guardian — Heavy Siege wall-breaker ideal for cracking fort durability.' },
+      { id: 'beast_bennu_phoenix', name: 'Bennu Phoenix', tier: 2, filledSkulls: 2, troop_type: 'Archers', attack_range: 4, region: 'Nile Basin (Egyptian)', role_identity: 'Lair Guardian — Support guardian that heals nearby allied Wounded Pools.' },
+      { id: 'beast_kelpie', name: 'Kelpie', tier: 2, filledSkulls: 2, troop_type: 'Cavalry', attack_range: 2, region: 'Avalon Highlands (Celtic)', role_identity: 'Lair Guardian — Swift water-horse boosting allied Cavalry march & combat speed.' },
+      { id: 'beast_qilin', name: 'Qilin', tier: 2, filledSkulls: 2, troop_type: 'Cavalry', attack_range: 2, region: 'Jade Riverlands (Huaxia)', role_identity: 'Lair Guardian — Auspicious guardian boosting march speed & cleansing debuffs.' },
+      { id: 'beast_komainu', name: 'Komainu', tier: 2, filledSkulls: 2, troop_type: 'Infantry', attack_range: 1, region: 'Storm Archipelago (Kami)', role_identity: 'Lair Guardian — Fierce 3×3 garrison defender protecting allied tiles and forts.' },
+      { id: 'beast_golden_garuda', name: 'Golden Garuda', tier: 2, filledSkulls: 2, troop_type: 'Archers', attack_range: 4, region: 'Bodhisattva AI Territory', role_identity: 'Sacred mountain shrine guardian commanding sky-piercing aerial strikes.' },
+      { id: 'beast_airavata', name: 'Airavata', tier: 2, filledSkulls: 2, troop_type: 'Infantry', attack_range: 1, region: 'Deva AI Territory', role_identity: 'White War-Elephant marching alongside Deva AI armies as a living Siege ram.' },
+      { id: 'beast_cipactli', name: 'Cipactli', tier: 2, filledSkulls: 2, troop_type: 'Infantry', attack_range: 1, region: 'Solaris AI Territory', role_identity: 'Primordial Crocodile-Monster guarding wetland and swamp passes.' },
+      { id: 'beast_lernaean_hydra', name: 'Lernaean Hydra', tier: 3, filledSkulls: 3, troop_type: 'Mystic', attack_range: 3, region: 'Aegean Coast (Greek)', role_identity: 'Pass Warden — Regenerates troops every round, punishing low-DPS attrition.' },
+      { id: 'beast_hraesvelgr', name: 'Hraesvelgr', tier: 3, filledSkulls: 3, troop_type: 'Archers', attack_range: 4, region: 'Frost-Fjord (Norse)', role_identity: 'Roaming Eagle — Fast-moving wind AoE threat patrolling northern fjord approaches.' },
+      { id: 'beast_serpopard', name: 'Serpopard', tier: 3, filledSkulls: 3, troop_type: 'Cavalry', attack_range: 2, region: 'Nile Basin (Egyptian)', role_identity: 'Pass Warden — High Fortitude & venom-inflicting chokepoint defender.' },
+      { id: 'beast_welsh_red_dragon', name: 'Welsh Red Dragon', tier: 3, filledSkulls: 3, troop_type: 'Cavalry', attack_range: 2, region: 'Avalon Highlands (Celtic)', role_identity: 'Pass Warden — Fiery AoE guardian holding highland mountain passes.' },
+      { id: 'beast_qinglong', name: 'Qinglong', tier: 3, filledSkulls: 3, troop_type: 'Mystic', attack_range: 3, region: 'Jade Riverlands (Huaxia)', role_identity: 'Azure Dragon of the East — Compass Pass Warden unleashing storm-lightning.' },
+      { id: 'beast_baihu', name: 'Baihu', tier: 3, filledSkulls: 3, troop_type: 'Cavalry', attack_range: 2, region: 'Jade Riverlands (Huaxia)', role_identity: 'White Tiger of the West — Compass Pass Warden with lethal ambush fangs.' },
+      { id: 'beast_zhuque', name: 'Zhuque', tier: 3, filledSkulls: 3, troop_type: 'Archers', attack_range: 4, region: 'Jade Riverlands (Huaxia)', role_identity: 'Vermilion Bird of the South — Compass Pass Warden raining solar embers.' },
+      { id: 'beast_xuanwu', name: 'Xuanwu', tier: 3, filledSkulls: 3, troop_type: 'Infantry', attack_range: 1, region: 'Jade Riverlands (Huaxia)', role_identity: 'Black Tortoise of the North — Unbreakable Compass Pass Warden bastion.' },
+      { id: 'beast_gashadokuro', name: 'Gashadokuro', tier: 3, filledSkulls: 3, troop_type: 'Infantry', attack_range: 1, region: 'Storm Archipelago (Kami)', role_identity: 'Roaming Skeleton — Heavy melee terror roaming coastal storm ruins.' },
+      { id: 'beast_naga_king', name: 'Naga King', tier: 3, filledSkulls: 3, troop_type: 'Mystic', attack_range: 3, region: 'Deva AI Territory', role_identity: 'River-crossing warden guarding key ferry and bridge chokepoints.' },
+      { id: 'beast_hecatoncheires', name: 'Hecatoncheires', tier: 4, filledSkulls: 4, troop_type: 'Infantry', attack_range: 2, region: 'Central Titan Basin', role_identity: 'Multi-hit AoE colossus guarding inner approaches toward Titan\'s Gate.' },
+      { id: 'beast_void_wyrm', name: 'Void Wyrm', tier: 4, filledSkulls: 4, troop_type: 'Mystic', attack_range: 4, region: 'Central Titan Basin', role_identity: 'Cataclysm Behemoth — Roams central basin leylines, threatening paving lines.' }
+    ];
+
+    const CORE_TITAN_BOSS_IDS = new Set(['typhon', 'apophis', 'gonggong', 'surtr', 'fenrir', 'balor']);
+
+    function formatIdToName(id) {
+      return id.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    }
+
+    function parseArtEntryToCompendium(a) {
+      const anc = a.identity_anchor || '';
+      const isTitanBoss = anc.includes('(S1: Titan Enemy)') || CORE_TITAN_BOSS_IDS.has(a.god_id);
+      let pantheon = 'Neutral';
+      if (isTitanBoss || /^Titan\b/i.test(anc)) {
+        pantheon = 'Titan';
+      } else if (a.god_id === 'hachiman') {
+        pantheon = 'Kami';
+      } else {
+        const pm = anc.match(/^(Greek|Norse|Egyptian|Celtic|Huaxia|Kami|Deva|Solaris|Bodhisattva|Titan|Neutral)\b/i);
+        if (pm) pantheon = pm[1].charAt(0).toUpperCase() + pm[1].slice(1).toLowerCase();
+      }
+
+      let starRank = typeof a.star_rank === 'number' ? a.star_rank : (a.rarity || 5);
+      if (typeof a.star_rank !== 'number') {
+        const starM = anc.match(/\b(10|9|8|7|6|5|4|3|2|1)★/);
+        const wordStarM = anc.match(/\b(10|9|8|7|6|5|4|3|2|1)-Star\b/i);
+        if (starM) starRank = parseInt(starM[1], 10);
+        else if (wordStarM) starRank = parseInt(wordStarM[1], 10);
+        else if (/\b(Apex|Overlord|Primordial)\b/i.test(anc)) starRank = 10;
+        else if (/\bSynergy\b/i.test(anc)) starRank = 9;
+        else if (/\bTemple\b/i.test(anc) && a.rarity === 5) starRank = 8;
+      }
+
+      let troopType = a.troop_type || 'Infantry';
+      if (!a.troop_type) {
+        if (/\bCavalry\b|\bOutrider\b|\bRunner\b|\bCourier\b|\bLancer\b|\bScout\b/i.test(anc)) troopType = 'Cavalry';
+        else if (/\bArchers?\b|\bSlinger\b|\bBowman\b|\bSkirmisher\b|\bMarksman\b/i.test(anc)) troopType = 'Archers';
+        else if (/\bMystic\b|\bPriest\b|\bSadhu\b|\bChanter\b|\bAcolyte\b|\bSeer\b|\bHarbinger\b/i.test(anc)) troopType = 'Mystic';
+        if (a.god_id === 'hachiman') troopType = 'Archers';
+      }
+
+      let debutTag = 'Upcoming';
+      if (isTitanBoss) debutTag = 'S1 Titan Boss';
+      else if (anc.includes('(S1: Map AI)') || anc.includes('S1 Map AI')) debutTag = 'S1 Map AI';
+      else if (/^Titan Coalition/i.test(anc)) debutTag = 'Season 1';
+      else if (/\bSeason 2\b|\bS2\b/i.test(anc)) debutTag = 'Season 2';
+      else if (/\bCoin\b/i.test(anc)) debutTag = 'Season 2';
+
+      const ART_LEGENDARY_COSTS = {
+        // Agile enablers / supports / healers / land-takers (2.0-2.5)
+        guanyin: 2.5, quetzalcoatl: 2.5, baldur: 2.5, inari: 2.5, ganesha: 2.5,
+        morgan_le_fay: 2.5, osiris: 2.5, hanuman: 2.0, pachacuti: 2.5, manjushri: 2.5,
+        tsukuyomi: 2.5, lugh: 2.5, artemis: 2.5, nezha: 2.5, heimdall: 2.5, loki: 2.5,
+        // Balanced core bruisers / strikers (3.0)
+        indra: 3.0, cu_chulainn: 3.0, durga: 3.0, erlang_shen: 3.0, hades: 3.0,
+        heracles: 3.0, sekhmet: 3.0, seth: 3.0, hunahpu: 3.0, arjuna: 3.0,
+        hachiman: 3.0, ao_guang: 3.0, fudo_myoo: 3.0, shuten_doji: 3.0, yamantaka: 3.0,
+        // Heavy nuke / carry titans (3.5-4.0)
+        typhon: 4.0, apophis: 4.0, surtr: 4.0, kali: 3.5, huitzilopochtli: 3.5,
+        tezcatlipoca: 3.5, mahakala: 4.0, hou_yi: 3.5, gonggong: 3.5, fenrir: 3.5,
+        ravana: 3.5, yama: 3.5, mictlantecuhtli: 3.5, balor: 3.5
+      };
+
+      const ART_TACTICAL_RANGES = {
+        // Select polearm / commander Infantry at 3
+        pachacuti: 3, fudo_myoo: 3, osiris: 3, heracles: 2, surtr: 2,
+        // Select heavy shock-charger Cavalry at 1
+        fenrir: 1, sekhmet: 1, tezcatlipoca: 1, mahakala: 1,
+        // Select elite sniper Archers at 5
+        hou_yi: 5, arjuna: 5, artemis: 5, balor: 5, tsukuyomi: 5,
+        // Select frontline battle-Mystics at 2 and elite backline Mystics at 5
+        ganesha: 2, baldur: 2, morgan_le_fay: 5, guanyin: 5, quetzalcoatl: 4
+      };
+
+      let hash = 2166136261;
+      for (let i = 0; i < a.god_id.length; i++) {
+        hash ^= a.god_id.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+      const h = Math.abs(hash) % 10;
+
+      // IC/IB Role-Based Astral Cost (1.0 - 4.0 in 0.5 increments)
+      let cost = ART_LEGENDARY_COSTS[a.god_id];
+      if (cost === undefined) {
+        const isEnabler = /\b(Heal|Support|Compassion|Light|Prosperity|Wind|Scout|Swift|Chanter|Priest|Seer|Runner|Courier|Acolyte|Justice|Wisdom|Moon|Hunt|Craft)\b/i.test(anc);
+        const isHeavyCarry = /\b(Primordial|Cataclysm|Overlord|Destroyer|Fury|War|Wrath|Chaos|Underworld|Death|Titan|Dragon|Colossus|Champion|Raider)\b/i.test(anc);
+        if (starRank >= 8) {
+          if (isEnabler) cost = starRank === 8 ? 2.0 : 2.5;
+          else if (isHeavyCarry) cost = starRank === 10 ? 4.0 : 3.5;
+          else cost = 3.0;
+        } else if (starRank >= 5) {
+          if (isEnabler) cost = h < 4 ? 2.0 : 2.5;
+          else if (isHeavyCarry) cost = starRank >= 7 ? 3.5 : 3.0;
+          else cost = h < 5 ? 2.5 : 3.0;
+        } else if (starRank === 4) {
+          cost = isHeavyCarry && h < 3 ? 2.5 : h < 7 ? 2.0 : 1.5;
+        } else if (starRank === 3) {
+          cost = isHeavyCarry && h === 0 ? 2.5 : h < 5 ? 2.0 : 1.5;
+        } else if (starRank === 2) {
+          cost = h < 6 ? 1.5 : 1.0;
+        } else {
+          cost = 1.0;
+        }
+      }
+
+      // Tactical Attack Range (1-5) with strategic exceptions
+      let attackRange = ART_TACTICAL_RANGES[a.god_id];
+      if (attackRange === undefined) {
+        if (troopType === 'Infantry') {
+          if (/\b(Polearm|Halberd|Spear|Glaive|Emperor|Shogun|Commander|Seneschal|General)\b/i.test(anc) && h < 4) attackRange = 3;
+          else attackRange = h < 6 ? 1 : 2;
+        } else if (troopType === 'Cavalry') {
+          if (/\b(Shock|Charger|Lancer|Raider|Juggernaut|Fury|Wolf|Lioness)\b/i.test(anc) && h < 3) attackRange = 1;
+          else attackRange = h < 6 ? 2 : 3;
+        } else if (troopType === 'Archers') {
+          if (starRank >= 6 && /\b(Sniper|Marksman|Celestial Archer|Supreme|Hunt)\b/i.test(anc)) attackRange = 5;
+          else if (/\b(Skirmisher|Slinger|Javelin|Levy)\b/i.test(anc) || (starRank <= 2 && h < 4)) attackRange = 2;
+          else attackRange = h < 5 ? 3 : 4;
+        } else if (troopType === 'Mystic') {
+          if (starRank >= 6 && /\b(Sorceress|Oracle|Transcendent|Grand|Sage)\b/i.test(anc) && h < 4) attackRange = 5;
+          else if (/\b(Battle|Plate|Shield|Guard|Warrior|Knight)\b/i.test(anc) && h < 5) attackRange = 2;
+          else attackRange = h < 5 ? 3 : 4;
+        } else {
+          attackRange = 2;
+        }
+      }
+
+      return {
+        id: a.god_id,
+        name: formatIdToName(a.god_id),
+        pantheon,
+        rarity: Math.min(5, starRank),
+        star_rank: starRank,
+        sub_tier: V74_RANK_NAMES[starRank] || 'Hero',
+        troop_type: troopType,
+        attack_range: attackRange,
+        cost,
+        preferred_slot: troopType === 'Archers' ? 'Rear' : troopType === 'Mystic' ? 'Center' : 'Front',
+        portrait_webp: a.portrait_webp || `assets/gods/${a.god_id}.webp`,
+        availability: debutTag === 'Season 1' ? 'season_1' : 'upcoming',
+        debut_tag: debutTag,
+        role_identity: anc || `${pantheon} ${starRank}★ ${troopType}`,
+        base_stats: {
+          might: 60 + starRank * 6,
+          fortitude: 58 + starRank * 6,
+          wisdom: 55 + starRank * 6,
+          agility: 55 + starRank * 5,
+          siege: 45 + starRank * 4
+        }
+      };
+    }
+
+    async function initWiki() {
+      const grid = document.getElementById('godsGrid');
+      if (grid && !grid.children.length) {
+        grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--gold-light); padding: 3rem; font-size: 1.1rem;">Loading Immortals Compendium...</div>`;
+      }
+      try {
+        const cacheBust = Date.now();
+        const [godsRes, artRes, skillsRes, buildingsRes, tilesRes, bannersRes, syncRes] = await Promise.all([
+          fetch(`./data/gods.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/art-catalog.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/skills.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/buildings.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/tiles.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/banners.json?v=${cacheBust}`, { cache: 'no-store' }),
+          fetch(`./data/wiki-sync.json?v=${cacheBust}`, { cache: 'no-store' }).catch(() => ({ ok: false }))
+        ]);
+
+        if (!godsRes.ok) throw new Error(`HTTP ${godsRes.status} loading gods.json`);
+        if (!skillsRes.ok) throw new Error(`HTTP ${skillsRes.status} loading skills.json`);
+        if (!buildingsRes.ok) throw new Error(`HTTP ${buildingsRes.status} loading buildings.json`);
+        if (!tilesRes.ok) throw new Error(`HTTP ${tilesRes.status} loading tiles.json`);
+        if (!bannersRes.ok) throw new Error(`HTTP ${bannersRes.status} loading banners.json`);
+
+        globalData.gods = await godsRes.json();
+        globalData.artCatalog = artRes.ok ? await artRes.json() : [];
+        globalData.skills = await skillsRes.json();
+        globalData.buildings = await buildingsRes.json();
+        globalData.tiles = await tilesRes.json();
+        globalData.banners = await bannersRes.json();
+        const wikiSync = syncRes && syncRes.ok ? await syncRes.json() : null;
+
+        if (wikiSync) {
+          if (Array.isArray(wikiSync.beasts) && wikiSync.beasts.length > 0) {
+            WIKI_BEASTS = wikiSync.beasts;
+          }
+          if (wikiSync.skins && typeof wikiSync.skins === 'object' && Object.keys(wikiSync.skins).length > 0) {
+            WIKI_SKINS = wikiSync.skins;
+          }
+        }
+
+        const artMap = new Map(globalData.artCatalog.map(a => [a.god_id, a]));
+        const godMap = new Map();
+
+        const combined = globalData.gods.map(g => {
+          godMap.set(g.id, g);
+          const art = artMap.get(g.id);
+          const debutTag = g.availability === 'overlord_s3_locked' ? 'Season 3' : 'Season 1';
+          return {
+            ...g,
+            portrait_webp: g.portrait_webp || (art && art.portrait_webp) || `assets/gods/${g.id}.webp`,
+            debut_tag: debutTag,
+            entry_kind: 'immortal'
+          };
+        });
+
+        for (const a of globalData.artCatalog) {
+          if (!a.god_id || a.god_id.startsWith('beast_') || a.god_id.startsWith('outlaw_') || a.is_outlaw || a.faction === 'outlaw' || a.category === 'outlaws' || (a.portrait_webp || '').startsWith('assets/beasts/')) {
+            continue;
+          }
+          if (!godMap.has(a.god_id)) {
+            godMap.set(a.god_id, true);
+            combined.push({ ...parseArtEntryToCompendium(a), entry_kind: 'immortal' });
+          }
+        }
+
+        // On-disk-only cards synced via wiki-sync.json (or fallback)
+        const extraOnDisk = (wikiSync && Array.isArray(wikiSync.extra_immortals) && wikiSync.extra_immortals.length > 0)
+          ? wikiSync.extra_immortals
+          : [
+              { id: 'balor', name: 'Balor', pantheon: 'Titan', rarity: 5, star_rank: 9, sub_tier: 'Synergy', troop_type: 'Archers', attack_range: 5, cost: 3.5, preferred_slot: 'Rear', portrait_webp: 'assets/gods/balor.webp', debut_tag: 'S1 Titan Boss', role_identity: 'Celtic/Titan Synergy Archer — Evil Eye Heavy Nuke (S1 Titan Coalition Boss Debut).', base_stats: { might: 98, fortitude: 84, wisdom: 102, agility: 86, siege: 78 } },
+              { id: 'heimdall', name: 'Heimdall', pantheon: 'Norse', rarity: 5, star_rank: 10, sub_tier: 'Apex', troop_type: 'Cavalry', attack_range: 2, cost: 2.5, preferred_slot: 'Center', portrait_webp: 'assets/gods/heimdall.webp', debut_tag: 'Upcoming', role_identity: 'Norse Apex Cavalry — Bifrost Damage Reduction & Watchman of Asgard.', base_stats: { might: 104, fortitude: 110, wisdom: 92, agility: 98, siege: 80 } },
+              { id: 'loki', name: 'Loki', pantheon: 'Norse', rarity: 5, star_rank: 10, sub_tier: 'Apex', troop_type: 'Archers', attack_range: 4, cost: 2.5, preferred_slot: 'Rear', portrait_webp: 'assets/gods/loki.webp', debut_tag: 'Season 2', role_identity: 'Norse Apex Archers — Chaos & Debuff Disruption (Season 2 Titan Enemy).', base_stats: { might: 92, fortitude: 82, wisdom: 112, agility: 106, siege: 74 } },
+              { id: 'arthurian_guard_3star', name: 'Arthurian Guard', pantheon: 'Celtic', rarity: 3, star_rank: 3, sub_tier: 'Elite', troop_type: 'Infantry', attack_range: 2, cost: 1.5, preferred_slot: 'Front', portrait_webp: 'assets/gods/full/arthurian_guard_3star.webp', debut_tag: 'Upcoming', role_identity: 'Celtic 3★ Rare Infantry — Armored Camelot Vanguard.', base_stats: { might: 78, fortitude: 84, wisdom: 65, agility: 70, siege: 62 } }
+            ];
+        for (const ex of extraOnDisk) {
+          if (!godMap.has(ex.id)) {
+            godMap.set(ex.id, true);
+            combined.push({ ...ex, entry_kind: 'immortal' });
+          }
+        }
+
+        const OUTLAW_NAME_OVERRIDES = {
+          outlaw_cretan_slinger: 'Cretan Bowman',
+          outlaw_peloponnesian_poacher: 'Arcadian Poacher'
+        };
+        const seenBeasts = new Set();
+        for (const b of WIKI_BEASTS) {
+          const isOutlaw = Boolean(b.faction === 'outlaw' || b.isOutlaw || b.pantheon === 'Outlaws' || (b.id && b.id.startsWith('outlaw_')));
+          seenBeasts.add(b.id);
+          combined.push({
+            ...b,
+            name: OUTLAW_NAME_OVERRIDES[b.id] || b.name,
+            faction: isOutlaw ? 'outlaw' : 'beast',
+            isOutlaw,
+            pantheon: isOutlaw ? 'Outlaws' : 'Wild Beasts',
+            portrait_webp: `assets/beasts/${b.id}.webp`,
+            debut_tag: isOutlaw ? 'Outlaw' : 'Wild Beast',
+            entry_kind: 'beast'
+          });
+        }
+        // Fallback: ensure any outlaw_* or beast_* registered in art-catalog.json is never dropped if wiki-sync.json is unavailable
+        for (const a of globalData.artCatalog) {
+          if (!a || !a.god_id || seenBeasts.has(a.god_id)) continue;
+          const isOutlaw = Boolean(a.is_outlaw || a.faction === 'outlaw' || a.category === 'outlaws' || a.god_id.startsWith('outlaw_'));
+          const isBeast = Boolean(a.is_beast || a.category === 'beasts' || a.god_id.startsWith('beast_'));
+          if (!isOutlaw && !isBeast) continue;
+          seenBeasts.add(a.god_id);
+          const tier = Number(a.threat_tier) || 1;
+          const roleStr = a.role || '';
+          const troopMatch = roleStr.match(/\((Infantry|Cavalry|Archers|Mystic)\)/i);
+          const troopType = troopMatch ? troopMatch[1] : 'Infantry';
+          const attackRange = troopType === 'Archers' ? (tier >= 2 ? 4 : 3) : troopType === 'Mystic' ? 3 : troopType === 'Cavalry' ? 2 : 1;
+          const cleanName = OUTLAW_NAME_OVERRIDES[a.god_id] || a.god_id.replace(/^(?:beast|outlaw)_/, '').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+          combined.push({
+            id: a.god_id,
+            name: cleanName,
+            faction: isOutlaw ? 'outlaw' : 'beast',
+            isOutlaw,
+            pantheon: isOutlaw ? 'Outlaws' : 'Wild Beasts',
+            tier,
+            filledSkulls: tier,
+            troop_type: troopType,
+            attack_range: attackRange,
+            region: a.region || 'Frontier Wilds',
+            role_identity: roleStr || (isOutlaw ? (tier >= 2 ? 'Outlaw Captain' : 'Outlaw Roamer') : 'Wild Beast'),
+            portrait_webp: a.portrait_webp || `assets/beasts/${a.god_id}.webp`,
+            debut_tag: isOutlaw ? 'Outlaw' : 'Wild Beast',
+            entry_kind: 'beast'
+          });
+        }
+
+        globalData.compendium = combined;
+
+        buildPantheonPills();
+        renderGods();
+        renderSkills();
+        renderTiles();
+        renderBuildings();
+      } catch (err) {
+        console.error('Failed to load wiki data:', err);
+        if (grid) {
+          grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: #ef4444; padding: 3rem;">
+            Failed to load Immortals data. Please verify wiki server at :5174.
+            <br><button class="filter-pill" style="margin-top: 1rem;" onclick="initWiki()">Retry</button>
+          </div>`;
+        }
+      }
+    }
+
+    function buildPantheonPills() {
+      const pantheons = ['All', 'Greek', 'Norse', 'Egyptian', 'Celtic', 'Huaxia', 'Kami', 'Deva', 'Solaris', 'Bodhisattva', 'Titan', 'Neutral', 'Wild Beasts', 'Outlaws'];
+      const container = document.getElementById('pantheonFilters');
+      container.innerHTML = pantheons.map((p, idx) => `
+        <button class="filter-pill ${idx === 0 ? 'active' : ''}" onclick="setGodFilter('pantheon', '${p}', this)">${p}</button>
+      `).join('');
+    }
+
+    function setGodFilter(category, val, el) {
+      activeGodFilters[category] = val;
+      el.parentElement.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+      renderGods();
+    }
+
+    function filterGods() {
+      activeGodFilters.search = document.getElementById('godSearch').value.toLowerCase();
+      renderGods();
+    }
+
+    const V74_PANTHEONS = {
+      Norse:    { primary: '#38bdf8', secondary: '#cbd5e1', glow: 'rgba(56,189,248,0.45)' },
+      Greek:    { primary: '#f8fafc', secondary: '#d4af37', glow: 'rgba(248,250,252,0.4)' },
+      Egyptian: { primary: '#facc15', secondary: '#b45309', glow: 'rgba(250,204,21,0.45)' },
+      Celtic:   { primary: '#10b981', secondary: '#e2e8f0', glow: 'rgba(16,185,129,0.45)' },
+      Huaxia:   { primary: '#a855f7', secondary: '#d97706', glow: 'rgba(168,85,247,0.45)' },
+      Kami:     { primary: '#ef4444', secondary: '#f59e0b', glow: 'rgba(239,68,68,0.45)' },
+      Neutral:  { primary: '#94a3b8', secondary: '#e2e8f0', glow: 'rgba(148,163,184,0.38)' },
+      Titan:    { primary: '#27272a', secondary: '#f59e0b', glow: 'rgba(239,68,68,0.48)', rim: '0 0 0 1px rgba(161,161,170,0.45), inset 0 0 0 1px rgba(245,158,11,0.35)' },
+      Deva:     { primary: '#f97316', secondary: '#d4af37', glow: 'rgba(249,115,22,0.48)' },
+      Solaris:  { primary: '#14b8a6', secondary: '#f59e0b', glow: 'rgba(20,184,166,0.48)' },
+      Bodhisattva: { primary: '#f472b6', secondary: '#d4af37', glow: 'rgba(244,114,182,0.48)' },
+    };
+
+    const V74_RANK_NAMES = {
+      1: 'Levy', 2: 'Veteran', 3: 'Vanguard', 4: 'Champion', 5: 'Hero',
+      6: 'Exalted', 7: 'Paragon', 8: 'Ascendant', 9: 'Deity', 10: 'Sovereign'
+    };
+
+    const V74_RANK_COLORS = {
+      1: '#92400e', 2: '#d97706', 3: '#94a3b8', 4: '#e2e8f0', 5: '#fde047',
+      6: '#10b981', 7: '#38bdf8', 8: '#a855f7', 9: '#ef4444', 10: '#fbbf24'
+    };
+
+    const V74_RANK_FONT_COLORS = {
+      1: '#B06D3E', 2: '#DF9352', 3: '#94a3b8', 4: '#e2e8f0', 5: '#fde047',
+      6: '#10b981', 7: '#38bdf8', 8: '#a855f7', 9: '#ef4444', 10: '#fbbf24'
+    };
+
+    function getV74CornerSvg(pantheonKey) {
+      switch (pantheonKey) {
+        case 'greek':
+          return '<path d="M 2 20 L 2 2 L 20 2 M 2 14 L 7 14 L 7 8 L 13 8 L 13 12 L 10 12 L 10 10 M 14 2 L 14 5 L 18 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>';
+        case 'norse':
+          return '<path d="M 2 18 L 2 2 L 18 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 4 13 L 10 7 L 13 10 L 7 16 M 13 4 L 7 10 L 10 13 L 16 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><circle cx="5.5" cy="5.5" r="1.3" fill="currentColor"/>';
+        case 'egyptian':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 2 15 L 6 15 L 6 11 L 11 11 L 11 6 L 15 6 L 15 2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="square"/><circle cx="6.5" cy="6.5" r="1.5" fill="currentColor"/>';
+        case 'celtic':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 5.5 17.5 L 5.5 5.5 L 10 5.5 L 10 13.5 L 5.5 13.5 M 17.5 5.5 L 5.5 5.5 L 5.5 10 L 13.5 10 L 13.5 5.5" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="square"/>';
+        case 'huaxia':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 2 14 L 6 14 L 6 18 L 10 18 L 10 10 L 18 10 L 18 6 L 14 6 L 14 2 M 6 10 L 6 6 L 10 6" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="square"/>';
+        case 'kami':
+          return '<path d="M 2 18 A 16 16 0 0 0 18 2 M 2 13 A 11 11 0 0 0 13 2 M 2 8 A 6 6 0 0 0 8 2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/><path d="M 2 18 L 2 2 L 18 2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/><circle cx="4.5" cy="4.5" r="1.2" fill="currentColor"/>';
+        case 'neutral':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="square"/><path d="M 2 14 A 12 12 0 0 0 14 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M 2 9 A 7 7 0 0 0 9 2 M 6 6 L 12 12 M 9 2 L 9 5 M 2 9 L 5 9" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/><polygon points="6.5,4.2 7.4,5.6 8.8,6.5 7.4,7.4 6.5,8.8 5.6,7.4 4.2,6.5 5.6,5.6" fill="currentColor"/>';
+        case 'titan':
+          return '<path d="M 2 21 L 2 2 L 21 2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="square"/><path d="M 2 16 L 6 12 L 5 8 L 10 10 L 8 5 L 12 6 L 16 2" fill="none" stroke="#ef4444" stroke-width="1.7"/><polygon points="4.5,4.5 9.5,6.2 6.2,9.5" fill="currentColor"/><circle cx="11.5" cy="11.5" r="1.4" fill="#ef4444"/>';
+        case 'deva':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 2 14 Q 8 14 10 10 Q 14 8 14 2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M 4 11 Q 7 7 11 4" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/><circle cx="5.5" cy="5.5" r="1.4" fill="currentColor"/>';
+        case 'solaris':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/><path d="M 2 15 L 6 15 L 6 11 L 10 11 L 10 6 L 15 6 L 15 2 M 4 10 L 4 4 L 10 4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/><circle cx="6" cy="6" r="1.3" fill="currentColor"/>';
+        case 'bodhisattva':
+          return '<path d="M 2 20 L 2 2 L 20 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M 2 15 C 6 15, 6 10, 10 10 C 10 6, 15 6, 15 2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M 3 10 Q 6 6 10 3" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/><circle cx="5.5" cy="5.5" r="1.35" fill="currentColor"/>';
+        default:
+          return '<path d="M 2 16 L 2 2 L 16 2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="square"/>';
+      }
+    }
+
+    function getV74Tier(g) {
+      if (typeof g.star_rank === 'number' && g.star_rank >= 1 && g.star_rank <= 10) return g.star_rank;
+      const st = (g.sub_tier || '').toLowerCase();
+      if (st.includes('sovereign') || st.includes('apex') || st.includes('overlord') || st.includes('10')) return 10;
+      if (st.includes('deity') || st.includes('synergy') || st.includes('9')) return 9;
+      if (st.includes('ascendant') || st.includes('temple') || st.includes('8')) return 8;
+      if (st.includes('paragon') || st.includes('legendary') || st.includes('7')) return 7;
+      if (st.includes('exalted') || st.includes('epic') || st.includes('6')) return 6;
+      if (st.includes('hero') || st.includes('5')) return 5;
+      if (st.includes('champion') || st.includes('elite') || st.includes('4')) return 4;
+      if (st.includes('vanguard') || st.includes('3')) return 3;
+      if (st.includes('veteran') || st.includes('adept') || st.includes('2')) return 2;
+      if (st.includes('levy') || st.includes('initiate') || st.includes('1')) return 1;
+      return g.rarity === 5 ? 10 : (g.rarity || 5);
+    }
+
+    function normalizeTroopIconKey(troopType) {
+      const t = (troopType || '').toLowerCase();
+      if (t.includes('cav')) return 'cavalry';
+      if (t.includes('arch')) return 'archers';
+      if (t.includes('mys') || t.includes('mage')) return 'mystic';
+      return 'infantry';
+    }
+
+    function renderV74Card(g, buildTimestamp) {
+      const theme = V74_PANTHEONS[g.pantheon] || V74_PANTHEONS.Norse;
+      const tier = getV74Tier(g);
+      const isSovereign = tier === 10;
+      const rankColor = V74_RANK_COLORS[tier] || '#fbbf24';
+      const rankFontColor = V74_RANK_FONT_COLORS[tier] || rankColor;
+      const pantheonKey = (g.pantheon || 'Norse').toLowerCase();
+      const troopKey = normalizeTroopIconKey(g.troop_type);
+      const isLockedS3 = g.availability === 'overlord_s3_locked';
+      const imgPath = g.portrait_webp ? `./${g.portrait_webp}?v=${buildTimestamp}` : `./assets/gods/${g.id}.webp?v=${buildTimestamp}`;
+
+      const row1 = tier >= 9 ? 5 : tier >= 7 ? 4 : tier >= 5 ? 3 : tier;
+      const row2 = tier >= 10 ? 5 : tier === 9 || tier === 8 ? 4 : tier === 7 || tier === 6 ? 3 : tier === 5 ? 2 : 0;
+      const starSrc = `./assets/ui/stars/star_${tier}_filled.png`;
+      const starsHtml = `
+        <div class="v74-stars">
+          <div class="v74-stars-row">${Array.from({ length: row1 }).map(() => `<img src="${starSrc}" alt="★">`).join('')}</div>
+          ${row2 > 0 ? `<div class="v74-stars-row row2">${Array.from({ length: row2 }).map(() => `<img src="${starSrc}" alt="★">`).join('')}</div>` : ''}
+        </div>
+      `;
+
+      const cornerSvg = getV74CornerSvg(pantheonKey);
+      const cornersHtml = [
+        { pos: 'top:7px;left:7px;', tr: 'none' },
+        { pos: 'top:7px;right:7px;', tr: 'scaleX(-1)' },
+        { pos: 'bottom:7px;left:7px;', tr: 'scaleY(-1)' },
+        { pos: 'bottom:7px;right:7px;', tr: 'scale(-1,-1)' },
+      ].map(c => `<svg viewBox="0 0 24 24" style="position:absolute;${c.pos}width:20px;height:20px;color:${theme.secondary};opacity:1;transform:${c.tr};pointer-events:none;z-index:35;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.9));">${cornerSvg}</svg>`).join('');
+
+      const cardShadow = theme.rim
+        ? `${theme.rim}, 0 10px 26px rgba(0,0,0,0.92)`
+        : '0 0 0 1px rgba(0,0,0,0.9), 0 10px 26px rgba(0,0,0,0.85)';
+
+      return `
+        <div class="v74-card" style="border: 2.5px solid ${theme.primary}; box-shadow: ${cardShadow};">
+          <div class="v74-portrait-box" style="box-shadow: inset 0 0 12px ${theme.glow};">
+            <img id="card-img-${g.id}" src="${imgPath}" alt="${g.name}" loading="lazy" style="${isLockedS3 ? 'opacity:0.5; filter:grayscale(45%);' : ''}" onerror="if (!this.dataset.fb) { this.dataset.fb='1'; this.src='./assets/gods/full/${g.id}.webp?v=${buildTimestamp}'; } else if (this.dataset.fb==='1') { this.dataset.fb='2'; this.src='./assets/gods/${g.id}.jpg?v=${buildTimestamp}'; }">
+            <div class="v74-vignette"></div>
+            ${isLockedS3 ? '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:20;"><span style="background:rgba(127,29,29,0.9);border:1px solid #f87171;color:#fecaca;font-size:10px;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase;">🔒 Season 3 Locked</span></div>' : ''}
+          </div>
+          <div class="v74-line2" style="border: 1.5px solid ${theme.secondary};"></div>
+          ${isSovereign
+            ? '<div class="v74-line3 v74-line3-sovereign"></div>'
+            : `<div class="v74-line3" style="border: 1.5px solid ${rankColor};"></div>`
+          }
+          <div class="v74-line4" style="border: 1px solid ${theme.primary}73;"></div>
+          <div class="v74-header">
+            <span class="v74-title" style="${isSovereign ? 'background:linear-gradient(90deg,#FDE047,#34D399,#38BDF8,#C084FC,#FB7185);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.95));' : `color:${rankFontColor};`}">${g.name.toUpperCase()}</span>
+            <div class="v74-underline" style="background:${isSovereign ? 'linear-gradient(90deg,transparent,#FACC15,#10B981,#38BDF8,#A855F7,#EF4444,transparent)' : `linear-gradient(90deg,transparent,${rankColor},transparent)`};"></div>
+          </div>
+          ${cornersHtml}
+          ${starsHtml}
+          <div class="v74-lv-box" style="border-color: ${theme.primary}4d;">
+            <span class="v74-lv" style="${isSovereign ? 'background:linear-gradient(90deg,#FDE047,#34D399,#38BDF8,#C084FC,#FB7185);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.95));' : `color:${rankFontColor};`}">Lv.100</span>
+            <span class="v74-troops">100/100</span>
+          </div>
+          <div class="v74-bottom-hud">
+            <div class="v74-hud-side">
+              <img src="./assets/ui/icons/icon_cost_crystal.png" alt="Cost">
+              <span class="v74-hud-num">${g.cost}</span>
+            </div>
+            <div class="v74-medallion">
+              <div class="v74-medallion-rim" style="border: 2px solid ${theme.primary}cc; box-shadow: 0 0 8px ${theme.primary}aa;"></div>
+              <img src="./assets/ui/medallions/medallion_${pantheonKey}.png" alt="${g.pantheon}">
+            </div>
+            <div class="v74-hud-side right">
+              <img src="./assets/ui/icons/icon_${troopKey}.png" alt="${g.troop_type}">
+              <span class="v74-hud-num">${g.attack_range}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    const BEAST_TIER_THEMES = {
+      1: { roman: 'I', label: 'Feral Pack', l1: '#64748b', l2: '#78716c', l3: '#94a3b8', l4: '#64748b73', font: '#E5E7EB', skullFill: '#E5E7EB', skullStroke: '#475569', corner: '#94a3b8', accent: '#78716c', rim: '#94a3b8', badgeBg: '#0f172a', glow: 'rgba(148,163,184,0.28)' },
+      2: { roman: 'II', label: 'Lair Guardian', l1: '#b45309', l2: '#f59e0b', l3: '#fcd34d', l4: '#b4530973', font: '#FCD34D', skullFill: '#d97706', skullStroke: '#fef08a', corner: '#f59e0b', accent: '#b45309', rim: '#f59e0b', badgeBg: '#1c1206', glow: 'rgba(245,158,11,0.38)' },
+      3: { roman: 'III', label: 'Pass Warden', l1: '#7f1d1d', l2: '#92400e', l3: '#ef4444', l4: '#dc262673', font: '#F87171', skullFill: '#ef4444', skullStroke: '#fecaca', corner: '#b45309', accent: '#ef4444', rim: '#ef4444', badgeBg: '#1f0707', glow: 'rgba(239,68,68,0.45)' },
+      4: { roman: 'IV', label: 'Cataclysm Behemoth', l1: '#18181b', l2: '#f59e0b', l3: '#dc2626', l4: '#f9731673', font: '#FB923C', skullFill: '#fb923c', skullStroke: '#fef08a', corner: '#f59e0b', accent: '#ef4444', rim: '#f97316', badgeBg: '#180904', glow: 'rgba(249,115,22,0.48)', obsidian: true }
+    };
+
+    function renderBeastCard(b, buildTimestamp) {
+      const baseTheme = BEAST_TIER_THEMES[b.tier] || BEAST_TIER_THEMES[1];
+      const isOutlaw = Boolean(b.faction === 'outlaw' || b.isOutlaw || b.pantheon === 'Outlaws' || (b.id && b.id.startsWith('outlaw_')));
+      const t = isOutlaw
+        ? {
+            ...baseTheme,
+            label: b.tier >= 2 ? 'Outlaw Captain' : 'Outlaw Roamer',
+            l1: '#78350F',
+            l2: '#92400E',
+            l3: '#B45309',
+            l4: '#78350F73',
+            font: b.tier >= 2 ? '#FCD34D' : '#FDE68A',
+            skullFill: b.tier >= 2 ? '#F59E0B' : '#D97706',
+            skullStroke: '#FEF3C7',
+            corner: b.tier >= 2 ? '#D97706' : '#B45309',
+            accent: '#92400E',
+            rim: b.tier >= 2 ? '#D97706' : '#B45309',
+            badgeBg: '#1c1008',
+            glow: 'rgba(180,83,9,0.38)'
+          }
+        : baseTheme;
+      const medallionFile = isOutlaw ? 'medallion_outlaw.png' : 'medallion_beast.png';
+      const troopKey = normalizeTroopIconKey(b.troop_type);
+      const imgPath = `./${b.portrait_webp}?v=${buildTimestamp}`;
+      const filled = b.filledSkulls || b.tier;
+
+      const skullsHtml = Array.from({ length: b.tier }).map((_, i) => {
+        const isFilled = i < filled;
+        return `<div class="v74-skull-icon" style="opacity:${isFilled ? 1 : 0.72};filter:${isFilled ? 'drop-shadow(0 2px 4px rgba(0,0,0,0.95))' : 'drop-shadow(0 1px 2px rgba(0,0,0,0.95))'};"><svg viewBox="0 0 24 24" style="width:100%;height:100%;"><path d="M12 2.5C7.3 2.5 4 5.8 4 10.2c0 2.5 1.1 4.6 2.8 5.9l.5 3.1c.1.7.7 1.3 1.5 1.3h6.4c.8 0 1.4-.6 1.5-1.3l.5-3.1c1.7-1.3 2.8-3.4 2.8-5.9C20 5.8 16.7 2.5 12 2.5z" fill="${isFilled ? t.skullFill : 'rgba(9,9,11,0.82)'}" stroke="${t.skullStroke}" stroke-opacity="${isFilled ? 1 : 0.45}" stroke-width="1.4" stroke-linejoin="round"/><circle cx="9.1" cy="10.4" r="1.8" fill="#09090b"/><circle cx="14.9" cy="10.4" r="1.8" fill="#09090b"/><path d="M12 12.6l-1.1 2.2h2.2L12 12.6z" fill="#09090b"/></svg></div>`;
+      }).join('');
+
+      const fangSvg = `<path d="M 2 21 L 2 2 L 21 2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="square" stroke-linejoin="miter"/><path d="M 2 15 L 7 10 L 4 6 L 10 8 L 6 3 L 15 2" fill="none" stroke="${t.accent}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/><polygon points="4.5,4.5 9.2,6.2 6.2,9.2" fill="currentColor"/>`;
+      const cornersHtml = [
+        { pos: 'top:7px;left:7px;', tr: 'none' },
+        { pos: 'top:7px;right:7px;', tr: 'scaleX(-1)' },
+        { pos: 'bottom:7px;left:7px;', tr: 'scaleY(-1)' },
+        { pos: 'bottom:7px;right:7px;', tr: 'scale(-1,-1)' },
+      ].map(c => `<svg viewBox="0 0 24 24" style="position:absolute;${c.pos}width:20px;height:20px;color:${t.corner};opacity:1;transform:${c.tr};pointer-events:none;z-index:35;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.9));">${fangSvg}</svg>`).join('');
+
+      const shadow = t.obsidian
+        ? '0 0 0 1px rgba(245,158,11,0.55), inset 0 0 0 1px rgba(239,68,68,0.45), 0 10px 26px rgba(0,0,0,0.95)'
+        : '0 0 0 1px rgba(0,0,0,0.92), 0 10px 26px rgba(0,0,0,0.88)';
+
+      return `
+        <div class="v74-card" style="border: 2.5px solid ${t.l1}; box-shadow: ${shadow};">
+          <div class="v74-portrait-box" style="box-shadow: inset 0 0 12px ${t.glow};">
+            <img src="${imgPath}" alt="${b.name}" loading="lazy" onerror="if (!this.dataset.fb) { this.dataset.fb='1'; this.src='./assets/beasts/full/${b.id}.webp?v=${buildTimestamp}'; }">
+            <div class="v74-vignette"></div>
+          </div>
+          <div class="v74-line2" style="border: 1.5px solid ${t.l2};"></div>
+          <div class="v74-line3" style="border: 1.5px solid ${t.l3};"></div>
+          <div class="v74-line4" style="border: 1px solid ${t.l4};"></div>
+          <div class="v74-header">
+            <span class="v74-title" style="color:${t.font};">${b.name.toUpperCase()}</span>
+            <div class="v74-underline" style="background:linear-gradient(90deg,transparent,${t.l3},transparent);"></div>
+          </div>
+          ${cornersHtml}
+          <div class="v74-skulls">${skullsHtml}</div>
+          <div class="v74-bottom-hud">
+            <div class="v74-hud-side">
+              <span class="v74-tier-badge" style="background:${t.badgeBg};border-color:${t.rim};color:${t.font};">${t.roman}</span>
+            </div>
+            <div class="v74-medallion">
+              <div class="v74-medallion-rim" style="border: 2px solid ${t.rim}cc; box-shadow: 0 0 8px ${t.rim}aa;"></div>
+              <img src="./assets/ui/medallions/${medallionFile}" alt="${isOutlaw ? 'Outlaw Medallion' : 'Wild Beast Medallion'}" style="filter: brightness(1.12) contrast(1.06) drop-shadow(0 3px 6px rgba(0,0,0,0.95));">
+            </div>
+            <div class="v74-hud-side right">
+              <img src="./assets/ui/icons/icon_${troopKey}.png" alt="${b.troop_type}">
+              <span class="v74-hud-num">${b.attack_range}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function switchCardSkin(godId, skinId, defaultSrc, btnEl) {
+      const img = document.getElementById(`card-img-${godId}`);
+      if (!img) return;
+      if (skinId === 'default') {
+        img.dataset.fb = '';
+        img.src = defaultSrc;
+      } else {
+        img.dataset.fb = '';
+        img.onerror = function() {
+          if (!this.dataset.skinFb) {
+            this.dataset.skinFb = '1';
+            this.src = `./assets/gods/skins/${skinId}.jpg`;
+          }
+        };
+        img.src = `./assets/gods/skins/${skinId}.webp`;
+      }
+      if (btnEl && btnEl.parentElement) {
+        btnEl.parentElement.querySelectorAll('.skin-pill').forEach(p => p.classList.remove('active'));
+        btnEl.classList.add('active');
+      }
+    }
+
+    function getDebutBadgeClass(tag) {
+      if (tag === 'Season 1') return 's1';
+      if (tag === 'S1 Map AI') return 'ai';
+      if (tag === 'S1 Titan Boss') return 'boss';
+      if (tag === 'Season 2') return 's2';
+      if (tag === 'Wild Beast' || tag === 'Outlaw') return 'beast';
+      return 'upcoming';
+    }
+
+    function renderGods() {
+      const grid = document.getElementById('godsGrid');
+      const sourceList = globalData.compendium.length ? globalData.compendium : globalData.gods;
+      const filtered = sourceList.filter(g => {
+        if (activeGodFilters.pantheon !== 'All' && g.pantheon !== activeGodFilters.pantheon) return false;
+        if (activeGodFilters.star !== 'All') {
+          if (activeGodFilters.star.startsWith('tier')) {
+            const wantTier = parseInt(activeGodFilters.star.replace('tier', ''), 10);
+            if (g.entry_kind !== 'beast' || g.tier !== wantTier) return false;
+          } else {
+            if (g.entry_kind === 'beast' || String(getV74Tier(g)) !== activeGodFilters.star) return false;
+          }
+        }
+        if (activeGodFilters.troop !== 'All' && !(g.troop_type || '').toLowerCase().includes(activeGodFilters.troop.toLowerCase())) return false;
+        if (activeGodFilters.search) {
+          const s = activeGodFilters.search;
+          const matchName = g.name.toLowerCase().includes(s);
+          const matchPantheon = (g.pantheon || '').toLowerCase().includes(s);
+          const matchType = (g.troop_type || '').toLowerCase().includes(s);
+          const matchSub = (g.sub_tier || '').toLowerCase().includes(s);
+          const matchRole = (g.role_identity || '').toLowerCase().includes(s);
+          const matchTag = (g.debut_tag || '').toLowerCase().includes(s);
+          if (!matchName && !matchPantheon && !matchType && !matchSub && !matchRole && !matchTag) return false;
+        }
+        return true;
+      });
+
+      const shownEl = document.getElementById('rosterShownCount');
+      const totalEl = document.getElementById('rosterTotalCount');
+      if (shownEl) shownEl.textContent = filtered.length;
+      if (totalEl) totalEl.textContent = sourceList.length;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 3rem;">No compendium cards found matching filter criteria.</div>`;
+        return;
+      }
+
+      const buildTimestamp = Date.now();
+      grid.innerHTML = filtered.map(g => {
+        if (g.entry_kind === 'beast') {
+          const t = BEAST_TIER_THEMES[g.tier] || BEAST_TIER_THEMES[1];
+          const isOutlaw = Boolean(g.faction === 'outlaw' || g.isOutlaw || g.pantheon === 'Outlaws' || (g.id && g.id.startsWith('outlaw_')));
+          const tierLabel = isOutlaw ? (g.tier >= 2 ? 'Outlaw Captain' : 'Outlaw Roamer') : t.label;
+          return `
+            <div class="card">
+              <div class="v74-card-wrap">
+                ${renderBeastCard(g, buildTimestamp)}
+              </div>
+              <div class="god-body">
+                <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: var(--text-muted);">
+                  <span>${isOutlaw ? 'Outlaw' : 'Beast'} • <strong>Tier ${t.roman} ${tierLabel}</strong></span>
+                  <span class="debut-badge beast">${isOutlaw ? 'Outlaw' : 'Wild Beast'}</span>
+                </div>
+                <div class="skill-box">
+                  <div class="skill-title">
+                    <span>${g.region}</span>
+                    <span class="badge-type Passive">${g.troop_type}</span>
+                  </div>
+                  <div class="skill-desc">${g.role_identity}</div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        const innate = globalData.skills.find(s => s.id === g.innate_skill_id);
+        const dismantle = globalData.skills.find(s => s.id === g.dismantle_skill_id);
+        const isLockedS3 = g.availability === 'overlord_s3_locked';
+        const starNum = getV74Tier(g);
+        const skins = WIKI_SKINS[g.id] || [];
+        const defaultImgSrc = `./${g.portrait_webp || `assets/gods/${g.id}.webp`}?v=${buildTimestamp}`;
+        const debutTag = g.debut_tag || 'Season 1';
+        const debutCls = getDebutBadgeClass(debutTag);
+
+        const skinToggleHtml = skins.length > 0 ? `
+          <div class="skin-toggle-bar" aria-label="Skin selector for ${g.name}">
+            <button type="button" class="skin-pill active" onclick="switchCardSkin('${g.id}', 'default', '${defaultImgSrc}', this)">Default</button>
+            ${skins.map(sk => `<button type="button" class="skin-pill" onclick="switchCardSkin('${g.id}', '${sk.id}', '${defaultImgSrc}', this)">${sk.label}</button>`).join('')}
+          </div>
+        ` : '';
+
+        return `
+          <div class="card ${isLockedS3 ? 'card-locked' : ''}">
+            <div class="v74-card-wrap">
+              ${renderV74Card(g, buildTimestamp)}
+            </div>
+            ${skinToggleHtml}
+            <div class="god-body">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--text-muted);">
+                <span>${g.pantheon} • <strong>${starNum}★ ${V74_RANK_NAMES[starNum] || g.sub_tier || 'Standard'}</strong></span>
+                <span class="debut-badge ${debutCls}">${debutTag}</span>
+              </div>
+              <div class="stats-grid">
+                <div class="stat-box"><span class="stat-label">Might</span><span class="stat-val">${g.base_stats.might}</span></div>
+                <div class="stat-box"><span class="stat-label">Fort</span><span class="stat-val">${g.base_stats.fortitude}</span></div>
+                <div class="stat-box"><span class="stat-label">Wisdom</span><span class="stat-val">${g.base_stats.wisdom}</span></div>
+                <div class="stat-box"><span class="stat-label">Agility</span><span class="stat-val">${g.base_stats.agility}</span></div>
+                <div class="stat-box"><span class="stat-label">Siege</span><span class="stat-val">${g.base_stats.siege}</span></div>
+              </div>
+              ${innate ? `
+                <div class="skill-box">
+                  <div class="skill-title">
+                    <span>${innate.name}</span>
+                    <span class="badge-type ${innate.type}">${innate.type}</span>
+                  </div>
+                  <div class="skill-desc">${innate.description}</div>
+                </div>
+              ` : g.is_awakening_material ? `
+                <div class="skill-box">
+                  <div class="skill-title">
+                    <span>Awakening Material</span>
+                    <span class="badge-type Command">Neutral</span>
+                  </div>
+                  <div class="skill-desc">${g.description || (starNum <= 7 ? 'Neutral Awakening Material used to awaken and unlock the 3rd skill slot on 5★–7★ Epics.' : 'Neutral Awakening Material used to awaken and unlock the 3rd skill slot on 8★–10★ Legendaries.')}</div>
+                </div>
+              ` : g.role_identity ? `
+                <div class="skill-box">
+                  <div class="skill-title">
+                    <span>${g.pack_source || debutTag} Role</span>
+                    <span class="badge-type Passive">${g.troop_type}</span>
+                  </div>
+                  <div class="skill-desc">${g.role_identity}</div>
+                </div>
+              ` : ''}
+              ${dismantle ? `
+                <div>
+                  <span style="font-size: 0.8rem; color: var(--text-muted);">Dismantle Skill: </span>
+                  <span class="dismantle-link" onclick="jumpToSkill('${dismantle.id}')">⚡ ${dismantle.name} ↗</span>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function jumpToSkill(skillId) {
+      switchTab('skills');
+      const box = document.getElementById('skillSearch');
+      if (box) box.value = skillId;
+      filterSkills();
+    }
+
+    // Range Visualizer logic
+    function updateRangeVisualizer(val) {
+      const range = parseInt(val);
+      document.getElementById('rangeValDisplay').textContent = range;
+      
+      // In Titans Gate tactical model: Range 1 hits Front, Range 2-3 hits Front/Center, Range 4-5 hits Front/Center/Rear
+      const frontSlot = document.getElementById('slotFront');
+      const centerSlot = document.getElementById('slotCenter');
+      const rearSlot = document.getElementById('slotRear');
+
+      const statFront = document.getElementById('statFront');
+      const statCenter = document.getElementById('statCenter');
+      const statRear = document.getElementById('statRear');
+
+      // Front is always reachable at range >= 1
+      frontSlot.className = range >= 1 ? 'battle-slot targeted' : 'battle-slot';
+      statFront.textContent = range >= 1 ? 'Reachable' : 'Out of Range';
+
+      // Center reachable at range >= 2
+      centerSlot.className = range >= 2 ? 'battle-slot targeted' : 'battle-slot';
+      statCenter.textContent = range >= 2 ? 'Reachable' : 'Out of Range';
+
+      // Rear reachable at range >= 4
+      rearSlot.className = range >= 4 ? 'battle-slot targeted' : 'battle-slot';
+      statRear.textContent = range >= 4 ? 'Reachable' : 'Out of Range';
+    }
+    updateRangeVisualizer(3);
+
+    function setSkillFilter(type, el) {
+      activeSkillType = type;
+      el.parentElement.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+      renderSkills();
+    }
+
+    function filterSkills() {
+      activeSkillSearch = document.getElementById('skillSearch').value.toLowerCase();
+      renderSkills();
+    }
+
+    function renderSkills() {
+      const tbody = document.getElementById('skillsTableBody');
+      const filtered = globalData.skills.filter(s => {
+        if (activeSkillType !== 'All' && s.type !== activeSkillType) return false;
+        if (activeSkillSearch) {
+          const q = activeSkillSearch;
+          const matchName = s.name.toLowerCase().includes(q);
+          const matchType = s.type.toLowerCase().includes(q);
+          const matchDesc = s.description.toLowerCase().includes(q);
+          const matchScaling = s.scaling.toLowerCase().includes(q);
+          const matchId = s.id.toLowerCase().includes(q);
+          if (!matchName && !matchType && !matchDesc && !matchScaling && !matchId) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align: center; color: var(--text-muted); padding: 2rem;">No skills found.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(s => {
+        // Find source gods
+        const sourceGods = globalData.gods.filter(g => g.innate_skill_id === s.id || g.dismantle_skill_id === s.id);
+        const sourceGodsHtml = sourceGods.map(g => `<span class="source-god-link" onclick="jumpToGod('${g.name}')">${g.name}</span>`).join(', ');
+
+        return `
+          <tr>
+            <td><strong>${s.name}</strong><br><span style="font-size:0.75rem; color:var(--text-muted);">${s.id}</span></td>
+            <td><span class="badge-type ${s.type}">${s.type}</span></td>
+            <td>${s.scaling}</td>
+            <td>Range ${s.range}</td>
+            <td>Proc: ${(s.proc_rate * 100)}%<br>Prep: ${s.prep_turns}t</td>
+            <td>${s.power ? (s.power * 100) + '%' : 'N/A'}</td>
+            <td>
+              ${s.description}<br>
+              ${sourceGods.length > 0 ? `<div style="margin-top:0.35rem; font-size:0.8rem;">Source: ${sourceGodsHtml}</div>` : ''}
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function jumpToGod(godName) {
+      switchTab('gods');
+      const box = document.getElementById('godSearch');
+      if (box) box.value = godName;
+      filterGods();
+    }
+
+    function renderTiles() {
+      const tbody = document.getElementById('tilesTableBody');
+      const tiles = globalData.tiles.resource_tiles || [];
+      tbody.innerHTML = tiles.map(t => `
+        <tr>
+          <td><strong>Lv. ${t.level}</strong></td>
+          <td>${t.name}</td>
+          <td>${t.base_yield_per_hour.toLocaleString()} /hr</td>
+          <td>${t.garrison_squads} Squad(s)</td>
+          <td>Lv. ${t.garrison_hero_level}</td>
+          <td>${t.garrison_troops.toLocaleString()} troops</td>
+          <td>${t.durability} HP</td>
+          <td>${t.fame_reward} Fame / ${t.drill_exp.toLocaleString()} EXP</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderBuildings() {
+      const grid = document.getElementById('buildingsGrid');
+      const buildings = globalData.buildings || [];
+      grid.innerHTML = buildings.map(b => `
+        <div class="card">
+          <div class="god-header">
+            <div class="god-meta">
+              <span class="god-name">${b.name}</span>
+              <span style="font-size: 0.8rem; color: var(--gold);">Category: ${b.category} • Max Lv. ${b.max_level}</span>
+            </div>
+          </div>
+          <div class="god-body">
+            <p style="font-size: 0.9rem; color: var(--text-main);">${b.effect_per_level}</p>
+            <p style="font-size: 0.85rem; color: var(--gold-light); font-weight: 600;">Max Perk: ${b.max_level_perk}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    window.addEventListener('DOMContentLoaded', initWiki);
+  </script>
+</body>
+</html>

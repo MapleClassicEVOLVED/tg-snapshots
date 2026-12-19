@@ -1,0 +1,558 @@
+[
+  {
+    "id": "gov_hall",
+    "name": "Governor's Hall",
+    "category": "core",
+    "max_level": 10,
+    "prerequisites": [],
+    "base_cost": {
+      "wood": 400,
+      "iron": 400,
+      "stone": 600,
+      "grain": 250
+    },
+    "cost_multiplier": 1.75,
+    "base_build_seconds": 120,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+0.5 Squad Cost Cap and unlocks higher facility tiers",
+    "max_level_perk": "Unlocks maximum 10.0 Squad Cost Cap and Imperial City Aura (+5% city defense)",
+    "guild_tech_branches": [
+      "logistics_frontier",
+      "siegecraft_garrison",
+      "arcane_beast_mastery"
+    ],
+    "ruined_sanctuary_node": {
+      "initial_size": "2x2",
+      "upgraded_size": "3x3"
+    }
+  },
+  {
+    "id": "warehouse",
+    "name": "Warehouse",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 220,
+      "iron": 180,
+      "stone": 260,
+      "grain": 100
+    },
+    "cost_multiplier": 1.38,
+    "base_build_seconds": 60,
+    "time_multiplier": 1.32,
+    "effect_per_level": "+25,000 storage capacity for Wood, Iron, Stone, and Grain",
+    "max_level_perk": "Grants +15% bonus Coin Tax collection and +20% plunder protection"
+  },
+  {
+    "id": "barracks",
+    "name": "Barracks",
+    "category": "military",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 2
+      }
+    ],
+    "base_cost": {
+      "wood": 300,
+      "iron": 350,
+      "stone": 250,
+      "grain": 300
+    },
+    "cost_multiplier": 1.42,
+    "base_build_seconds": 90,
+    "time_multiplier": 1.36,
+    "effect_per_level": "+100 Troop Cap per God deployed from this city",
+    "max_level_perk": "Grants +500 bonus Troop Cap per God (total +2,500 at Lv. 20)"
+  },
+  {
+    "id": "drill_grounds",
+    "name": "Drill Grounds",
+    "category": "military",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 350,
+      "iron": 300,
+      "stone": 350,
+      "grain": 250
+    },
+    "cost_multiplier": 1.85,
+    "base_build_seconds": 120,
+    "time_multiplier": 1.7,
+    "effect_per_level": "+1 active Squad deployment slot (up to 5 squads)",
+    "max_level_perk": "Unlocks 5th Squad slot and +10% Drill EXP efficiency"
+  },
+  {
+    "id": "commander_hall",
+    "name": "Commander's Hall",
+    "category": "military",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 5
+      }
+    ],
+    "base_cost": {
+      "wood": 1200,
+      "iron": 1400,
+      "stone": 1600,
+      "grain": 900
+    },
+    "cost_multiplier": 1.9,
+    "base_build_seconds": 600,
+    "time_multiplier": 1.75,
+    "effect_per_level": "Unlocks the Rear (Grand Camp) 3rd God slot for Squads 1-5",
+    "max_level_perk": "All 5 city squads support full 3-God formations (+3% Squad Might)"
+  },
+  {
+    "id": "recruiting_station",
+    "name": "Recruiting Station",
+    "category": "military",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "barracks",
+        "level": 3
+      }
+    ],
+    "base_cost": {
+      "wood": 450,
+      "iron": 500,
+      "stone": 400,
+      "grain": 550
+    },
+    "cost_multiplier": 1.75,
+    "base_build_seconds": 180,
+    "time_multiplier": 1.6,
+    "effect_per_level": "-8% troop drafting time and +1 simultaneous drafting queue",
+    "max_level_perk": "Reduces drafting time by 40% total and enables One-Tap Auto-Drafting"
+  },
+  {
+    "id": "reserves_barracks",
+    "name": "Reserves Barracks",
+    "category": "military",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "recruiting_station",
+        "level": 2
+      }
+    ],
+    "base_cost": {
+      "wood": 600,
+      "iron": 650,
+      "stone": 550,
+      "grain": 700
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 240,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+1,500 Reservist troop storage capacity and faster passive recovery",
+    "max_level_perk": "+10,000 total Reservist cap and +15% faster Reservist refill speed"
+  },
+  {
+    "id": "houses",
+    "name": "Civic Houses",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 200,
+      "iron": 150,
+      "stone": 200,
+      "grain": 150
+    },
+    "cost_multiplier": 1.35,
+    "base_build_seconds": 50,
+    "time_multiplier": 1.3,
+    "effect_per_level": "+450 Coins per Tax collection",
+    "max_level_perk": "Grants +1,500 bonus Coins per Tax collection"
+  },
+  {
+    "id": "marketplace",
+    "name": "Marketplace",
+    "category": "economy",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "houses",
+        "level": 5
+      }
+    ],
+    "base_cost": {
+      "wood": 800,
+      "iron": 600,
+      "stone": 900,
+      "grain": 500
+    },
+    "cost_multiplier": 1.7,
+    "base_build_seconds": 300,
+    "time_multiplier": 1.55,
+    "effect_per_level": "Improves resource-to-resource exchange ratio by +5% (up to 65%)",
+    "max_level_perk": "Unlocks 70% peak trade ratio and zero-fee daily Grain/Stone swap",
+    "market_barter_ratios": {
+      "base_ratio": "10:6",
+      "peak_ratio": "10:8"
+    }
+  },
+  {
+    "id": "farm",
+    "name": "Mythic Farmstead",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 180,
+      "iron": 120,
+      "stone": 160,
+      "grain": 80
+    },
+    "cost_multiplier": 1.36,
+    "base_build_seconds": 45,
+    "time_multiplier": 1.3,
+    "effect_per_level": "+220 Grain production per hour",
+    "max_level_perk": "+15% city-wide Grain output multiplier"
+  },
+  {
+    "id": "sawmill",
+    "name": "Timber Sawmill",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 120,
+      "iron": 160,
+      "stone": 180,
+      "grain": 140
+    },
+    "cost_multiplier": 1.36,
+    "base_build_seconds": 45,
+    "time_multiplier": 1.3,
+    "effect_per_level": "+220 Wood production per hour",
+    "max_level_perk": "+15% city-wide Wood output multiplier"
+  },
+  {
+    "id": "iron_mill",
+    "name": "Iron Foundry",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 180,
+      "iron": 120,
+      "stone": 180,
+      "grain": 140
+    },
+    "cost_multiplier": 1.36,
+    "base_build_seconds": 45,
+    "time_multiplier": 1.3,
+    "effect_per_level": "+220 Iron production per hour",
+    "max_level_perk": "+15% city-wide Iron output multiplier"
+  },
+  {
+    "id": "quarry",
+    "name": "Stone Quarry",
+    "category": "economy",
+    "max_level": 20,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 1
+      }
+    ],
+    "base_cost": {
+      "wood": 180,
+      "iron": 160,
+      "stone": 120,
+      "grain": 140
+    },
+    "cost_multiplier": 1.36,
+    "base_build_seconds": 45,
+    "time_multiplier": 1.3,
+    "effect_per_level": "+220 Stone production per hour",
+    "max_level_perk": "+15% city-wide Stone output multiplier"
+  },
+  {
+    "id": "command_shrine",
+    "name": "Command Shrine",
+    "category": "core",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 6
+      }
+    ],
+    "base_cost": {
+      "wood": 2000,
+      "iron": 2200,
+      "stone": 2800,
+      "grain": 1500
+    },
+    "cost_multiplier": 1.95,
+    "base_build_seconds": 900,
+    "time_multiplier": 1.8,
+    "effect_per_level": "+0.5 additional Squad Cost Cap (up to +2.5 bonus Cost Cap)",
+    "max_level_perk": "Unlocks full 10.0 Elite Formation Cost Cap and +5% Squad Agility"
+  },
+  {
+    "id": "pantheon_temple_greek",
+    "name": "Olympian Temple",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 1000,
+      "iron": 1000,
+      "stone": 1400,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Wisdom & Fortitude for Greek Gods in battle",
+    "max_level_perk": "Permanently unlocks the Greek Temple Coin Pack (summon Greek 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "pantheon_temple_norse",
+    "name": "Asgardian Great Hall",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 1200,
+      "iron": 1200,
+      "stone": 1000,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Might & Fortitude for Norse Gods in battle",
+    "max_level_perk": "Permanently unlocks the Norse Temple Coin Pack (summon Norse 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "pantheon_temple_egyptian",
+    "name": "Temple of Heliopolis",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 900,
+      "iron": 1000,
+      "stone": 1500,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Wisdom & Wounded Recovery for Egyptian Gods in battle",
+    "max_level_perk": "Permanently unlocks the Egyptian Temple Coin Pack (summon Egyptian 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "pantheon_temple_celtic",
+    "name": "Avalon Sacred Grove",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 1300,
+      "iron": 1100,
+      "stone": 1000,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Agility & Might for Celtic Gods in battle",
+    "max_level_perk": "Permanently unlocks the Celtic Temple Coin Pack (summon Celtic 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "pantheon_temple_huaxia",
+    "name": "Jade Celestial Pavilion",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 1100,
+      "iron": 1100,
+      "stone": 1200,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Agility & Chase Skill scaling for Huaxia Gods in battle",
+    "max_level_perk": "Permanently unlocks the Huaxia Temple Coin Pack (summon Huaxia 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "pantheon_temple_kami",
+    "name": "Grand Vermilion Shrine",
+    "category": "pantheon_temple",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "building_id": "gov_hall",
+        "level": 4
+      }
+    ],
+    "base_cost": {
+      "wood": 1200,
+      "iron": 1000,
+      "stone": 1200,
+      "grain": 800
+    },
+    "cost_multiplier": 1.8,
+    "base_build_seconds": 420,
+    "time_multiplier": 1.65,
+    "effect_per_level": "+2% Agility & Wisdom for Kami Gods in battle",
+    "max_level_perk": "Permanently unlocks the Kami Temple Coin Pack (summon Kami 5-star Tactical Gods with Coins)"
+  },
+  {
+    "id": "mint_bank",
+    "name": "Mint & Royal Bank",
+    "category": "sub_city_unique",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "sub_city_tile_level": 6
+      }
+    ],
+    "base_cost": {
+      "wood": 4500,
+      "iron": 4500,
+      "stone": 6000,
+      "grain": 3000
+    },
+    "cost_multiplier": 1.85,
+    "base_build_seconds": 1200,
+    "time_multiplier": 1.7,
+    "effect_per_level": "+10% Coin tax output across this Sub-City",
+    "max_level_perk": "+60% total Sub-City Coin tax output and +5% empire-wide Coin yield"
+  },
+  {
+    "id": "grand_foundry",
+    "name": "Grand Foundry",
+    "category": "sub_city_unique",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "sub_city_tile_level": 7
+      }
+    ],
+    "base_cost": {
+      "wood": 6000,
+      "iron": 7500,
+      "stone": 7500,
+      "grain": 4000
+    },
+    "cost_multiplier": 1.85,
+    "base_build_seconds": 1500,
+    "time_multiplier": 1.7,
+    "effect_per_level": "+8% Wood, Iron, Stone, and Grain production in this Sub-City",
+    "max_level_perk": "+45% total Sub-City resource production and -10% Sub-City drafting resource cost"
+  },
+  {
+    "id": "astral_watchtower",
+    "name": "Astral Watchtower",
+    "category": "sub_city_unique",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "sub_city_tile_level": 8
+      }
+    ],
+    "base_cost": {
+      "wood": 8000,
+      "iron": 8000,
+      "stone": 10000,
+      "grain": 5000
+    },
+    "cost_multiplier": 1.9,
+    "base_build_seconds": 1800,
+    "time_multiplier": 1.75,
+    "effect_per_level": "+1 tile Vision Radius around this Sub-City",
+    "max_level_perk": "+6 tile total bonus Vision Radius and early incoming march warning for alliance"
+  },
+  {
+    "id": "heros_sanctum",
+    "name": "Hero's Sanctum",
+    "category": "sub_city_unique",
+    "max_level": 5,
+    "prerequisites": [
+      {
+        "sub_city_tile_level": 9
+      }
+    ],
+    "base_cost": {
+      "wood": 10000,
+      "iron": 10000,
+      "stone": 12000,
+      "grain": 8000
+    },
+    "cost_multiplier": 1.95,
+    "base_build_seconds": 2400,
+    "time_multiplier": 1.75,
+    "effect_per_level": "+6% faster God Stamina recovery for squads stationed in this Sub-City",
+    "max_level_perk": "+35% faster Stamina recovery and -20% Heavy Injury lockout duration for stationed Gods"
+  }
+]

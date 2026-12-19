@@ -1,0 +1,965 @@
+[
+  {
+    "id": "sk_athena_aegis",
+    "name": "Aegis of the Acropolis",
+    "type": "Command",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 140,
+    "status": "Damage Reduction",
+    "status_turns": 2,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "At the start of battle, commands allied units to form a phalanx barrier, reducing incoming might and wisdom damage by 28% for 2 turns."
+  },
+  {
+    "id": "sk_poseidon_tidal_wrath",
+    "name": "Tidal Wrath",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 1,
+    "range": 4,
+    "power": 225,
+    "status": "Drenched",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "Prepares for 1 turn, then summons a cataclysmic tidal wave striking 2 enemy units for massive wisdom damage and lowering enemy agility by 20% for 2 turns."
+  },
+  {
+    "id": "sk_ares_bloodlust",
+    "name": "Bloodlust Rampage",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 195,
+    "status": "Frenzy",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry",
+      "Infantry"
+    ],
+    "description": "Following a standard attack, cleaves the target for heavy might damage and enters a frenzy, boosting self critical rate by 15% for 1 turn."
+  },
+  {
+    "id": "sk_apollo_solar_hymn",
+    "name": "Solar Hymn",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 130,
+    "status": "Radiant Accord",
+    "status_turns": 3,
+    "conflict_group": "buff_wisdom",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers",
+      "Infantry"
+    ],
+    "description": "From turn 1, bathes rear allied lines in golden light, increasing wisdom damage by 22% and curing blinding or accuracy penalties for 3 turns."
+  },
+  {
+    "id": "sk_prometheus_titan_spark",
+    "name": "Titan's Spark",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 155,
+    "status": "Embers of Defiance",
+    "status_turns": 2,
+    "conflict_group": "counter_retaliate",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "When suffering physical attacks, retaliates with primordial fire dealing fortitude-scaled damage to the attacker and strengthening frontline defenses."
+  },
+  {
+    "id": "sk_hecate_crossroad_curse",
+    "name": "Crossroad Hex",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 180,
+    "status": "Hex Vulnerability",
+    "status_turns": 2,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Unleashes triple-aspected witchcraft upon 2 enemy targets, causing wisdom damage and increasing all status damage taken by 25% for 2 turns."
+  },
+  {
+    "id": "sk_zeus_thunderbolt",
+    "name": "Thunderbolt of Olympus",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 240,
+    "status": "Electrified",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers",
+      "Cavalry"
+    ],
+    "description": "Hurls divine lightning striking 2 enemy units for massive wisdom damage and inflicting Electrified status, preventing active skill triggers for 1 turn."
+  },
+  {
+    "id": "sk_thor_mjolnir_retort",
+    "name": "Mjolnir's Retort",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 165,
+    "status": "Retaliation Stance",
+    "status_turns": 8,
+    "conflict_group": "counter_retaliate",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "When receiving standard attacks, retaliates with thunderous hammer strikes dealing fortitude-scaled damage to the attacker and raising might by 8% per retort."
+  },
+  {
+    "id": "sk_freya_valkyrie_chariot",
+    "name": "Valkyrie Chariot",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 205,
+    "status": "Sessrumnir Advance",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Following a basic attack, charges across enemy ranks dealing devastating might damage and granting the squad 15% life steal on physical blows for 1 turn."
+  },
+  {
+    "id": "sk_freyr_gullinbursti_blessing",
+    "name": "Gullinbursti's Blessing",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 135,
+    "status": "Harvest Vigor",
+    "status_turns": 3,
+    "conflict_group": "buff_fortitude",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry",
+      "Infantry"
+    ],
+    "description": "Rides the golden boar Gullinbursti through allied ranks, restoring wounded troops and increasing squad fortitude by 22% for 3 rounds."
+  },
+  {
+    "id": "sk_tyr_valiant_sacrifice",
+    "name": "Valiant Sacrifice",
+    "type": "Active",
+    "scaling": "might",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 210,
+    "status": "Oathkeeper Resolve",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Strikes enemy frontlines with unyielding warrior honor, dealing high might damage while taunting enemies to focus attacks on Tyr for 2 rounds."
+  },
+  {
+    "id": "sk_skadi_frost_hunt",
+    "name": "Frost Hunt",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 185,
+    "status": "Deep Freeze",
+    "status_turns": 2,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Fires glacial arrows at 2 enemy targets, dealing wisdom damage and freezing the ground to reduce target agility and attack range by 1 for 2 turns."
+  },
+  {
+    "id": "sk_ullr_glacial_mark",
+    "name": "Glacial Hunter's Mark",
+    "type": "Chase",
+    "scaling": "agility",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 5,
+    "power": 190,
+    "status": "Glacial Pin",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Following a standard attack, snipes the deepest enemy unit with a frost-tipped arrow for heavy agility-scaled damage and preventing retreat or repositions."
+  },
+  {
+    "id": "sk_odin_gungnir_seal",
+    "name": "Gungnir's Divine Piercing",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 1,
+    "range": 4,
+    "power": 230,
+    "status": "Stun",
+    "status_turns": 1,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry",
+      "Infantry"
+    ],
+    "description": "Prepares for 1 turn, then hurls the inexorable spear Gungnir to strike 2 enemy targets for heavy wisdom damage and stun them for 1 turn."
+  },
+  {
+    "id": "sk_anubis_scales_of_duat",
+    "name": "Scales of Duat",
+    "type": "Active",
+    "scaling": "might",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 215,
+    "status": "Condemned",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry"
+    ],
+    "description": "Weighs the heart of the target against the feather of truth, dealing devastating might damage and inflicting Condemned status, absorbing 25% healing received."
+  },
+  {
+    "id": "sk_horus_sky_sovereign",
+    "name": "Sky Sovereign's Ascent",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 145,
+    "status": "Solar Ascent",
+    "status_turns": 3,
+    "conflict_group": "buff_wisdom",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Commands Egyptian cavalry from above, granting all allies +20% wisdom scaling and 15% armor penetration on all strikes for 3 rounds."
+  },
+  {
+    "id": "sk_isis_sacred_wings",
+    "name": "Wings of Rebirth",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 135,
+    "status": "Regeneration",
+    "status_turns": 3,
+    "conflict_group": "heal_sustain",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers",
+      "Infantry"
+    ],
+    "description": "At the start of battle, envelops the lowest health allied unit in protective sacred wings, restoring soldiers each turn and increasing fortitude by 25."
+  },
+  {
+    "id": "sk_bastet_predator_pounce",
+    "name": "Predator Pounce",
+    "type": "Chase",
+    "scaling": "agility",
+    "proc_rate": 0.45,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 195,
+    "status": "Feline Rend",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Following a basic attack, leaps onto the enemy flank dealing agility-scaled physical trauma and causing the target to bleed for additional damage."
+  },
+  {
+    "id": "sk_khepri_dawn_resurgence",
+    "name": "Dawn Resurgence",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 140,
+    "status": "Solar Carapace",
+    "status_turns": 2,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Rolls forth the morning sun, forming a protective carapace over frontline infantry that absorbs incoming burst damage and reinforces troop morale."
+  },
+  {
+    "id": "sk_wadjet_serpent_coil",
+    "name": "Serpent's Coil",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 175,
+    "status": "Venom Weave",
+    "status_turns": 2,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Commands the uraeus cobra to strike 2 enemy backline units, dealing poison wisdom damage over time and lowering target agility by 25% for 2 rounds."
+  },
+  {
+    "id": "sk_ra_solar_flare",
+    "name": "Solar Flare of Heliopolis",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.3,
+    "prep_turns": 1,
+    "range": 5,
+    "power": 260,
+    "status": "Burn",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Prepares for 1 turn, then radiates supreme solar fire hitting all 3 enemy units for catastrophic wisdom damage and applying Burn status for 2 turns."
+  },
+  {
+    "id": "sk_arthur_excalibur_vow",
+    "name": "Excalibur's Vow",
+    "type": "Command",
+    "scaling": "might",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 150,
+    "status": "Valor Aura",
+    "status_turns": 3,
+    "conflict_group": "buff_might",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry"
+    ],
+    "description": "At the start of battle, swears an oath of sovereignty, boosting might and fortitude of all front/center allies by 20% and reducing morale decay."
+  },
+  {
+    "id": "sk_morrigan_phantom_sovereign",
+    "name": "Phantom Sovereign",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 220,
+    "status": "Omen of Raven",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Transforms into the great raven of prophecy, striking 2 enemy squads with eerie death omens that deal wisdom damage and lower enemy defense by 30 points."
+  },
+  {
+    "id": "sk_lancelot_duelist_thrust",
+    "name": "Duelist's Thrust",
+    "type": "Chase",
+    "scaling": "agility",
+    "proc_rate": 0.45,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 185,
+    "status": "Armor Pierce",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Following a standard attack, strikes with unmatched precision dealing agility-scaled damage that ignores 40% of the target's fortitude."
+  },
+  {
+    "id": "sk_merlin_prophetic_ward",
+    "name": "Prophetic Ward",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 140,
+    "status": "Arcane Aegis",
+    "status_turns": 3,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Weaves an ancient druidic glyph across the rear and center slots, granting 20% chance to completely nullify incoming active skill damage for 3 turns."
+  },
+  {
+    "id": "sk_taranis_thunder_volley",
+    "name": "Taranis's Thunder Volley",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 195,
+    "status": "Silence",
+    "status_turns": 1,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Unleashes a storm-forged lightning volley from the rear, dealing wisdom-scaled AoE damage and silencing enemy active skills for 1 turn."
+  },
+  {
+    "id": "sk_goibhniu_sacred_forge",
+    "name": "Sacred Tuatha Forge",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 150,
+    "status": "Tempered Armaments",
+    "status_turns": 2,
+    "conflict_group": "buff_fortitude",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "The divine blacksmith tempers allied shields and armor each round, raising fortitude by 18 points (stacks up to 3 times) and increasing siege power."
+  },
+  {
+    "id": "sk_dagda_cauldron_dominion",
+    "name": "Cauldron of Plenty",
+    "type": "Command",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 160,
+    "status": "Abundant Restoration",
+    "status_turns": 3,
+    "conflict_group": "heal_sustain",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Summons the inexhaustible Undry cauldron of the Tuatha Dé Danann, regenerating lost soldiers across all 3 squads every turn and cleansing harmful debuffs."
+  },
+  {
+    "id": "sk_wukong_seventy_two_strikes",
+    "name": "72 Transformations Flurry",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.45,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 200,
+    "status": "Staff Echo",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Following a basic attack, the Monkey King strikes twice with the Ruyi Jingu Bang, dealing high might damage with a chance to confuse the enemy commander."
+  },
+  {
+    "id": "sk_guanyu_green_dragon_cleave",
+    "name": "Green Dragon Crescent Cleave",
+    "type": "Active",
+    "scaling": "might",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 220,
+    "status": "Crescent Stagger",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Sweeps the Green Dragon blade in a devastating arc across 2 frontline units for heavy might damage, reducing target agility by 20% for 1 turn."
+  },
+  {
+    "id": "sk_nuwa_five_color_bastion",
+    "name": "Five-Color Stone Bastion",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 130,
+    "status": "Five Color Seal",
+    "status_turns": 2,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers",
+      "Infantry"
+    ],
+    "description": "At the start of battle, creates a celestial dome using sacred elemental stones, absorbing up to 350 damage per allied unit for 2 turns."
+  },
+  {
+    "id": "sk_change_lunar_solitude",
+    "name": "Lunar Solitude",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 140,
+    "status": "Moonlit Tranquility",
+    "status_turns": 3,
+    "conflict_group": "buff_wisdom",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Casts serene moonlight over the battlefield, increasing backline archers' wisdom damage by 20% and reducing incoming chase skill damage by 30%."
+  },
+  {
+    "id": "sk_zhurong_crimson_flame",
+    "name": "Crimson Blaze Lash",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 190,
+    "status": "Blazing Scourge",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Following a basic attack, unleashes god of fire fury onto the target, dealing might-scaled fire damage and applying a burning DoT for 1 round."
+  },
+  {
+    "id": "sk_fengbo_wind_pouch",
+    "name": "Typhoon Pouch",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 180,
+    "status": "Turbulent Gale",
+    "status_turns": 2,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Opens the sacred wind pouch to blast enemy lines with vortex winds, dealing wisdom damage to 2 units and reducing their physical damage by 22% for 2 turns."
+  },
+  {
+    "id": "sk_huangdi_yellow_emperor_edict",
+    "name": "Edict of the Yellow Emperor",
+    "type": "Command",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 155,
+    "status": "Imperial Harmonization",
+    "status_turns": 3,
+    "conflict_group": "buff_fortitude",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Issues a sovereign imperial decree, bolstering all allied units with +25 might, +25 fortitude, and granting immunity to fear and panic effects for 3 turns."
+  },
+  {
+    "id": "sk_amaterasu_dawn_radiance",
+    "name": "Dawn Radiance of Takamagahara",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 145,
+    "status": "Sunburst Blessing",
+    "status_turns": 3,
+    "conflict_group": "buff_wisdom",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "From turn 1, illuminates the battlefield with solar grace, boosting all allies' wisdom damage by 24% and dispelling negative status effects on turn 3."
+  },
+  {
+    "id": "sk_susanoo_storm_blade",
+    "name": "Totsuka Tempest Blade",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 210,
+    "status": "Tempest Sever",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Following a standard attack, strikes with the storm-forged Totsuka blade dealing massive might damage and shattering 20% of the target's active buffs."
+  },
+  {
+    "id": "sk_fujin_gale_command",
+    "name": "Command of the Divine Gale",
+    "type": "Command",
+    "scaling": "agility",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 125,
+    "status": "Tailwind",
+    "status_turns": 3,
+    "conflict_group": "buff_agility",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers",
+      "Cavalry"
+    ],
+    "description": "Releases tailwinds from the celestial wind bag, increasing agility by 35 for all allies and giving a 20% chance to attack before the enemy each round."
+  },
+  {
+    "id": "sk_raijin_thunder_chain",
+    "name": "Thunder Drum Chain",
+    "type": "Active",
+    "scaling": "agility",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 195,
+    "status": "Thunder Shock",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Strikes the taiko storm drums, unleashing chained lightning across up to 2 enemy units for heavy agility-scaled damage and reducing their agility by 18% for 1 turn."
+  },
+  {
+    "id": "sk_sarutahiko_pathfinder_guidance",
+    "name": "Pathfinder's Guidance",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 145,
+    "status": "Vanguard Aegis",
+    "status_turns": 2,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "The guardian of crossroads guides legion footsteps, providing frontline infantry with terrain advantage bonus (+15% defense on hills and plains)."
+  },
+  {
+    "id": "sk_uzume_celestial_dance",
+    "name": "Dance of Kagura",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 135,
+    "status": "Joyous Rhapsody",
+    "status_turns": 3,
+    "conflict_group": "heal_sustain",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Performs the joyous dance that drew Amaterasu from the cave, revitalizing 2 allied units each turn and restoring wounded soldiers with wisdom scaling."
+  },
+  {
+    "id": "sk_izanagi_primordial_cleansing",
+    "name": "Misogi Purifying Wave",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 1,
+    "range": 4,
+    "power": 235,
+    "status": "Primordial Purge",
+    "status_turns": 2,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Prepares for 1 turn, then invokes primordial river waters across 2 enemy targets, washing away all positive enemy buffs and dealing heavy wisdom damage."
+  },
+  {
+    "id": "sk_astral_tempest",
+    "name": "Astral Tempest",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 140,
+    "status": "Wisdom Surge",
+    "status_turns": 3,
+    "conflict_group": "buff_wisdom",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Gold Dismantle Tactic: Commands astral currents to increase squad wisdom damage by 25% and reduce enemy wisdom defense by 20 points for 3 turns."
+  },
+  {
+    "id": "sk_iron_phalanx",
+    "name": "Iron Phalanx",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 150,
+    "status": "Fortitude Stance",
+    "status_turns": 8,
+    "conflict_group": "buff_fortitude",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Gold Dismantle Tactic: Locks shields together, increasing unit fortitude by 30 and reducing normal attack damage taken by 20% throughout battle."
+  },
+  {
+    "id": "sk_crimson_charge",
+    "name": "Crimson Charge",
+    "type": "Chase",
+    "scaling": "might",
+    "proc_rate": 0.4,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 185,
+    "status": "Armor Crush",
+    "status_turns": 1,
+    "conflict_group": "damage_burst",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Gold Dismantle Tactic: Following a standard attack, charges deep into enemy lines dealing might damage and shredding target fortitude by 15 for 1 turn."
+  },
+  {
+    "id": "sk_rift_hex",
+    "name": "Rift Hex",
+    "type": "Active",
+    "scaling": "wisdom",
+    "proc_rate": 0.35,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 175,
+    "status": "Curse of Frailty",
+    "status_turns": 2,
+    "conflict_group": "status_control",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Archers"
+    ],
+    "description": "Gold Dismantle Tactic: Rifts reality beneath 2 enemy targets, causing wisdom damage and increasing all incoming damage by 18% for 2 turns."
+  },
+  {
+    "id": "sk_unbroken_counter",
+    "name": "Unbroken Counter",
+    "type": "Passive",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 2,
+    "power": 160,
+    "status": "Iron Retaliation",
+    "status_turns": 8,
+    "conflict_group": "counter_retaliate",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Infantry"
+    ],
+    "description": "Gold Dismantle Tactic: Prepares an unyielding counter-stance; retaliates against any direct melee attack with fortitude-scaled counter-damage."
+  },
+  {
+    "id": "sk_sacred_mend",
+    "name": "Sacred Mend",
+    "type": "Command",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 130,
+    "status": "Vitality Weave",
+    "status_turns": 3,
+    "conflict_group": "heal_sustain",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "Gold Dismantle Tactic: Radiates healing light at the start of rounds 2, 4, and 6, recovering wounded soldiers across all allied squads."
+  },
+  {
+    "id": "sk_gale_stride",
+    "name": "Gale Stride",
+    "type": "Passive",
+    "scaling": "agility",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 130,
+    "status": "Wind Walker",
+    "status_turns": 8,
+    "conflict_group": "buff_agility",
+    "is_gold_dismantle": true,
+    "compatible_troops": [
+      "Cavalry"
+    ],
+    "description": "Gold Dismantle Tactic: Accelerates cavalry march and combat reflexes, granting +25 agility and +10% evasion against projectile attacks."
+  },
+  {
+    "id": "shout_warcry",
+    "name": "Titan's Warcry",
+    "type": "CommanderShout",
+    "scaling": "might",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 120,
+    "status": "Might Surge",
+    "status_turns": 1,
+    "conflict_group": "buff_might",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "Active Player Live Watch Only: Costs 3 Commander Pips. Shouts an earth-shattering command, immediately granting all allied squads +25% might damage for the current turn.",
+    "pips": 3,
+    "active_player_live_watch_only": true
+  },
+  {
+    "id": "shout_shieldwall",
+    "name": "Aegis Shieldwall",
+    "type": "CommanderShout",
+    "scaling": "fortitude",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 3,
+    "power": 130,
+    "status": "Fortified Wall",
+    "status_turns": 1,
+    "conflict_group": "defense_shield",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "Active Player Live Watch Only: Costs 3 Commander Pips. Commands frontline units to brace for impact, granting +35% damage mitigation against all attacks for the current turn.",
+    "pips": 3,
+    "active_player_live_watch_only": true
+  },
+  {
+    "id": "shout_field_heal",
+    "name": "Field Resurgence",
+    "type": "CommanderShout",
+    "scaling": "wisdom",
+    "proc_rate": 1,
+    "prep_turns": 0,
+    "range": 4,
+    "power": 140,
+    "status": "Immediate Recovery",
+    "status_turns": 1,
+    "conflict_group": "heal_sustain",
+    "is_gold_dismantle": false,
+    "compatible_troops": [
+      "Infantry",
+      "Cavalry",
+      "Archers"
+    ],
+    "description": "Active Player Live Watch Only: Costs 3 Commander Pips. Directs emergency field medics to immediately restore up to 25% of wounded soldiers in the squad with lowest health.",
+    "pips": 3,
+    "active_player_live_watch_only": true
+  }
+]

@@ -1,0 +1,495 @@
+{
+  "charter_rules": {
+    "hard_pity_5star": 30,
+    "hard_pity_apex_core": 100,
+    "wishlist_enabled": true,
+    "gem_skill_exp_multiplier": false,
+    "march_speedups_enabled": false,
+    "paid_combat_buffs_enabled": false,
+    "season_start_skill_exp_refund_hours": 72,
+    "gem_exchange_rate_usd": 200,
+    "overlord_s3_locked_excluded": true,
+    "s1_excluded_availability": [
+      "overlord_s3_locked"
+    ],
+    "s1_excluded_immortal_ids": [
+      "zeus",
+      "odin",
+      "ra",
+      "the_dagda",
+      "huangdi",
+      "izanagi"
+    ]
+  },
+  "pools": [
+    {
+      "id": "standard_coin",
+      "name": "Standard Coin Pack",
+      "pool_category": "standard_coin",
+      "currency": "Coins",
+      "cost_per_pull": 400,
+      "cost_per_10_pull": 3800,
+      "availability": "always_open",
+      "unlock_requirement": null,
+      "rarities": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "drop_rates": {
+        "5star": 0,
+        "4star": 0.03,
+        "3star": 0.17,
+        "2star": 0.35,
+        "1star": 0.45
+      },
+      "base_5star_rate": 0,
+      "hard_pity_5star": null,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Always-open Coin pack dropping 1-star to 4-star units for early squads and Coin-only Skill EXP conversion."
+    },
+    {
+      "id": "temple_coin_greek",
+      "name": "Olympian Temple Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Greek",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_greek",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Olympian Temple Lv. 5. Costs Coins and features Greek Tactical 5-star Legendaries plus 3-star/4-star Greek cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "temple_coin_norse",
+      "name": "Asgardian Temple Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Norse",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_norse",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Asgardian Great Hall Lv. 5. Costs Coins and features Norse Tactical 5-star Legendaries plus 3-star/4-star Norse cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "temple_coin_egyptian",
+      "name": "Heliopolis Temple Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Egyptian",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_egyptian",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Temple of Heliopolis Lv. 5. Costs Coins and features Egyptian Tactical 5-star Legendaries plus 3-star/4-star Egyptian cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "temple_coin_celtic",
+      "name": "Avalon Temple Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Celtic",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_celtic",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Avalon Sacred Grove Lv. 5. Costs Coins and features Celtic Tactical 5-star Legendaries plus 3-star/4-star Celtic cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "temple_coin_huaxia",
+      "name": "Jade Pavilion Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Huaxia",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_huaxia",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Jade Celestial Pavilion Lv. 5. Costs Coins and features Huaxia Tactical 5-star Legendaries plus 3-star/4-star Huaxia cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "temple_coin_kami",
+      "name": "Vermilion Shrine Coin Pack",
+      "pool_category": "temple_coin",
+      "pantheon": "Kami",
+      "currency": "Coins",
+      "cost_per_pull": 3500,
+      "cost_per_10_pull": 32000,
+      "province_discount": "-5% on Starting Province",
+      "availability": "permanent_once_unlocked",
+      "unlock_requirement": {
+        "building_id": "pantheon_temple_kami",
+        "level": 5
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.015,
+        "4star": 0.185,
+        "3star": 0.8,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.015,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": null,
+      "wishlist_enabled": false,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "description": "Unlocked permanently at Grand Vermilion Shrine Lv. 5. Costs Coins and features Kami Tactical 5-star Legendaries plus 3-star/4-star Kami cards.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "permanent_astral",
+      "name": "Permanent Astral Banner",
+      "pool_category": "permanent_astral",
+      "currency": "Gems",
+      "cost_per_pull": 200,
+      "cost_per_5_pull": 950,
+      "availability": "always_open",
+      "unlock_requirement": null,
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.035,
+        "4star": 0.265,
+        "3star": 0.7,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.035,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": 100,
+      "wishlist_enabled": true,
+      "free_daily_pulls": 1,
+      "free_daily_interval_hours": 12,
+      "half_price_daily_pulls": 1,
+      "half_price_cost": 100,
+      "description": "Always-open Gem banner with 1 Free Daily Pull (12h) and 1 Half-Price Daily Pull (100 Gems) that count toward 30/100 Hard Pity, plus Pantheon Wishlist.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "world_progress_chapter",
+      "name": "World Progress Chapter Pack",
+      "pool_category": "world_progress_chapter",
+      "currency": "Gems",
+      "cost_per_pull": 300,
+      "cost_per_5_pull": 1400,
+      "availability": "24h_milestone_window",
+      "unlock_requirement": {
+        "world_chapter": "dynamic_milestone"
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.04,
+        "4star": 0.36,
+        "3star": 0.6,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.04,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": 100,
+      "wishlist_enabled": true,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 1,
+      "half_price_cost": 150,
+      "description": "24-hour limited focused pools unlocking sequentially as the server clears World Progress Chapters before heroes enter the Permanent Astral pool.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "warlord_founding",
+      "name": "Warlord Founding Banner",
+      "pool_category": "warlord_founding",
+      "currency": "Gems",
+      "cost_per_pull": 200,
+      "cost_per_5_pull": 950,
+      "availability": "20_day_newbie_window",
+      "unlock_requirement": {
+        "account_age_days_max": 20
+      },
+      "rarities": [
+        3,
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.04,
+        "4star": 0.3,
+        "3star": 0.66,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.04,
+      "hard_pity_5star": 20,
+      "hard_pity_apex_core": 100,
+      "wishlist_enabled": true,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 1,
+      "half_price_cost": 100,
+      "description": "20-day newbie banner guaranteeing a foundational 5-star leader within the first 20 pulls.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    },
+    {
+      "id": "season_conquest",
+      "name": "Season Conquest & Hegemony Pack",
+      "pool_category": "season_conquest",
+      "currency": "Gems",
+      "cost_per_pull": 250,
+      "availability": "season_end_reward",
+      "unlock_requirement": {
+        "season_placement_reward": true
+      },
+      "rarities": [
+        4,
+        5
+      ],
+      "drop_rates": {
+        "5star": 0.05,
+        "4star": 0.45,
+        "3star": 0.5,
+        "2star": 0,
+        "1star": 0
+      },
+      "base_5star_rate": 0.05,
+      "hard_pity_5star": 30,
+      "hard_pity_apex_core": 100,
+      "wishlist_enabled": true,
+      "free_daily_pulls": 0,
+      "half_price_daily_pulls": 0,
+      "ticket_currency": "Free Season Tickets",
+      "description": "Awarded at season end based on alliance placement; boosted 5.0% 5-star rate and season-exclusive cosmetic frames.",
+      "excluded_availability": [
+        "overlord_s3_locked"
+      ],
+      "excluded_god_ids": [
+        "zeus",
+        "odin",
+        "ra",
+        "the_dagda",
+        "huangdi",
+        "izanagi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "description": "10-Tier Pantheon Nobility Rank Ladder encoding Fame, Territory Cap, Sub-City Cap, Subjugated Outpost Cap, and localized titles for all 8 Pantheons.",
+  "ranks": [
+    {
+      "tier": 1,
+      "fame_required": 0,
+      "territory_cap": 10,
+      "sub_city_cap": 0,
+      "subjugated_outpost_cap": 0,
+      "titles": {
+        "Greek": "Acolyte",
+        "Norse": "Thrall",
+        "Egyptian": "Novice",
+        "Celtic": "Bard",
+        "Huaxia": "Commoner",
+        "Kami": "Seor",
+        "Neutral": "Initiate"
+      }
+    },
+    {
+      "tier": 2,
+      "fame_required": 500,
+      "territory_cap": 25,
+      "sub_city_cap": 0,
+      "subjugated_outpost_cap": 1,
+      "titles": {
+        "Greek": "Hoplite",
+        "Norse": "Karl",
+        "Egyptian": "Scribe",
+        "Celtic": "Clurichaun",
+        "Huaxia": "Shi",
+        "Kami": "Ashigaru",
+        "Neutral": "Wanderer"
+      }
+    },
+    {
+      "tier": 3,
+      "fame_required": 2000,
+      "territory_cap": 50,
+      "sub_city_cap": 1,
+      "subjugated_outpost_cap": 2,
+      "titles": {
+        "Greek": "Pentakosiomedimnos",
+        "Norse": "Vikingr",
+        "Egyptian": "Nomarch",
+        "Celtic": "Warrior",
+        "Huaxia": "Jiangshi",
+        "Kami": "Samurai",
+        "Neutral": "Mercenary"
+      }
+    },
+    {
+      "tier": 4,
+      "fame_required": 5000,
+      "territory_cap": 90,
+      "sub_city_cap": 1,
+      "subjugated_outpost_cap": 3,
+      "titles": {
+        "Greek": "Hippeus",
+        "Norse": "Huscarl",
+        "Egyptian": "Vizier",
+        "Celtic": "Chieftain",
+        "Huaxia": "Dafu",
+        "Kami": "Hatamoto",
+        "Neutral": "Vanguard"
+      }
+    },
+    {
+      "tier": 5,
+      "fame_required": 12000,
+      "territory_cap": 150,
+      "sub_city_cap": 2,
+      "subjugated_outpost_cap": 5,
+      "titles": {
+        "Greek": "Strategos",
+        "Norse": "Jarl",
+        "Egyptian": "High Priest",
+        "Celtic": "Druid King",
+        "Huaxia": "Zongbing",
+        "Kami": "Daimyo",
+        "Neutral": "Commander"
+      }
+    },
+    {
+      "tier": 6,
+      "fame_required": 25000,
+      "territory_cap": 230,
+      "sub_city_cap": 2,
+      "subjugated_outpost_cap": 8,
+      "titles": {
+        "Greek": "Polemarch",
+        "Norse": "Konungr",
+        "Egyptian": "Pharaoh's Shield",
+        "Celtic": "High King",
+        "Huaxia": "Jiedushi",
+        "Kami": "Shugo",
+        "Neutral": "Warlord"
+      }
+    },
+    {
+      "tier": 7,
+      "fame_required": 50000,
+      "territory_cap": 330,
+      "sub_city_cap": 3,
+      "subjugated_outpost_cap": 12,
+      "titles": {
+        "Greek": "Archon",
+        "Norse": "All-Father's Chosen",
+        "Egyptian": "Lord of Upper Egypt",
+        "Celtic": "Master of Avalon",
+        "Huaxia": "Grand Governor",
+        "Kami": "Grand Daimyo",
+        "Neutral": "Overlord"
+      }
+    },
+    {
+      "tier": 8,
+      "fame_required": 100000,
+      "territory_cap": 450,
+      "sub_city_cap": 3,
+      "subjugated_outpost_cap": 16,
+      "titles": {
+        "Greek": "Basileus",
+        "Norse": "Ruler of Fjords",
+        "Egyptian": "Master of Two Lands",
+        "Celtic": "Sovereign of Britannia",
+        "Huaxia": "Imperial Duke",
+        "Kami": "Kanshu",
+        "Neutral": "Supreme Commander"
+      }
+    },
+    {
+      "tier": 9,
+      "fame_required": 200000,
+      "territory_cap": 600,
+      "sub_city_cap": 4,
+      "subjugated_outpost_cap": 22,
+      "titles": {
+        "Greek": "Olympian Sovereign",
+        "Norse": "King of Asgard",
+        "Egyptian": "Sun-King of Heliopolis",
+        "Celtic": "Emperor of the Isles",
+        "Huaxia": "Celestial Prince",
+        "Kami": "Tenno Regent",
+        "Neutral": "Celestial Sovereign"
+      }
+    },
+    {
+      "tier": 10,
+      "fame_required": 400000,
+      "territory_cap": 800,
+      "sub_city_cap": 5,
+      "subjugated_outpost_cap": 30,
+      "titles": {
+        "Greek": "God-King of Olympus",
+        "Norse": "Ragnarok Sovereign",
+        "Egyptian": "Eternal Pharaoh of Ra",
+        "Celtic": "Eternal Druid Sovereign",
+        "Huaxia": "Son of Heaven",
+        "Kami": "Divine Shogun",
+        "Neutral": "Titans Gate Supreme"
+      }
+    }
+  ]
+}

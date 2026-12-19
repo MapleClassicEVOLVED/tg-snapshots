@@ -1,0 +1,135 @@
+{
+  "season": 1,
+  "name": "Season 1 Frontier Confluence Basin",
+  "dimensions": {
+    "width": 60,
+    "height": 60,
+    "total_tiles": 3600
+  },
+  "center": {
+    "x": 30,
+    "y": 30
+  },
+  "outer_provinces": [
+    {
+      "id": "aegean_coast",
+      "name": "Aegean Coast",
+      "quadrant": "NW",
+      "pantheon": "Greek",
+      "starter_capital": { "x": 15, "y": 15, "name": "Player Capital Citadel", "faction": "player" },
+      "min_radius": 22,
+      "max_radius": 28
+    },
+    {
+      "id": "frost_fjord",
+      "name": "Frost-Fjord",
+      "quadrant": "NE",
+      "pantheon": "Norse",
+      "starter_capital": { "x": 45, "y": 15, "name": "Odin's Frost Vanguard", "faction": "odin" },
+      "min_radius": 22,
+      "max_radius": 28
+    },
+    {
+      "id": "nile_basin",
+      "name": "Nile Basin",
+      "quadrant": "SW",
+      "pantheon": "Egyptian",
+      "starter_capital": { "x": 15, "y": 45, "name": "Ra's Solar Legion", "faction": "ra" },
+      "min_radius": 22,
+      "max_radius": 28
+    },
+    {
+      "id": "jade_riverlands",
+      "name": "Jade Riverlands",
+      "quadrant": "SE",
+      "pantheon": "Huaxia",
+      "starter_capital": { "x": 45, "y": 45, "name": "Neutral Jade Outpost", "faction": null },
+      "min_radius": 22,
+      "max_radius": 28
+    }
+  ],
+  "sanctuary_gates": [
+    {
+      "id": "gate_of_argos",
+      "name": "Gate of Argos",
+      "pass_type": "NW pass",
+      "center": { "x": 20, "y": 20 },
+      "tiles": [
+        { "x": 20, "y": 20 },
+        { "x": 21, "y": 21 }
+      ],
+      "min_radius": 12,
+      "max_radius": 16,
+      "level": 6,
+      "durability": 6000
+    },
+    {
+      "id": "bifrost_causeway",
+      "name": "Bifrost Causeway",
+      "pass_type": "NE pass",
+      "center": { "x": 40, "y": 20 },
+      "tiles": [
+        { "x": 40, "y": 20 },
+        { "x": 39, "y": 21 }
+      ],
+      "min_radius": 12,
+      "max_radius": 16,
+      "level": 6,
+      "durability": 6000
+    },
+    {
+      "id": "luxor_locks",
+      "name": "Luxor Locks",
+      "pass_type": "SW pass",
+      "center": { "x": 20, "y": 40 },
+      "tiles": [
+        { "x": 20, "y": 40 },
+        { "x": 21, "y": 39 }
+      ],
+      "min_radius": 12,
+      "max_radius": 16,
+      "level": 6,
+      "durability": 6000
+    },
+    {
+      "id": "jade_dragon_pass",
+      "name": "Jade Dragon Pass",
+      "pass_type": "SE pass",
+      "center": { "x": 40, "y": 40 },
+      "tiles": [
+        { "x": 40, "y": 40 },
+        { "x": 39, "y": 39 }
+      ],
+      "min_radius": 12,
+      "max_radius": 16,
+      "level": 6,
+      "durability": 6000
+    }
+  ],
+  "central_heartland": {
+    "center": { "x": 30, "y": 30 },
+    "max_radius": 11,
+    "titans_gate": {
+      "x": 30,
+      "y": 30,
+      "name": "The Titan's Gate",
+      "level": 9,
+      "durability": 25000
+    },
+    "node_level_range": {
+      "min": 6,
+      "max": 8
+    }
+  },
+  "outer_sea_border": {
+    "name": "Okeanos Sea",
+    "min_radius": 29,
+    "impassable": true,
+    "tile_type": "water"
+  },
+  "movement_constants": {
+    "base_march_seconds_per_tile": 45,
+    "imperial_road_speed_bonus": 0.35,
+    "distance_garrison_penalty_per_tile": 0.05
+  }
+}

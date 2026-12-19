@@ -1,0 +1,194 @@
+{
+  "constants": {
+    "distance_fatigue_per_tile": 0.05,
+    "distance_fatigue_cap": 0.7,
+    "capture_truce_minutes": 60,
+    "abandon_minutes": 30,
+    "night_fatigue_fortitude_bonus": 0.5,
+    "night_fatigue_stamina_penalty": 0.25,
+    "fortress_demolish_minutes": 60,
+    "low_morale_threshold_ratio": 0.08,
+    "garrison_recovery_lockout_minutes": 10,
+    "siege_restore_minutes": 60,
+    "base_march_seconds_per_tile": 45,
+    "imperial_road_speed_bonus": 0.35,
+    "distance_garrison_penalty_per_tile": 0.05
+  },
+  "resource_tiles": [
+    {
+      "id": "res_lv1",
+      "level": 1,
+      "name": "Lv. 1 Frontier Wilds",
+      "base_yield_per_hour": 120,
+      "garrison_squads": 1,
+      "garrison_hero_level": 1,
+      "garrison_troops": 350,
+      "durability": 100,
+      "fame_reward": 10,
+      "drill_exp": 250
+    },
+    {
+      "id": "res_lv2",
+      "level": 2,
+      "name": "Lv. 2 Fertile Glade",
+      "base_yield_per_hour": 240,
+      "garrison_squads": 1,
+      "garrison_hero_level": 4,
+      "garrison_troops": 750,
+      "durability": 120,
+      "fame_reward": 20,
+      "drill_exp": 600
+    },
+    {
+      "id": "res_lv3",
+      "level": 3,
+      "name": "Lv. 3 Outpost Basin",
+      "base_yield_per_hour": 420,
+      "garrison_squads": 1,
+      "garrison_hero_level": 8,
+      "garrison_troops": 1600,
+      "durability": 150,
+      "fame_reward": 35,
+      "drill_exp": 1400
+    },
+    {
+      "id": "res_lv4",
+      "level": 4,
+      "name": "Lv. 4 Sacred Clearing",
+      "base_yield_per_hour": 680,
+      "garrison_squads": 1,
+      "garrison_hero_level": 13,
+      "garrison_troops": 4200,
+      "durability": 180,
+      "fame_reward": 55,
+      "drill_exp": 3500
+    },
+    {
+      "id": "res_lv5",
+      "level": 5,
+      "name": "Lv. 5 Mythic Vein",
+      "base_yield_per_hour": 1050,
+      "garrison_squads": 1,
+      "garrison_hero_level": 19,
+      "garrison_troops": 8800,
+      "durability": 220,
+      "fame_reward": 85,
+      "drill_exp": 8200
+    },
+    {
+      "id": "res_lv6",
+      "level": 6,
+      "name": "Lv. 6 Ancient Estate",
+      "base_yield_per_hour": 1550,
+      "garrison_squads": 2,
+      "garrison_hero_level": 25,
+      "garrison_troops": 15500,
+      "durability": 260,
+      "fame_reward": 130,
+      "drill_exp": 16500
+    },
+    {
+      "id": "res_lv7",
+      "level": 7,
+      "name": "Lv. 7 Astral Citadel",
+      "base_yield_per_hour": 2200,
+      "garrison_squads": 2,
+      "garrison_hero_level": 31,
+      "garrison_troops": 24000,
+      "durability": 320,
+      "fame_reward": 190,
+      "drill_exp": 28000
+    },
+    {
+      "id": "res_lv8",
+      "level": 8,
+      "name": "Lv. 8 Sovereign Domain",
+      "base_yield_per_hour": 3000,
+      "garrison_squads": 2,
+      "garrison_hero_level": 37,
+      "garrison_troops": 34500,
+      "durability": 400,
+      "fame_reward": 270,
+      "drill_exp": 44000
+    },
+    {
+      "id": "res_lv9",
+      "level": 9,
+      "name": "Lv. 9 Primordial Sanctuary",
+      "base_yield_per_hour": 4200,
+      "garrison_squads": 2,
+      "garrison_hero_level": 43,
+      "garrison_troops": 46000,
+      "durability": 500,
+      "fame_reward": 380,
+      "drill_exp": 65000
+    }
+  ],
+  "special_tiles": [
+    {
+      "id": "pass",
+      "name": "Provincial Pass",
+      "footprint": "1x1",
+      "garrison_squads": 4,
+      "garrison_hero_level": 28,
+      "garrison_troops": 24000,
+      "durability": 6000,
+      "fame_reward": 250,
+      "capture_bonus": "Opens alliance paving route between outer spawn provinces and inner buffer rings",
+      "description": "Strategic mountain chokepoint requiring a coordinated 2-wave alliance assault within the 60-minute Siege Restore Timer."
+    },
+    {
+      "id": "wharf",
+      "name": "River Wharf",
+      "footprint": "1x1",
+      "garrison_squads": 3,
+      "garrison_hero_level": 24,
+      "garrison_troops": 18000,
+      "durability": 4200,
+      "fame_reward": 180,
+      "capture_bonus": "Grants river crossing access for allied armies across water barriers",
+      "description": "Waterfront chokepoint guarding river lanes; cannot be bypassed without capturing the dock."
+    },
+    {
+      "id": "fortress",
+      "name": "Forward Fortress",
+      "footprint": "1x1",
+      "garrison_squads": 0,
+      "garrison_hero_level": 0,
+      "garrison_troops": 0,
+      "durability": 600,
+      "fame_reward": 0,
+      "capture_bonus": "Resets Distance Fatigue launch distance to 1, stores up to 5 squads, and reveals a 3-tile Vision Radius",
+      "description": "Player-built 1x1 frontline supply hub costing 5 Decrees (3h build inside alliance county, 4.5h outside)."
+    },
+    {
+      "id": "npc_city",
+      "name": "Provincial NPC City",
+      "footprint": "3x3",
+      "garrison_squads": 8,
+      "garrison_hero_level": 34,
+      "garrison_troops": 32000,
+      "durability": 14000,
+      "fame_reward": 600,
+      "capture_bonus": "Grants alliance-wide resource production bonus and reduces local Fortress build time to 3 hours",
+      "description": "Multi-district regional stronghold defended by autonomous garrisons; requires Wave 1 clearing squads and Wave 2 Infantry Siege squads."
+    },
+    {
+      "id": "titans_gate",
+      "name": "The Titan's Gate",
+      "footprint": "5x5",
+      "garrison_squads": 16,
+      "garrison_hero_level": 50,
+      "garrison_troops": 55000,
+      "durability": 45000,
+      "fame_reward": 2500,
+      "capture_bonus": "Holding The Titan's Gate for 24 consecutive hours crowns the Season Champions and opens the rift to Season 2",
+      "description": "Colossal central astral portal sealed by the Primordial Titans (Kronos, Typhon, Hyperion, Atlas)."
+    }
+  ],
+  "ruined_sanctuary_buffer": {
+    "perimeter_tiles": 5,
+    "sanctuary_warden_fortitude_bonus": 0.35,
+    "min_nobility_rank_subjugation": 3
+  }
+}

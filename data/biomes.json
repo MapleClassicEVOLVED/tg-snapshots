@@ -1,0 +1,495 @@
+{
+  "version": "1.0.0",
+  "biomes": [
+    {
+      "id": "aegean_coast",
+      "name": "Aegean Coast",
+      "pantheon": "Greek",
+      "description": "Sun-drenched Mediterranean coastline of limestone ridges, wild olive groves, and marble ruins above azure shallows.",
+      "palette": {
+        "ground_base": "#b8aa85",
+        "ground_warm": "#c8be98",
+        "ground_highlight": "#dfd7c4",
+        "ground_shadow": "#827252",
+        "cliff_face": "#a89b7a",
+        "cliff_rim": "#dfd7c4",
+        "cliff_shadow": "#5c4f38",
+        "river_deep": "#0a223a",
+        "river_shallow": "#228098",
+        "river_silt": "#52462e",
+        "shore_sand": "#d4c8a8",
+        "border": "#f59e0b"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.22,
+        "lowland_max": 0.48,
+        "midland_max": 0.72,
+        "highland_min": 0.78,
+        "cliff_step_delta": 0.22,
+        "step_height_px": 14
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.32,
+        "silt_width_ratio": 0.38,
+        "ferry_crossing_interval_min": 8,
+        "ferry_crossing_interval_max": 12,
+        "pebble_density": 0.25,
+        "bank_color": "#52462e",
+        "shallow_fringe_width": 22
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.22,
+        "plateau_threshold": 0.78,
+        "max_skirt_level": 2,
+        "skirt_height_px": 14,
+        "south_facing_only": true,
+        "shadow_blur": 6,
+        "face_strata_lines": 3
+      },
+      "resource_yield_modifiers": {
+        "wood": 1.05,
+        "iron": 0.95,
+        "stone": 1.20,
+        "grain": 1.15,
+        "gold": 1.00
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "aegean_olive_1",
+          "name": "Silvery Olive Tree",
+          "weight": 25,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.15],
+          "contactShadow": { "radX": 20, "radY": 9, "offX": 8, "offY": 6, "alpha": 0.35 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#c4d4be",
+            "secondaryColor": "#6b5438",
+            "accentColor": "#e8dcba",
+            "shape": "olive_round"
+          }
+        },
+        {
+          "id": "aegean_olive_2",
+          "name": "Terraced Olive Scrub",
+          "weight": 20,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.10],
+          "contactShadow": { "radX": 24, "radY": 10, "offX": 9, "offY": 6, "alpha": 0.35 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#bad0b4",
+            "secondaryColor": "#5e4a30",
+            "accentColor": "#d6cdb2",
+            "shape": "olive_cluster"
+          }
+        },
+        {
+          "id": "aegean_cypress_cluster",
+          "name": "Mediterranean Cypress",
+          "weight": 15,
+          "minQualityTier": "medium",
+          "scaleRange": [0.90, 1.20],
+          "contactShadow": { "radX": 18, "radY": 8, "offX": 7, "offY": 5, "alpha": 0.40 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#98b49b",
+            "secondaryColor": "#4a3c2a",
+            "accentColor": "#7a947c",
+            "shape": "cypress_spire"
+          }
+        },
+        {
+          "id": "aegean_limestone_rock",
+          "name": "Sun-Bleached Limestone Boulder",
+          "weight": 18,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.15],
+          "contactShadow": { "radX": 20, "radY": 9, "offX": 7, "offY": 5, "alpha": 0.34 },
+          "proceduralFallback": {
+            "type": "rock",
+            "primaryColor": "#dfd7c4",
+            "secondaryColor": "#8a806c",
+            "accentColor": "#f0ebe0",
+            "shape": "angular_boulder"
+          }
+        },
+        {
+          "id": "aegean_marble_ruin",
+          "name": "Classical Marble Frieze Ruin",
+          "weight": 8,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 22, "radY": 10, "offX": 8, "offY": 6, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "ruin",
+            "primaryColor": "#e6ded0",
+            "secondaryColor": "#9e9484",
+            "accentColor": "#ffffff",
+            "shape": "column_fragment"
+          }
+        },
+        {
+          "id": "aegean_wildflowers",
+          "name": "Coastal Chamomile & Herbs",
+          "weight": 14,
+          "minQualityTier": "high",
+          "scaleRange": [0.75, 1.05],
+          "contactShadow": { "radX": 16, "radY": 7, "offX": 5, "offY": 4, "alpha": 0.28 },
+          "proceduralFallback": {
+            "type": "vegetation",
+            "primaryColor": "#d6cdb2",
+            "secondaryColor": "#8c8266",
+            "accentColor": "#fef08a",
+            "shape": "flower_cluster"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frost_fjord",
+      "name": "Frost-Fjord",
+      "pantheon": "Norse",
+      "description": "Glacial saltwater chasm flanked by sheer basalt crags, dark spruce groves, and ancient rime-encrusted runestones.",
+      "palette": {
+        "ground_base": "#4a5b5c",
+        "ground_warm": "#5a6f70",
+        "ground_highlight": "#8fa8aa",
+        "ground_shadow": "#2c3839",
+        "cliff_face": "#323e40",
+        "cliff_rim": "#9bb7b9",
+        "cliff_shadow": "#1b2324",
+        "river_deep": "#081d28",
+        "river_shallow": "#1b4a5e",
+        "river_silt": "#2c3e42",
+        "shore_sand": "#687c7e",
+        "border": "#38bdf8"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.24,
+        "lowland_max": 0.46,
+        "midland_max": 0.70,
+        "highland_min": 0.76,
+        "cliff_step_delta": 0.22,
+        "step_height_px": 14
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.24,
+        "silt_width_ratio": 0.30,
+        "ferry_crossing_interval_min": 8,
+        "ferry_crossing_interval_max": 12,
+        "pebble_density": 0.35,
+        "bank_color": "#2c3e42",
+        "shallow_fringe_width": 20
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.22,
+        "plateau_threshold": 0.76,
+        "max_skirt_level": 2,
+        "skirt_height_px": 14,
+        "south_facing_only": true,
+        "shadow_blur": 7,
+        "face_strata_lines": 4
+      },
+      "resource_yield_modifiers": {
+        "wood": 1.25,
+        "iron": 1.20,
+        "stone": 1.05,
+        "grain": 0.80,
+        "gold": 0.90
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "fjord_spruce_cluster",
+          "name": "Glacial Dark Spruce",
+          "weight": 28,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.20],
+          "contactShadow": { "radX": 22, "radY": 9, "offX": 7, "offY": 6, "alpha": 0.42 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#2f4f4f",
+            "secondaryColor": "#1e2f2f",
+            "accentColor": "#6f9e9e",
+            "shape": "conifer_spire"
+          }
+        },
+        {
+          "id": "fjord_rime_boulder",
+          "name": "Frost-Cracked Basalt Boulder",
+          "weight": 22,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.15],
+          "contactShadow": { "radX": 20, "radY": 9, "offX": 8, "offY": 5, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "rock",
+            "primaryColor": "#475569",
+            "secondaryColor": "#1e293b",
+            "accentColor": "#cbd5e1",
+            "shape": "angular_boulder"
+          }
+        },
+        {
+          "id": "fjord_runestone_monolith",
+          "name": "Ancient Carved Runestone",
+          "weight": 10,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 16, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.40 },
+          "proceduralFallback": {
+            "type": "monolith",
+            "primaryColor": "#64748b",
+            "secondaryColor": "#334155",
+            "accentColor": "#38bdf8",
+            "shape": "standing_stele"
+          }
+        },
+        {
+          "id": "fjord_drift_snow",
+          "name": "Hardened Drift Snow Patch",
+          "weight": 18,
+          "minQualityTier": "high",
+          "scaleRange": [0.80, 1.10],
+          "contactShadow": { "radX": 18, "radY": 7, "offX": 5, "offY": 4, "alpha": 0.22 },
+          "proceduralFallback": {
+            "type": "vegetation",
+            "primaryColor": "#e2e8f0",
+            "secondaryColor": "#94a3b8",
+            "accentColor": "#ffffff",
+            "shape": "snow_patch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nile_basin",
+      "name": "Nile Basin",
+      "pantheon": "Egyptian",
+      "description": "Rich alluvial black-silt river basin edged by golden desert sandstone bluffs, towering date palms, and sun-bleached obelisks.",
+      "palette": {
+        "ground_base": "#8c7348",
+        "ground_warm": "#a88e5e",
+        "ground_highlight": "#d4ba88",
+        "ground_shadow": "#5c4928",
+        "cliff_face": "#7a623a",
+        "cliff_rim": "#d4ba88",
+        "cliff_shadow": "#3e2f18",
+        "river_deep": "#082032",
+        "river_shallow": "#1a5c68",
+        "river_silt": "#3a2c18",
+        "shore_sand": "#c2a46c",
+        "border": "#eab308"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.20,
+        "lowland_max": 0.52,
+        "midland_max": 0.74,
+        "highland_min": 0.80,
+        "cliff_step_delta": 0.22,
+        "step_height_px": 14
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.28,
+        "silt_width_ratio": 0.44,
+        "ferry_crossing_interval_min": 8,
+        "ferry_crossing_interval_max": 12,
+        "pebble_density": 0.20,
+        "bank_color": "#3a2c18",
+        "shallow_fringe_width": 24
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.22,
+        "plateau_threshold": 0.80,
+        "max_skirt_level": 2,
+        "skirt_height_px": 14,
+        "south_facing_only": true,
+        "shadow_blur": 6,
+        "face_strata_lines": 3
+      },
+      "resource_yield_modifiers": {
+        "wood": 0.85,
+        "iron": 0.95,
+        "stone": 1.10,
+        "grain": 1.35,
+        "gold": 1.15
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "nile_date_palm",
+          "name": "Tall River Date Palm",
+          "weight": 26,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.20],
+          "contactShadow": { "radX": 20, "radY": 8, "offX": 8, "offY": 6, "alpha": 0.36 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#3d6342",
+            "secondaryColor": "#6b4f2c",
+            "accentColor": "#eab308",
+            "shape": "palm_frond"
+          }
+        },
+        {
+          "id": "nile_papyrus_cluster",
+          "name": "Shoreline Papyrus Thicket",
+          "weight": 22,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.10],
+          "contactShadow": { "radX": 18, "radY": 7, "offX": 6, "offY": 4, "alpha": 0.32 },
+          "proceduralFallback": {
+            "type": "vegetation",
+            "primaryColor": "#588157",
+            "secondaryColor": "#3a5a40",
+            "accentColor": "#a3b18a",
+            "shape": "reed_cluster"
+          }
+        },
+        {
+          "id": "nile_sandstone_obelisk",
+          "name": "Inscribed Sandstone Obelisk",
+          "weight": 8,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.15],
+          "contactShadow": { "radX": 16, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.42 },
+          "proceduralFallback": {
+            "type": "monolith",
+            "primaryColor": "#c2a46c",
+            "secondaryColor": "#7a623a",
+            "accentColor": "#fef08a",
+            "shape": "standing_stele"
+          }
+        },
+        {
+          "id": "nile_mudbrick_ruin",
+          "name": "Weathered Mudbrick Outpost",
+          "weight": 12,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 24, "radY": 10, "offX": 8, "offY": 6, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "ruin",
+            "primaryColor": "#997a4a",
+            "secondaryColor": "#5e4827",
+            "accentColor": "#d4ba88",
+            "shape": "column_fragment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jade_riverlands",
+      "name": "Jade Riverlands",
+      "pantheon": "Huaxia",
+      "description": "Verdant misty bamboo valleys and stepped river terraces winding between jade karst spires and stone bridge crossings.",
+      "palette": {
+        "ground_base": "#385e48",
+        "ground_warm": "#4c785e",
+        "ground_highlight": "#74a888",
+        "ground_shadow": "#213b2c",
+        "cliff_face": "#284435",
+        "cliff_rim": "#74a888",
+        "cliff_shadow": "#14221a",
+        "river_deep": "#082420",
+        "river_shallow": "#1e6b5c",
+        "river_silt": "#2a4234",
+        "shore_sand": "#5a826a",
+        "border": "#10b981"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.22,
+        "lowland_max": 0.50,
+        "midland_max": 0.72,
+        "highland_min": 0.78,
+        "cliff_step_delta": 0.22,
+        "step_height_px": 14
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.36,
+        "silt_width_ratio": 0.36,
+        "ferry_crossing_interval_min": 8,
+        "ferry_crossing_interval_max": 12,
+        "pebble_density": 0.28,
+        "bank_color": "#2a4234",
+        "shallow_fringe_width": 22
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.22,
+        "plateau_threshold": 0.78,
+        "max_skirt_level": 2,
+        "skirt_height_px": 14,
+        "south_facing_only": true,
+        "shadow_blur": 6,
+        "face_strata_lines": 3
+      },
+      "resource_yield_modifiers": {
+        "wood": 1.20,
+        "iron": 1.00,
+        "stone": 1.10,
+        "grain": 1.25,
+        "gold": 1.05
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "jade_bamboo_grove",
+          "name": "Imperial Emerald Bamboo Cluster",
+          "weight": 28,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.20],
+          "contactShadow": { "radX": 20, "radY": 8, "offX": 7, "offY": 5, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#2d6a4f",
+            "secondaryColor": "#1b4332",
+            "accentColor": "#74c69d",
+            "shape": "cypress_spire"
+          }
+        },
+        {
+          "id": "jade_weeping_willow",
+          "name": "Riverbank Weeping Willow",
+          "weight": 20,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.15],
+          "contactShadow": { "radX": 24, "radY": 10, "offX": 8, "offY": 6, "alpha": 0.36 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#52b788",
+            "secondaryColor": "#2d6a4f",
+            "accentColor": "#95d5b2",
+            "shape": "olive_round"
+          }
+        },
+        {
+          "id": "jade_mossy_riverstone",
+          "name": "Mossy Green Riverstone",
+          "weight": 22,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.15],
+          "contactShadow": { "radX": 18, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.34 },
+          "proceduralFallback": {
+            "type": "rock",
+            "primaryColor": "#40916c",
+            "secondaryColor": "#1b4332",
+            "accentColor": "#b7e4c7",
+            "shape": "angular_boulder"
+          }
+        },
+        {
+          "id": "jade_pagoda_lantern_shrine",
+          "name": "Carved Stone Pagoda Lantern",
+          "weight": 10,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 16, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.40 },
+          "proceduralFallback": {
+            "type": "shrine",
+            "primaryColor": "#74a888",
+            "secondaryColor": "#284435",
+            "accentColor": "#fbbf24",
+            "shape": "standing_stele"
+          }
+        }
+      ]
+    }
+  ]
+}
