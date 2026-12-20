@@ -7,10 +7,10 @@
     "living_video_webm": null,
     "status": "approved",
     "focalPoint": {
-      "x": 50,
-      "y": 22,
-      "xPct": 50,
-      "yPct": 22
+      "x": 43,
+      "y": 33,
+      "xPct": 43,
+      "yPct": 33
     },
     "masterAspect": "2:3",
     "cardCrop": {
@@ -27,10 +27,10 @@
     "living_video_webm": null,
     "status": "approved",
     "focalPoint": {
-      "x": 50,
-      "y": 22,
-      "xPct": 50,
-      "yPct": 22
+      "x": 65,
+      "y": 16,
+      "xPct": 65,
+      "yPct": 16
     },
     "masterAspect": "2:3",
     "cardCrop": {
@@ -639,10 +639,10 @@
     "status": "approved",
     "masterAspect": "2:3",
     "focalPoint": {
-      "x": 50,
-      "y": 22,
-      "xPct": 50,
-      "yPct": 22
+      "x": 57,
+      "y": 24,
+      "xPct": 57,
+      "yPct": 24
     },
     "cardCrop": {
       "zoom": 1,
