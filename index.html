@@ -1820,10 +1820,72 @@
       return 'upcoming';
     }
 
+    const CANONICAL_PANTHEON_ORDER = [
+      'Greek', 'Norse', 'Egyptian', 'Celtic', 'Huaxia', 'Kami', 'Titan',
+      'Hindu', 'Mesoamerican', 'Buddhism', 'Aztec', 'Inca', 'Standard'
+    ];
+    const PANTHEON_ALIAS_INDEX = {
+      greek: 0, aegean: 0,
+      norse: 1, 'frost-fjord': 1,
+      egyptian: 2, nile: 2,
+      celtic: 3, avalon: 3,
+      huaxia: 4, 'jade riverlands': 4,
+      kami: 5, 'storm archipelago': 5,
+      titan: 6, 'central titan basin': 6,
+      hindu: 7, deva: 7,
+      mesoamerican: 8, solaris: 8,
+      buddhism: 9, bodhisattva: 9,
+      aztec: 10,
+      inca: 11,
+      standard: 12, neutral: 12, 'ancient ruins': 12, 'frontier wilds': 12
+    };
+
+    function getWikiRosterGroup(item) {
+      const rawId = (item.id || item.god_id || '').toLowerCase();
+      const pantheon = (item.pantheon || '').toLowerCase();
+      const faction = (item.faction || '').toLowerCase();
+      if (item.isOutlaw || faction === 'outlaw' || pantheon === 'outlaws' || rawId.startsWith('outlaw_')) return 2;
+      if (item.entry_kind === 'beast' || faction === 'beast' || pantheon === 'wild beasts' || rawId.startsWith('beast_')) return 1;
+      return 0;
+    }
+
+    function getWikiPantheonIndex(item) {
+      const group = getWikiRosterGroup(item);
+      const lookup = (val) => {
+        if (!val) return CANONICAL_PANTHEON_ORDER.length;
+        const lower = String(val).trim().toLowerCase();
+        if (lower in PANTHEON_ALIAS_INDEX) return PANTHEON_ALIAS_INDEX[lower];
+        for (const [key, idx] of Object.entries(PANTHEON_ALIAS_INDEX)) {
+          if (lower.includes(key)) return idx;
+        }
+        return CANONICAL_PANTHEON_ORDER.length;
+      };
+      if (group === 1 || group === 2) {
+        const regIdx = lookup(item.region);
+        if (regIdx < CANONICAL_PANTHEON_ORDER.length) return regIdx;
+      }
+      const pIdx = lookup(item.pantheon);
+      if (pIdx < CANONICAL_PANTHEON_ORDER.length) return pIdx;
+      return lookup(item.region);
+    }
+
+    function sortByStarsThenPantheon(items) {
+      return [...items].sort((a, b) => {
+        const groupDiff = getWikiRosterGroup(a) - getWikiRosterGroup(b);
+        if (groupDiff !== 0) return groupDiff;
+        const rankA = getWikiRosterGroup(a) === 0 ? getV74Tier(a) : (Number(a.tier) || 1);
+        const rankB = getWikiRosterGroup(b) === 0 ? getV74Tier(b) : (Number(b.tier) || 1);
+        if (rankB !== rankA) return rankB - rankA;
+        const pDiff = getWikiPantheonIndex(a) - getWikiPantheonIndex(b);
+        if (pDiff !== 0) return pDiff;
+        return String(a.name || a.id || '').localeCompare(String(b.name || b.id || ''), 'en', { sensitivity: 'base' });
+      });
+    }
+
     function renderGods() {
       const grid = document.getElementById('godsGrid');
       const sourceList = globalData.compendium.length ? globalData.compendium : globalData.gods;
-      const filtered = sourceList.filter(g => {
+      const filtered = sortByStarsThenPantheon(sourceList.filter(g => {
         if (activeGodFilters.pantheon !== 'All' && g.pantheon !== activeGodFilters.pantheon) return false;
         if (activeGodFilters.star !== 'All') {
           if (activeGodFilters.star.startsWith('tier')) {
@@ -1845,7 +1907,7 @@
           if (!matchName && !matchPantheon && !matchType && !matchSub && !matchRole && !matchTag) return false;
         }
         return true;
-      });
+      }));
 
       const shownEl = document.getElementById('rosterShownCount');
       const totalEl = document.getElementById('rosterTotalCount');
