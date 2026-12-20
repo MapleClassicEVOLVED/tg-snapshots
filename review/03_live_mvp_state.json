@@ -1,5 +1,5 @@
 {
-  "timestampUtc": "2026-12-20T04:49:27.598Z",
+  "timestampUtc": "2026-12-20T05:30:51.720Z",
   "viewport": {
     "width": 1440,
     "height": 900
@@ -12,7 +12,7 @@
     "player": {
       "name": "Warlord",
       "fame": "Fame120/1500",
-      "territory": "Tiles1/15"
+      "territory": "Territory1/15"
     },
     "resources": {
       "wood": "",
@@ -43,7 +43,7 @@
     "canvasSize": "1440x900",
     "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002544) Direct3D11 vs_5_0 ps_5_0, D3D11)",
     "fpsEstimate": 63,
-    "jsHeapUsedMB": 53.7,
+    "jsHeapUsedMB": 53.1,
     "exposedTelemetry": null
   }
 }
