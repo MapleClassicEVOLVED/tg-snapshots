@@ -1,5 +1,5 @@
 {
-  "timestampUtc": "2026-12-21T09:48:26.288Z",
+  "timestampUtc": "2026-12-21T10:02:19.978Z",
   "viewport": {
     "width": 1440,
     "height": 900
@@ -40,8 +40,8 @@
     "canvasCount": 1,
     "canvasSize": "1440x900",
     "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002544) Direct3D11 vs_5_0 ps_5_0, D3D11)",
-    "fpsEstimate": 8,
-    "jsHeapUsedMB": 57.9,
+    "fpsEstimate": 63,
+    "jsHeapUsedMB": 46.1,
     "exposedTelemetry": null
   }
 }
