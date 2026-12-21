@@ -50,7 +50,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Always-open Coin pack dropping 1-star to 4-star units for early squads and Coin-only Skill EXP conversion."
+      "description": "Always-open Coin pack dropping 1★ to 7★ units for early squads and Coin-only Skill EXP conversion."
     },
     {
       "id": "temple_coin_greek",
@@ -84,7 +84,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Olympian Temple Lv. 5. Costs Coins and features Greek Tactical 5-star Legendaries plus 3-star/4-star Greek cards.",
+      "description": "Unlocked permanently at Olympian Temple Lv. 5. Costs Coins and features Greek Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Greek cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -129,7 +129,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Asgardian Great Hall Lv. 5. Costs Coins and features Norse Tactical 5-star Legendaries plus 3-star/4-star Norse cards.",
+      "description": "Unlocked permanently at Asgardian Great Hall Lv. 5. Costs Coins and features Norse Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Norse cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -174,7 +174,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Temple of Heliopolis Lv. 5. Costs Coins and features Egyptian Tactical 5-star Legendaries plus 3-star/4-star Egyptian cards.",
+      "description": "Unlocked permanently at Temple of Heliopolis Lv. 5. Costs Coins and features Egyptian Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Egyptian cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -219,7 +219,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Avalon Sacred Grove Lv. 5. Costs Coins and features Celtic Tactical 5-star Legendaries plus 3-star/4-star Celtic cards.",
+      "description": "Unlocked permanently at Avalon Sacred Grove Lv. 5. Costs Coins and features Celtic Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Celtic cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -264,7 +264,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Jade Celestial Pavilion Lv. 5. Costs Coins and features Huaxia Tactical 5-star Legendaries plus 3-star/4-star Huaxia cards.",
+      "description": "Unlocked permanently at Jade Celestial Pavilion Lv. 5. Costs Coins and features Huaxia Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Huaxia cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -309,7 +309,7 @@
       "wishlist_enabled": false,
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
-      "description": "Unlocked permanently at Grand Vermilion Shrine Lv. 5. Costs Coins and features Kami Tactical 5-star Legendaries plus 3-star/4-star Kami cards.",
+      "description": "Unlocked permanently at Grand Vermilion Shrine Lv. 5. Costs Coins and features Kami Tactical 8★–10★ Legendaries plus 3★–4★ Rare / 5★–7★ Epic Kami cards.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -437,7 +437,7 @@
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 1,
       "half_price_cost": 100,
-      "description": "20-day newbie banner guaranteeing a foundational 5-star leader within the first 20 pulls.",
+      "description": "20-day newbie banner guaranteeing a foundational 8★–10★ Legendary leader within the first 20 pulls.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],
@@ -478,7 +478,7 @@
       "free_daily_pulls": 0,
       "half_price_daily_pulls": 0,
       "ticket_currency": "Free Season Tickets",
-      "description": "Awarded at season end based on alliance placement; boosted 5.0% 5-star rate and season-exclusive cosmetic frames.",
+      "description": "Awarded at season end based on alliance placement; boosted 5.0% 8★–10★ Legendary rate and season-exclusive cosmetic frames.",
       "excluded_availability": [
         "overlord_s3_locked"
       ],

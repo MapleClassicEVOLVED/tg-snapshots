@@ -350,7 +350,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Wisdom & Fortitude for Greek Gods in battle",
-    "max_level_perk": "Permanently unlocks the Greek Temple Coin Pack (summon Greek 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Greek Temple Coin Pack (summon Greek 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "pantheon_temple_norse",
@@ -373,7 +373,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Might & Fortitude for Norse Gods in battle",
-    "max_level_perk": "Permanently unlocks the Norse Temple Coin Pack (summon Norse 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Norse Temple Coin Pack (summon Norse 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "pantheon_temple_egyptian",
@@ -396,7 +396,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Wisdom & Wounded Recovery for Egyptian Gods in battle",
-    "max_level_perk": "Permanently unlocks the Egyptian Temple Coin Pack (summon Egyptian 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Egyptian Temple Coin Pack (summon Egyptian 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "pantheon_temple_celtic",
@@ -419,7 +419,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Agility & Might for Celtic Gods in battle",
-    "max_level_perk": "Permanently unlocks the Celtic Temple Coin Pack (summon Celtic 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Celtic Temple Coin Pack (summon Celtic 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "pantheon_temple_huaxia",
@@ -442,7 +442,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Agility & Chase Skill scaling for Huaxia Gods in battle",
-    "max_level_perk": "Permanently unlocks the Huaxia Temple Coin Pack (summon Huaxia 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Huaxia Temple Coin Pack (summon Huaxia 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "pantheon_temple_kami",
@@ -465,7 +465,7 @@
     "base_build_seconds": 420,
     "time_multiplier": 1.65,
     "effect_per_level": "+2% Agility & Wisdom for Kami Gods in battle",
-    "max_level_perk": "Permanently unlocks the Kami Temple Coin Pack (summon Kami 5-star Tactical Gods with Coins)"
+    "max_level_perk": "Permanently unlocks the Kami Temple Coin Pack (summon Kami 8★–10★ Legendary Gods with Coins)"
   },
   {
     "id": "mint_bank",

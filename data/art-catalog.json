@@ -3645,7 +3645,7 @@
       "y": 0
     },
     "rarity": 4,
-    "identity_anchor": "Kami 4-Star Epic Archer Bow-Sinking Marksman; vermilion-red & black-lacquered o-yoroi armor, eboshi-kabuto browguard, drawing tall asymmetrical yumi war-bow"
+    "identity_anchor": "Kami 5–7★ Epic Archer Bow-Sinking Marksman; vermilion-red & black-lacquered o-yoroi armor, eboshi-kabuto browguard, drawing tall asymmetrical yumi war-bow"
   },
   {
     "id": "art_satet",
@@ -3667,7 +3667,7 @@
       "y": 0
     },
     "rarity": 4,
-    "identity_anchor": "Egyptian 4-Star Epic Archer Nile Cataract Huntress; solar yellow-gold & obsidian ceremonial armor, antelope-horned crown, drawing gilded recurved Egyptian bow"
+    "identity_anchor": "Egyptian 5–7★ Epic Archer Nile Cataract Huntress; solar yellow-gold & obsidian ceremonial armor, antelope-horned crown, drawing gilded recurved Egyptian bow"
   },
   {
     "id": "art_lleu_llaw_gyffes",
@@ -3689,7 +3689,7 @@
       "y": 0
     },
     "rarity": 4,
-    "identity_anchor": "Celtic 4-Star Epic Archer Welsh Sun-Hero; emerald-green cloak & engraved silver Celtic armor, silver circlet, drawing rune-carved yew longbow with glowing arrow"
+    "identity_anchor": "Celtic 5–7★ Epic Archer Welsh Sun-Hero; emerald-green cloak & engraved silver Celtic armor, silver circlet, drawing rune-carved yew longbow with glowing arrow"
   },
   {
     "id": "art_taishi_ci",
@@ -3711,7 +3711,7 @@
       "y": 0
     },
     "rarity": 4,
-    "identity_anchor": "Huaxia 4-Star Epic Archer Master Archer-Duelist; imperial purple cloak & gilded bronze lamellar armor, bronze topknot-coronet, drawing heavy composite recurved bow"
+    "identity_anchor": "Huaxia 5–7★ Epic Archer Master Archer-Duelist; imperial purple cloak & gilded bronze lamellar armor, bronze topknot-coronet, drawing heavy composite recurved bow"
   },
   {
     "id": "art_fan_lihua",
@@ -3733,7 +3733,7 @@
       "y": 0
     },
     "rarity": 4,
-    "identity_anchor": "Huaxia 4-Star Epic Archer Tang Precision Marksman; imperial purple & gilded bronze ceremonial armor with flowing silk ribbons, phoenix-crest crown, drawing carved recurved Tang warbow"
+    "identity_anchor": "Huaxia 5–7★ Epic Archer Tang Precision Marksman; imperial purple & gilded bronze ceremonial armor with flowing silk ribbons, phoenix-crest crown, drawing carved recurved Tang warbow"
   },
   {
     "id": "art_pheidippides",
@@ -3755,7 +3755,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Cavalry Ultra-Fast Paver; ivory-white tunic & bronze-scaled leather armor, Attic helmet, mounted on bay warhorse holding dispatch scroll and spear"
+    "identity_anchor": "Greek 3–4★ Rare Cavalry Ultra-Fast Paver; ivory-white tunic & bronze-scaled leather armor, Attic helmet, mounted on bay warhorse holding dispatch scroll and spear"
   },
   {
     "id": "art_machaon",
@@ -3777,7 +3777,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Mystic Field Triage Healer; weathered bronze-trimmed leather armor over ivory chiton, holding herb-wrapped Asclepius staff and medicine pouch"
+    "identity_anchor": "Greek 3–4★ Rare Mystic Field Triage Healer; weathered bronze-trimmed leather armor over ivory chiton, holding herb-wrapped Asclepius staff and medicine pouch"
   },
   {
     "id": "art_thjalfi",
@@ -3799,7 +3799,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Cavalry Ultra-Fast Paver; glacial-blue wool cloak & iron-studded leather, nasal-helm, mounted on Nordic war-pony with scouting spear"
+    "identity_anchor": "Norse 3–4★ Rare Cavalry Ultra-Fast Paver; glacial-blue wool cloak & iron-studded leather, nasal-helm, mounted on Nordic war-pony with scouting spear"
   },
   {
     "id": "art_einherjar_captain",
@@ -3821,7 +3821,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Sturdy Tank; frosted iron chainmail & glacial-blue cloak, spectacle helmet, gripping bearded battle-axe and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Sturdy Tank; frosted iron chainmail & glacial-blue cloak, spectacle helmet, gripping bearded battle-axe and round shield"
   },
   {
     "id": "art_sinuhe",
@@ -3843,7 +3843,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Cavalry Ultra-Fast Paver; solar-yellow & obsidian linen nemes, bronze-scale armor, mounted on Arabian warhorse holding curved spear"
+    "identity_anchor": "Egyptian 3–4★ Rare Cavalry Ultra-Fast Paver; solar-yellow & obsidian linen nemes, bronze-scale armor, mounted on Arabian warhorse holding curved spear"
   },
   {
     "id": "art_harkhuf",
@@ -3865,7 +3865,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Siege Specialist; bronze-and-obsidian war-helm, bronze-plated scale armor, solar-yellow sash, gripping khopesh and siege shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Siege Specialist; bronze-and-obsidian war-helm, bronze-plated scale armor, solar-yellow sash, gripping khopesh and siege shield"
   },
   {
     "id": "art_sir_dinadan",
@@ -3887,7 +3887,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Cavalry Ultra-Fast Paver; emerald-green cloak & silver chainmail, bascinet helmet, mounted on bay destrier holding lance"
+    "identity_anchor": "Celtic 3–4★ Rare Cavalry Ultra-Fast Paver; emerald-green cloak & silver chainmail, bascinet helmet, mounted on bay destrier holding lance"
   },
   {
     "id": "art_airmed",
@@ -3909,7 +3909,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Mystic Field Triage Healer; emerald-green wool tunic & silver-clasped leather bodice, holding ashwood staff with herbs and leather satchel"
+    "identity_anchor": "Celtic 3–4★ Rare Mystic Field Triage Healer; emerald-green wool tunic & silver-clasped leather bodice, holding ashwood staff with herbs and leather satchel"
   },
   {
     "id": "art_lian_po",
@@ -3931,7 +3931,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Sturdy Tank; imperial-purple campaign cloak & bronze lamellar armor, mountain-scale helmet, gripping bronze ge halberd and shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Sturdy Tank; imperial-purple campaign cloak & bronze lamellar armor, mountain-scale helmet, gripping bronze ge halberd and shield"
   },
   {
     "id": "art_tieguai_li",
@@ -3953,7 +3953,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Mystic Field Triage Healer; imperial-purple & bronze-trimmed traveler robe, leaning on iron crutch-staff with medicine gourd and scrolls"
+    "identity_anchor": "Huaxia 3–4★ Rare Mystic Field Triage Healer; imperial-purple & bronze-trimmed traveler robe, leaning on iron crutch-staff with medicine gourd and scrolls"
   },
   {
     "id": "art_ii_naomasa",
@@ -3975,7 +3975,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Cavalry Ultra-Fast Paver; vermilion-red & black-lacquer do armor, horned kabuto, mounted on dark bay warhorse gripping yari spear"
+    "identity_anchor": "Kami 3–4★ Rare Cavalry Ultra-Fast Paver; vermilion-red & black-lacquer do armor, horned kabuto, mounted on dark bay warhorse gripping yari spear"
   },
   {
     "id": "art_hojo_ujiyasu",
@@ -3997,7 +3997,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Siege Tank; vermilion-red & black-lacquer samurai armor, black kabuto, gripping iron-reinforced tetsubo club and siege shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Siege Tank; vermilion-red & black-lacquer samurai armor, black kabuto, gripping iron-reinforced tetsubo club and siege shield"
   },
   {
     "id": "art_telamon",
@@ -4019,7 +4019,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Siege Veteran; scarred bronze-plated cuirass over ivory chiton, Corinthian helmet, gripping bronze hoplite aspis shield and spear"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Siege Veteran; scarred bronze-plated cuirass over ivory chiton, Corinthian helmet, gripping bronze hoplite aspis shield and spear"
   },
   {
     "id": "art_teucer",
@@ -4041,7 +4041,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Archer Ranged Volley; ivory linen tunic & oiled leather brigandine, bronze-rimmed cap, drawing horn-and-wood Greek warbow"
+    "identity_anchor": "Greek 3–4★ Rare Archer Ranged Volley; ivory linen tunic & oiled leather brigandine, bronze-rimmed cap, drawing horn-and-wood Greek warbow"
   },
   {
     "id": "art_einar_tambarskjelve",
@@ -4063,7 +4063,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Archer Flanking Volley; iron-studded leather jerkin & glacial-blue cloak, iron brow-band, drawing heavy Norse yew longbow"
+    "identity_anchor": "Norse 3–4★ Rare Archer Flanking Volley; iron-studded leather jerkin & glacial-blue cloak, iron brow-band, drawing heavy Norse yew longbow"
   },
   {
     "id": "art_roskva",
@@ -4085,7 +4085,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Mystic Field Triage Healer; glacial-blue wool tunic & boiled leather bodice, holding herb-bound rowan staff and rune-scroll"
+    "identity_anchor": "Norse 3–4★ Rare Mystic Field Triage Healer; glacial-blue wool tunic & boiled leather bodice, holding herb-bound rowan staff and rune-scroll"
   },
   {
     "id": "art_bakenkhonsu",
@@ -4107,7 +4107,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Archer Flanking Volley; solar-yellow & obsidian headcloth, bronze-scale armor, drawing curved Egyptian angular warbow"
+    "identity_anchor": "Egyptian 3–4★ Rare Archer Flanking Volley; solar-yellow & obsidian headcloth, bronze-scale armor, drawing curved Egyptian angular warbow"
   },
   {
     "id": "art_merit_ptah",
@@ -4129,7 +4129,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Mystic Field Triage Healer; solar-yellow & linen healer robe, obsidian-bronze collar, holding herb-wrapped acacia staff and papyrus scroll"
+    "identity_anchor": "Egyptian 3–4★ Rare Mystic Field Triage Healer; solar-yellow & linen healer robe, obsidian-bronze collar, holding herb-wrapped acacia staff and papyrus scroll"
   },
   {
     "id": "art_sir_ector",
@@ -4151,7 +4151,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Sturdy Tank; emerald-green cloak & silver chainmail, nasal helmet, gripping broadsword and iron-rimmed heater shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Sturdy Tank; emerald-green cloak & silver chainmail, nasal helmet, gripping broadsword and iron-rimmed heater shield"
   },
   {
     "id": "art_grainne",
@@ -4173,7 +4173,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Archer Flanking Volley; emerald-green wool cloak & boiled leather jerkin, drawing carved yew hunting longbow"
+    "identity_anchor": "Celtic 3–4★ Rare Archer Flanking Volley; emerald-green wool cloak & boiled leather jerkin, drawing carved yew hunting longbow"
   },
   {
     "id": "art_zhou_cang",
@@ -4195,7 +4195,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Cavalry Ultra-Fast Paver; imperial-purple cloak & bronze lamellar armor, mounted on bay warhorse gripping crescent halberd"
+    "identity_anchor": "Huaxia 3–4★ Rare Cavalry Ultra-Fast Paver; imperial-purple cloak & bronze lamellar armor, mounted on bay warhorse gripping crescent halberd"
   },
   {
     "id": "art_xu_huang",
@@ -4217,7 +4217,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Balanced Vanguard; imperial-purple cloak & bronze lamellar armor, conical war-helmet, gripping great battle-axe and shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Balanced Vanguard; imperial-purple cloak & bronze lamellar armor, conical war-helmet, gripping great battle-axe and shield"
   },
   {
     "id": "art_otsu",
@@ -4239,7 +4239,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Mystic Field Triage Healer; vermilion-red & black-lacquer trimmed kimono-tunic, holding herb-bound lacquered staff and medicine box"
+    "identity_anchor": "Kami 3–4★ Rare Mystic Field Triage Healer; vermilion-red & black-lacquer trimmed kimono-tunic, holding herb-bound lacquered staff and medicine box"
   },
   {
     "id": "art_antilochus",
@@ -4261,7 +4261,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Cavalry Fast Paver; ivory-white tunic & bronze-scaled cuirass, Attic helmet, mounted on bay warhorse with bronze spear"
+    "identity_anchor": "Greek 3–4★ Rare Cavalry Fast Paver; ivory-white tunic & bronze-scaled cuirass, Attic helmet, mounted on bay warhorse with bronze spear"
   },
   {
     "id": "art_meriones",
@@ -4283,7 +4283,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Archer Flanking Volley Starter; ivory-white tunic & bronze-plated brigandine, drawing Cretan horn-and-wood warbow"
+    "identity_anchor": "Greek 3–4★ Rare Archer Flanking Volley Starter; ivory-white tunic & bronze-plated brigandine, drawing Cretan horn-and-wood warbow"
   },
   {
     "id": "art_sigmund",
@@ -4305,7 +4305,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Early Physical Cleaver; glacial-blue wool cloak & iron chainmail, spectacle helmet, gripping broadsword and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Early Physical Cleaver; glacial-blue wool cloak & iron chainmail, spectacle helmet, gripping broadsword and round shield"
   },
   {
     "id": "art_palnatoke",
@@ -4327,7 +4327,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Archer Single-Target Snipe; glacial-blue wool cloak & iron-studded leather jerkin, drawing heavy Norse yew longbow"
+    "identity_anchor": "Norse 3–4★ Rare Archer Single-Target Snipe; glacial-blue wool cloak & iron-studded leather jerkin, drawing heavy Norse yew longbow"
   },
   {
     "id": "art_kamose",
@@ -4349,7 +4349,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Cavalry Fast Paver; solar-yellow & obsidian linen headcloth, bronze-scale armor, mounted on Arabian warhorse with spear"
+    "identity_anchor": "Egyptian 3–4★ Rare Cavalry Fast Paver; solar-yellow & obsidian linen headcloth, bronze-scale armor, mounted on Arabian warhorse with spear"
   },
   {
     "id": "art_peseshet",
@@ -4371,7 +4371,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Mystic Clear Mind Cleanser; solar-yellow linen healer robe & obsidian-bronze collar, holding acacia herb-staff and papyrus"
+    "identity_anchor": "Egyptian 3–4★ Rare Mystic Clear Mind Cleanser; solar-yellow linen healer robe & obsidian-bronze collar, holding acacia herb-staff and papyrus"
   },
   {
     "id": "art_mac_cecht",
@@ -4393,7 +4393,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Heavy Siege Wall-Breaker; emerald-green cloak & silver chainmail, nasal helmet, gripping great battle-axe and shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Heavy Siege Wall-Breaker; emerald-green cloak & silver chainmail, nasal helmet, gripping great battle-axe and shield"
   },
   {
     "id": "art_miach",
@@ -4415,7 +4415,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Mystic Clear Mind Cleanser; emerald-green tunic & silver-clasped leather chestpiece, holding herb-bound ashwood staff and satchel"
+    "identity_anchor": "Celtic 3–4★ Rare Mystic Clear Mind Cleanser; emerald-green tunic & silver-clasped leather chestpiece, holding herb-bound ashwood staff and satchel"
   },
   {
     "id": "art_cao_ren",
@@ -4437,7 +4437,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Budget Fortitude Tank; imperial-purple cloak & bronze lamellar armor, conical war-helmet, gripping jian sword and tower shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Budget Fortitude Tank; imperial-purple cloak & bronze lamellar armor, conical war-helmet, gripping jian sword and tower shield"
   },
   {
     "id": "art_bian_que",
@@ -4459,7 +4459,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Mystic Wounded Healer; imperial-purple & bronze-trimmed scholar-healer robe, holding gnarled herb-staff and bamboo medical scroll"
+    "identity_anchor": "Huaxia 3–4★ Rare Mystic Wounded Healer; imperial-purple & bronze-trimmed scholar-healer robe, holding gnarled herb-staff and bamboo medical scroll"
   },
   {
     "id": "art_tachibana_muneshige",
@@ -4481,7 +4481,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Cavalry Fast Paver; vermilion-red & black-lacquer samurai armor, crescent kabuto, mounted on bay warhorse with yari spear"
+    "identity_anchor": "Kami 3–4★ Rare Cavalry Fast Paver; vermilion-red & black-lacquer samurai armor, crescent kabuto, mounted on bay warhorse with yari spear"
   },
   {
     "id": "art_saika_magoichi",
@@ -4503,7 +4503,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Archer Single-Target Snipe; vermilion-red & black-lacquer brigandine, iron jingasa hat, drawing tall Japanese yumi war-bow"
+    "identity_anchor": "Kami 3–4★ Rare Archer Single-Target Snipe; vermilion-red & black-lacquer brigandine, iron jingasa hat, drawing tall Japanese yumi war-bow"
   },
   {
     "id": "art_automedon",
@@ -4525,7 +4525,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Cavalry Early Physical Chase; ivory-white chiton & bronze-plated cuirass, Boeotian helmet, mounted on bay warhorse with bronze spear"
+    "identity_anchor": "Greek 3–4★ Rare Cavalry Early Physical Chase; ivory-white chiton & bronze-plated cuirass, Boeotian helmet, mounted on bay warhorse with bronze spear"
   },
   {
     "id": "art_pandarus",
@@ -4547,7 +4547,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Archer Single-Target Snipe; ivory-white tunic & bronze-scaled jerkin, archer cap, drawing Lycian horn-and-wood warbow"
+    "identity_anchor": "Greek 3–4★ Rare Archer Single-Target Snipe; ivory-white tunic & bronze-scaled jerkin, archer cap, drawing Lycian horn-and-wood warbow"
   },
   {
     "id": "art_gna",
@@ -4569,7 +4569,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Cavalry Fast Paver & Messenger; glacial-blue wool cloak & iron-studded hauberk, mounted on dappled-gray warhorse with iron spear"
+    "identity_anchor": "Norse 3–4★ Rare Cavalry Fast Paver & Messenger; glacial-blue wool cloak & iron-studded hauberk, mounted on dappled-gray warhorse with iron spear"
   },
   {
     "id": "art_ubbe",
@@ -4591,7 +4591,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Balanced Starter Vanguard; glacial-blue cloak & iron chainmail, spectacle helmet, bearded battle-axe and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Balanced Starter Vanguard; glacial-blue cloak & iron chainmail, spectacle helmet, bearded battle-axe and round shield"
   },
   {
     "id": "art_weni",
@@ -4613,7 +4613,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Heavy Siege Wall-Breaker; solar-yellow linen kilt & bronze-scale armor, bronze battle-axe and obsidian-trimmed siege shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Heavy Siege Wall-Breaker; solar-yellow linen kilt & bronze-scale armor, bronze battle-axe and obsidian-trimmed siege shield"
   },
   {
     "id": "art_ptahhotep",
@@ -4635,7 +4635,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Mystic Budget Defensive Wisdom Sage; solar-yellow pleated linen robe & obsidian-bronze collar, holding acacia staff and papyrus scroll"
+    "identity_anchor": "Egyptian 3–4★ Rare Mystic Budget Defensive Wisdom Sage; solar-yellow pleated linen robe & obsidian-bronze collar, holding acacia staff and papyrus scroll"
   },
   {
     "id": "art_cailte_mac_ronain",
@@ -4657,7 +4657,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Cavalry Fast Paver & Fianna Scout; emerald-green wool cloak & boiled leather, mounted on Irish bay warhorse with ashwood spear"
+    "identity_anchor": "Celtic 3–4★ Rare Cavalry Fast Paver & Fianna Scout; emerald-green wool cloak & boiled leather, mounted on Irish bay warhorse with ashwood spear"
   },
   {
     "id": "art_cathbad",
@@ -4679,7 +4679,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Mystic Chief Druid Wisdom Support; emerald-green druid cloak & silver torc, holding oakwood mistletoe staff and vellum scroll"
+    "identity_anchor": "Celtic 3–4★ Rare Mystic Chief Druid Wisdom Support; emerald-green druid cloak & silver torc, holding oakwood mistletoe staff and vellum scroll"
   },
   {
     "id": "art_zhang_he",
@@ -4701,7 +4701,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Cavalry Early Physical Chase; imperial-purple campaign cloak & bronze lamellar armor, mounted on bay warhorse with cavalry spear"
+    "identity_anchor": "Huaxia 3–4★ Rare Cavalry Early Physical Chase; imperial-purple campaign cloak & bronze lamellar armor, mounted on bay warhorse with cavalry spear"
   },
   {
     "id": "art_zhang_zhongjing",
@@ -4723,7 +4723,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Mystic Clear Mind Status Cleanser; imperial-purple & bronze-trimmed physician robe, holding mountain herb-staff and bamboo medical scroll"
+    "identity_anchor": "Huaxia 3–4★ Rare Mystic Clear Mind Status Cleanser; imperial-purple & bronze-trimmed physician robe, holding mountain herb-staff and bamboo medical scroll"
   },
   {
     "id": "art_kato_kiyomasa",
@@ -4745,7 +4745,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Heavy Siege Wall-Breaker; vermilion-red & black-lacquer samurai armor, eboshi-kabuto, jumonji-yari spear and tate shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Heavy Siege Wall-Breaker; vermilion-red & black-lacquer samurai armor, eboshi-kabuto, jumonji-yari spear and tate shield"
   },
   {
     "id": "art_hosokawa_gracia",
@@ -4767,7 +4767,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Mystic Clear Mind Status Cleanser; vermilion-red & black-lacquer trimmed travel kimono, holding herb-staff and calligraphy scroll"
+    "identity_anchor": "Kami 3–4★ Rare Mystic Clear Mind Status Cleanser; vermilion-red & black-lacquer trimmed travel kimono, holding herb-staff and calligraphy scroll"
   },
   {
     "id": "art_sarpedon",
@@ -4789,7 +4789,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Cavalry Lycian Vanguard Striker; ivory-white chiton & bronze muscle-cuirass, Corinthian helmet, mounted on chestnut warhorse with bronze lance"
+    "identity_anchor": "Greek 3–4★ Rare Cavalry Lycian Vanguard Striker; ivory-white chiton & bronze muscle-cuirass, Corinthian helmet, mounted on chestnut warhorse with bronze lance"
   },
   {
     "id": "art_idomeneus",
@@ -4811,7 +4811,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Sturdy Tank King of Crete; ivory-white tunic & bronze-plated cuirass, Illyrian helmet, hoplite dory spear and ivory aspis shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Sturdy Tank King of Crete; ivory-white tunic & bronze-plated cuirass, Illyrian helmet, hoplite dory spear and ivory aspis shield"
   },
   {
     "id": "art_hvitserk",
@@ -4833,7 +4833,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Archer Minor Command Mitigation; glacial-blue wool cloak & iron-studded brigandine, nasal cap, drawing Norse ashwood warbow"
+    "identity_anchor": "Norse 3–4★ Rare Archer Minor Command Mitigation; glacial-blue wool cloak & iron-studded brigandine, nasal cap, drawing Norse ashwood warbow"
   },
   {
     "id": "art_vor",
@@ -4855,7 +4855,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Mystic Early Wisdom & Arcane Spark; glacial-blue wool cloak & frosted-iron circlet, holding ashwood herb staff and rune scroll"
+    "identity_anchor": "Norse 3–4★ Rare Mystic Early Wisdom & Arcane Spark; glacial-blue wool cloak & frosted-iron circlet, holding ashwood herb staff and rune scroll"
   },
   {
     "id": "art_seqenenre_tao",
@@ -4877,7 +4877,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Cavalry Early Physical Chase; solar-yellow linen kilt & bronze-scale corselet, mounted on bay warhorse with bronze-obsidian khopesh"
+    "identity_anchor": "Egyptian 3–4★ Rare Cavalry Early Physical Chase; solar-yellow linen kilt & bronze-scale corselet, mounted on bay warhorse with bronze-obsidian khopesh"
   },
   {
     "id": "art_sia",
@@ -4899,7 +4899,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Archer Early Wisdom Support; solar-yellow tunic & obsidian-trimmed bracer, linen headcloth, drawing composite recurve bow"
+    "identity_anchor": "Egyptian 3–4★ Rare Archer Early Wisdom Support; solar-yellow tunic & obsidian-trimmed bracer, linen headcloth, drawing composite recurve bow"
   },
   {
     "id": "art_sir_tor",
@@ -4921,7 +4921,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Cavalry Fast Cavalry Raider; emerald-green wool cloak & iron-ring mail, nasal helm, mounted on bay warhorse with ashwood spear"
+    "identity_anchor": "Celtic 3–4★ Rare Cavalry Fast Cavalry Raider; emerald-green wool cloak & iron-ring mail, nasal helm, mounted on bay warhorse with ashwood spear"
   },
   {
     "id": "art_loegaire_buadach",
@@ -4943,7 +4943,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Wave-2 Siege Specialist; emerald-green wool tunic & boiled leather armor, silver torc, iron broadsword and round shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Wave-2 Siege Specialist; emerald-green wool tunic & boiled leather armor, silver torc, iron broadsword and round shield"
   },
   {
     "id": "art_xu_shu",
@@ -4965,7 +4965,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Archer Single-Target Ranged Support; imperial-purple tunic & bronze-studded leather lamellar, drawing Han horn-bamboo recurve bow"
+    "identity_anchor": "Huaxia 3–4★ Rare Archer Single-Target Ranged Support; imperial-purple tunic & bronze-studded leather lamellar, drawing Han horn-bamboo recurve bow"
   },
   {
     "id": "art_yu_ji",
@@ -4987,7 +4987,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Mystic Early Wisdom & Arcane Spark; imperial-purple & bronze-trimmed Daoist robe, holding mountain herb-staff and bamboo scroll"
+    "identity_anchor": "Huaxia 3–4★ Rare Mystic Early Wisdom & Arcane Spark; imperial-purple & bronze-trimmed Daoist robe, holding mountain herb-staff and bamboo scroll"
   },
   {
     "id": "art_shibata_katsuie",
@@ -5009,7 +5009,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Balanced Starter Vanguard; vermilion-red & black-lacquer samurai armor, suji-kabuto, yari spear and tate shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Balanced Starter Vanguard; vermilion-red & black-lacquer samurai armor, suji-kabuto, yari spear and tate shield"
   },
   {
     "id": "art_murasaki_shikibu",
@@ -5031,7 +5031,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Mystic Budget Wisdom & Defensive Support; vermilion-red & black-lacquer trimmed travel kimono, holding lacquered herb-staff and calligraphy scroll"
+    "identity_anchor": "Kami 3–4★ Rare Mystic Budget Wisdom & Defensive Support; vermilion-red & black-lacquer trimmed travel kimono, holding lacquered herb-staff and calligraphy scroll"
   },
   {
     "id": "art_sthenelus",
@@ -5053,7 +5053,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Cavalry Flanker; ivory-white chiton & bronze cuirass, Attic helmet, mounted on bay warhorse with spear"
+    "identity_anchor": "Greek 3–4★ Rare Cavalry Flanker; ivory-white chiton & bronze cuirass, Attic helmet, mounted on bay warhorse with spear"
   },
   {
     "id": "art_epeius",
@@ -5075,7 +5075,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Wave-2 Siege Engineer; ivory-white tunic & bronze-studded leather, Pilos helm, siege war-axe and aspis shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Wave-2 Siege Engineer; ivory-white tunic & bronze-studded leather, Pilos helm, siege war-axe and aspis shield"
   },
   {
     "id": "art_skirnir",
@@ -5097,7 +5097,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Cavalry Early Physical Chase; glacial-blue wool cloak & iron mail, spectacle-helm, mounted on gray warhorse with Norse sword"
+    "identity_anchor": "Norse 3–4★ Rare Cavalry Early Physical Chase; glacial-blue wool cloak & iron mail, spectacle-helm, mounted on gray warhorse with Norse sword"
   },
   {
     "id": "art_snotra",
@@ -5119,7 +5119,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Archer Clear Mind Status Cleanser; glacial-blue tunic & iron-studded brigandine, drawing long yew warbow with quiver"
+    "identity_anchor": "Norse 3–4★ Rare Archer Clear Mind Status Cleanser; glacial-blue tunic & iron-studded brigandine, drawing long yew warbow with quiver"
   },
   {
     "id": "art_amenemhat_i",
@@ -5141,7 +5141,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Archer Minor Command Mitigation; solar-yellow & obsidian headcloth, bronze-scale chestguard, drawing composite recurve bow"
+    "identity_anchor": "Egyptian 3–4★ Rare Archer Minor Command Mitigation; solar-yellow & obsidian headcloth, bronze-scale chestguard, drawing composite recurve bow"
   },
   {
     "id": "art_khaemwaset",
@@ -5163,7 +5163,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Mystic Early Wisdom & Arcane Spark; solar-yellow & obsidian collar-mantle over linen robe, holding acacia herb-staff and papyrus scroll"
+    "identity_anchor": "Egyptian 3–4★ Rare Mystic Early Wisdom & Arcane Spark; solar-yellow & obsidian collar-mantle over linen robe, holding acacia herb-staff and papyrus scroll"
   },
   {
     "id": "art_sir_lionel",
@@ -5185,7 +5185,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Balanced Starter Vanguard; emerald-green surcoat & iron chainmail, nasal helm, broadsword and heater shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Balanced Starter Vanguard; emerald-green surcoat & iron chainmail, nasal helm, broadsword and heater shield"
   },
   {
     "id": "art_cairbre",
@@ -5207,7 +5207,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Mystic Early Wisdom & Arcane Spark; emerald-green cloak & silver clasp over travel tunic, holding ashwood herb-staff and vellum scroll"
+    "identity_anchor": "Celtic 3–4★ Rare Mystic Early Wisdom & Arcane Spark; emerald-green cloak & silver clasp over travel tunic, holding ashwood herb-staff and vellum scroll"
   },
   {
     "id": "art_guan_ping",
@@ -5229,7 +5229,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Cavalry Fast Paver & Flanker; imperial-purple tunic & bronze-studded lamellar, mounted on chestnut warhorse with Han glaive"
+    "identity_anchor": "Huaxia 3–4★ Rare Cavalry Fast Paver & Flanker; imperial-purple tunic & bronze-studded lamellar, mounted on chestnut warhorse with Han glaive"
   },
   {
     "id": "art_zuo_ci",
@@ -5251,7 +5251,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Mystic Flanking Volley & Wisdom Debuff; imperial-purple & bronze-trimmed Daoist robe, holding mountain herb-staff and silk scroll"
+    "identity_anchor": "Huaxia 3–4★ Rare Mystic Flanking Volley & Wisdom Debuff; imperial-purple & bronze-trimmed Daoist robe, holding mountain herb-staff and silk scroll"
   },
   {
     "id": "art_taira_no_kiyomori",
@@ -5273,7 +5273,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Sturdy Tank; vermilion-red & black-lacquer o-yoroi armor, kabuto helm, naginata polearm and tate shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Sturdy Tank; vermilion-red & black-lacquer o-yoroi armor, kabuto helm, naginata polearm and tate shield"
   },
   {
     "id": "art_maeda_toshiie",
@@ -5295,7 +5295,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Archer Minor Command Mitigation; vermilion-red & black-lacquer do cuirass, jingasa war-hat, drawing asymmetrical Japanese yumi bow"
+    "identity_anchor": "Kami 3–4★ Rare Archer Minor Command Mitigation; vermilion-red & black-lacquer do cuirass, jingasa war-hat, drawing asymmetrical Japanese yumi bow"
   },
   {
     "id": "art_telemachus",
@@ -5317,7 +5317,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Balanced Starter Vanguard; ivory-white chiton & bronze cuirass, Chalcidian helm, dory spear and aspis shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Balanced Starter Vanguard; ivory-white chiton & bronze cuirass, Chalcidian helm, dory spear and aspis shield"
   },
   {
     "id": "art_podalirius",
@@ -5339,7 +5339,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Mystic Healer & Cleanse; ivory-white & bronze-trimmed wool himation, holding olive-wood herb-staff and medical scroll"
+    "identity_anchor": "Greek 3–4★ Rare Mystic Healer & Cleanse; ivory-white & bronze-trimmed wool himation, holding olive-wood herb-staff and medical scroll"
   },
   {
     "id": "art_svipdagr",
@@ -5361,7 +5361,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Cavalry Flanker; glacial-blue wool cloak & frosted iron-ring mail, nasal helm, mounted on dark brown warhorse with broadsword"
+    "identity_anchor": "Norse 3–4★ Rare Cavalry Flanker; glacial-blue wool cloak & frosted iron-ring mail, nasal helm, mounted on dark brown warhorse with broadsword"
   },
   {
     "id": "art_syn",
@@ -5383,7 +5383,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Archer Budget Defensive Support; glacial-blue tunic & iron-studded brigandine, drawing Norse yew warbow"
+    "identity_anchor": "Norse 3–4★ Rare Archer Budget Defensive Support; glacial-blue tunic & iron-studded brigandine, drawing Norse yew warbow"
   },
   {
     "id": "art_djehuty",
@@ -5405,7 +5405,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Cavalry Flanker & Ambush; solar-yellow linen tunic & obsidian-bronze scale cuirass, mounted on bay desert warhorse with khopesh"
+    "identity_anchor": "Egyptian 3–4★ Rare Cavalry Flanker & Ambush; solar-yellow linen tunic & obsidian-bronze scale cuirass, mounted on bay desert warhorse with khopesh"
   },
   {
     "id": "art_mentuhotep_ii",
@@ -5427,7 +5427,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Balanced Starter Vanguard; solar-yellow linen kilt & obsidian-bronze chestguard, battle-axe and tower shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Balanced Starter Vanguard; solar-yellow linen kilt & obsidian-bronze chestguard, battle-axe and tower shield"
   },
   {
     "id": "art_king_pellinore",
@@ -5449,7 +5449,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Cavalry Early Vanguard; emerald-green surcoat & silver-trimmed mail, conical helm, mounted on bay warhorse with lance"
+    "identity_anchor": "Celtic 3–4★ Rare Cavalry Early Vanguard; emerald-green surcoat & silver-trimmed mail, conical helm, mounted on bay warhorse with lance"
   },
   {
     "id": "art_goll_mac_morna",
@@ -5471,7 +5471,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Archer Minor Command Mitigation; silver-clasped emerald-green cloak & boiled leather, drawing Celtic yew longbow"
+    "identity_anchor": "Celtic 3–4★ Rare Archer Minor Command Mitigation; silver-clasped emerald-green cloak & boiled leather, drawing Celtic yew longbow"
   },
   {
     "id": "art_yan_liang",
@@ -5493,7 +5493,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Cavalry Early Raider; imperial-purple tunic & bronze-studded lamellar, mounted on chestnut warhorse with Han dadao-glaive"
+    "identity_anchor": "Huaxia 3–4★ Rare Cavalry Early Raider; imperial-purple tunic & bronze-studded lamellar, mounted on chestnut warhorse with Han dadao-glaive"
   },
   {
     "id": "art_yu_jin",
@@ -5515,7 +5515,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Archer Minor Command Mitigation; imperial-purple tunic & bronze-scale chestguard, drawing Han composite recurve bow"
+    "identity_anchor": "Huaxia 3–4★ Rare Archer Minor Command Mitigation; imperial-purple tunic & bronze-scale chestguard, drawing Han composite recurve bow"
   },
   {
     "id": "art_yamagata_masakage",
@@ -5537,7 +5537,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Cavalry Early Physical Chase; vermilion-red & black-lacquer samurai do armor, kabuto helm, mounted on bay warhorse with katana"
+    "identity_anchor": "Kami 3–4★ Rare Cavalry Early Physical Chase; vermilion-red & black-lacquer samurai do armor, kabuto helm, mounted on bay warhorse with katana"
   },
   {
     "id": "art_ashiya_doman",
@@ -5559,7 +5559,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Mystic Early Wisdom & Arcane Spark; vermilion-red & black-lacquer travel robe, eboshi cap, holding cedar herb-staff and kanji scroll"
+    "identity_anchor": "Kami 3–4★ Rare Mystic Early Wisdom & Arcane Spark; vermilion-red & black-lacquer travel robe, eboshi cap, holding cedar herb-staff and kanji scroll"
   },
   {
     "id": "art_glaucus",
@@ -5581,7 +5581,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Early Physical Cleaver; ivory-white chiton & bronze-scaled cuirass, Corinthian open-faced helm, kopis sword and aspis shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Early Physical Cleaver; ivory-white chiton & bronze-scaled cuirass, Corinthian open-faced helm, kopis sword and aspis shield"
   },
   {
     "id": "art_polydamas",
@@ -5603,7 +5603,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Mystic Minor Command Mitigation; ivory-white & bronze-clasped travel himation, gnarled olive-wood herb-staff and unrolled Greek scroll"
+    "identity_anchor": "Greek 3–4★ Rare Mystic Minor Command Mitigation; ivory-white & bronze-clasped travel himation, gnarled olive-wood herb-staff and unrolled Greek scroll"
   },
   {
     "id": "art_helgi_hundingsbane",
@@ -5625,7 +5625,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Cavalry Early Cavalry Vanguard; frosted iron nasal-helm, iron mail & glacial-blue cloak, mounted on Nordic warhorse with broadsword"
+    "identity_anchor": "Norse 3–4★ Rare Cavalry Early Cavalry Vanguard; frosted iron nasal-helm, iron mail & glacial-blue cloak, mounted on Nordic warhorse with broadsword"
   },
   {
     "id": "art_alviss",
@@ -5647,7 +5647,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Wave-2 Siege Specialist; frosted iron skullcap helm, iron-studded brigandine & glacial-blue tunic, siege warhammer and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Wave-2 Siege Specialist; frosted iron skullcap helm, iron-studded brigandine & glacial-blue tunic, siege warhammer and round shield"
   },
   {
     "id": "art_nakhtmin",
@@ -5669,7 +5669,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Cavalry Early Cavalry Vanguard; solar-yellow & obsidian war-headcloth, bronze-scale cuirass, mounted on desert warhorse with khopesh"
+    "identity_anchor": "Egyptian 3–4★ Rare Cavalry Early Cavalry Vanguard; solar-yellow & obsidian war-headcloth, bronze-scale cuirass, mounted on desert warhorse with khopesh"
   },
   {
     "id": "art_hu",
@@ -5691,7 +5691,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Sturdy Lv.2-4 Tank; solar-yellow & obsidian war-cap, bronze-plated chestguard, heavy spear and obsidian-rawhide tower shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Sturdy Lv.2-4 Tank; solar-yellow & obsidian war-cap, bronze-plated chestguard, heavy spear and obsidian-rawhide tower shield"
   },
   {
     "id": "art_oscar",
@@ -5713,7 +5713,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Cavalry Early Physical Chase; silver-clasped emerald-green wool cloak over iron chainmail, mounted on bay warhorse with iron spear"
+    "identity_anchor": "Celtic 3–4★ Rare Cavalry Early Physical Chase; silver-clasped emerald-green wool cloak over iron chainmail, mounted on bay warhorse with iron spear"
   },
   {
     "id": "art_sir_agravain",
@@ -5735,7 +5735,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Early Physical Cleaver; silver-rimmed iron conical helm, emerald-green surcoat over chainmail, broadsword and heater shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Early Physical Cleaver; silver-rimmed iron conical helm, emerald-green surcoat over chainmail, broadsword and heater shield"
   },
   {
     "id": "art_wen_chou",
@@ -5757,7 +5757,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Cavalry Cavalry Flanker; bronze-rimmed iron helmet, bronze-studded lamellar over imperial-purple tunic, mounted on chestnut warhorse with ji-halberd"
+    "identity_anchor": "Huaxia 3–4★ Rare Cavalry Cavalry Flanker; bronze-rimmed iron helmet, bronze-studded lamellar over imperial-purple tunic, mounted on chestnut warhorse with ji-halberd"
   },
   {
     "id": "art_liao_hua",
@@ -5779,7 +5779,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Wave-2 Siege Specialist; bronze-rimmed iron helmet, bronze-scale chestguard over imperial-purple tunic, dao sabre and tower shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Wave-2 Siege Specialist; bronze-rimmed iron helmet, bronze-scale chestguard over imperial-purple tunic, dao sabre and tower shield"
   },
   {
     "id": "art_baba_nobuharu",
@@ -5801,7 +5801,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Cavalry Early Cavalry Raider; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, mounted on bay warhorse with katana"
+    "identity_anchor": "Kami 3–4★ Rare Cavalry Early Cavalry Raider; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, mounted on bay warhorse with katana"
   },
   {
     "id": "art_hozoin_inei",
@@ -5823,7 +5823,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Budget Fortitude Tank; shaved head with iron headband, vermilion-red & black-lacquer monk-samurai armor, jumonji-yari spear and targe shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Budget Fortitude Tank; shaved head with iron headband, vermilion-red & black-lacquer monk-samurai armor, jumonji-yari spear and targe shield"
   },
   {
     "id": "art_deiphobus",
@@ -5845,7 +5845,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Budget Fortitude Tank; bronze-rimmed open-faced Corinthian helmet, ivory-white chiton & bronze-plated leather cuirass, dory spear and ivory-white aspis shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Budget Fortitude Tank; bronze-rimmed open-faced Corinthian helmet, ivory-white chiton & bronze-plated leather cuirass, dory spear and ivory-white aspis shield"
   },
   {
     "id": "art_meleager",
@@ -5867,7 +5867,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Infantry Early PvE Bruiser; ivory-white tunic, bronze-scaled leather chestguard & boar-hide shoulder cloak, boar-hunting spear and ivory-white round shield"
+    "identity_anchor": "Greek 3–4★ Rare Infantry Early PvE Bruiser; ivory-white tunic, bronze-scaled leather chestguard & boar-hide shoulder cloak, boar-hunting spear and ivory-white round shield"
   },
   {
     "id": "art_helenus",
@@ -5889,7 +5889,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Greek 3-Star Rare Mystic Early Wisdom; ivory-white & bronze-clasped wool himation over linen tunic, gnarled laurel-wood staff with dried herbs and prophetic parchment scroll"
+    "identity_anchor": "Greek 3–4★ Rare Mystic Early Wisdom; ivory-white & bronze-clasped wool himation over linen tunic, gnarled laurel-wood staff with dried herbs and prophetic parchment scroll"
   },
   {
     "id": "art_dvalinn",
@@ -5911,7 +5911,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Heavy Siege Wall-Breaker; frosted iron skullcap helm, iron-studded brigandine over glacial-blue tunic & smith-leather apron, iron siege warhammer and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Heavy Siege Wall-Breaker; frosted iron skullcap helm, iron-studded brigandine over glacial-blue tunic & smith-leather apron, iron siege warhammer and round shield"
   },
   {
     "id": "art_sinfjotli",
@@ -5933,7 +5933,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Early PvE Bruiser; frosted iron nasal-helm, iron-ring mail, gray wolf-fur mantle & glacial-blue tunic, iron Norse sword and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Early PvE Bruiser; frosted iron nasal-helm, iron-ring mail, gray wolf-fur mantle & glacial-blue tunic, iron Norse sword and round shield"
   },
   {
     "id": "art_halfdan",
@@ -5955,7 +5955,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Norse 3-Star Rare Infantry Budget Fortitude Tank; frosted iron spectacle-helm, iron chainmail & glacial-blue travel cloak, iron-tipped Norse spear and round shield"
+    "identity_anchor": "Norse 3–4★ Rare Infantry Budget Fortitude Tank; frosted iron spectacle-helm, iron chainmail & glacial-blue travel cloak, iron-tipped Norse spear and round shield"
   },
   {
     "id": "art_ahmose_pen_nekhebet",
@@ -5977,7 +5977,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Budget Fortitude Tank; solar-yellow & obsidian linen war-cap, bronze-scale leather chestguard over solar-yellow kilt, bronze khopesh and obsidian-rawhide tower shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Budget Fortitude Tank; solar-yellow & obsidian linen war-cap, bronze-scale leather chestguard over solar-yellow kilt, bronze khopesh and obsidian-rawhide tower shield"
   },
   {
     "id": "art_unas",
@@ -5999,7 +5999,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Early PvE Bruiser; solar-yellow & obsidian linen war-headcloth, bronze-plated leather cuirass over solar-yellow kilt, bronze battle-axe and obsidian-trimmed shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Early PvE Bruiser; solar-yellow & obsidian linen war-headcloth, bronze-plated leather cuirass over solar-yellow kilt, bronze battle-axe and obsidian-trimmed shield"
   },
   {
     "id": "art_pepi_ii",
@@ -6021,7 +6021,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Egyptian 3-Star Rare Infantry Budget Defensive Shield; solar-yellow & obsidian linen war-cap, bronze-studded leather chestguard over solar-yellow tunic, bronze spear and obsidian-rawhide tower shield"
+    "identity_anchor": "Egyptian 3–4★ Rare Infantry Budget Defensive Shield; solar-yellow & obsidian linen war-cap, bronze-studded leather chestguard over solar-yellow tunic, bronze spear and obsidian-rawhide tower shield"
   },
   {
     "id": "art_sir_lucan",
@@ -6043,7 +6043,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Budget Fortitude Tank; silver-rimmed iron conical helm, iron chainmail & emerald-green surcoat, iron broadsword and silver-rimmed heater shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Budget Fortitude Tank; silver-rimmed iron conical helm, iron chainmail & emerald-green surcoat, iron broadsword and silver-rimmed heater shield"
   },
   {
     "id": "art_sir_sagramore",
@@ -6065,7 +6065,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Infantry Early PvE Bruiser; silver-rimmed iron nasal-helm, iron chainmail & emerald-green surcoat, iron battle-axe and silver-rimmed heater shield"
+    "identity_anchor": "Celtic 3–4★ Rare Infantry Early PvE Bruiser; silver-rimmed iron nasal-helm, iron chainmail & emerald-green surcoat, iron battle-axe and silver-rimmed heater shield"
   },
   {
     "id": "art_iseult",
@@ -6087,7 +6087,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Celtic 3-Star Rare Archer Single-Target Ranged Support & Heal; emerald-green & silver-clasped travel cloak over boiled-leather brigandine, belt herb-pouch, drawing taut yew recurve bow with nocked arrow"
+    "identity_anchor": "Celtic 3–4★ Rare Archer Single-Target Ranged Support & Heal; emerald-green & silver-clasped travel cloak over boiled-leather brigandine, belt herb-pouch, drawing taut yew recurve bow with nocked arrow"
   },
   {
     "id": "art_mi_zhu",
@@ -6109,7 +6109,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Heavy Siege Wall-Breaker; bronze-rimmed iron helmet, bronze-studded lamellar over imperial-purple tunic, bronze-headed siege mace and wooden tower shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Heavy Siege Wall-Breaker; bronze-rimmed iron helmet, bronze-studded lamellar over imperial-purple tunic, bronze-headed siege mace and wooden tower shield"
   },
   {
     "id": "art_huang_gai",
@@ -6131,7 +6131,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Early PvE Bruiser; bronze-rimmed iron helmet, bronze-scale leather cuirass over imperial-purple tunic, iron dao sabre and bronze-rimmed round shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Early PvE Bruiser; bronze-rimmed iron helmet, bronze-scale leather cuirass over imperial-purple tunic, iron dao sabre and bronze-rimmed round shield"
   },
   {
     "id": "art_cheng_pu",
@@ -6153,7 +6153,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Huaxia 3-Star Rare Infantry Budget Defensive Shield; bronze-rimmed iron helmet, bronze-plated chestguard over imperial-purple tunic, iron serpent-spear and wooden tower shield"
+    "identity_anchor": "Huaxia 3–4★ Rare Infantry Budget Defensive Shield; bronze-rimmed iron helmet, bronze-plated chestguard over imperial-purple tunic, iron serpent-spear and wooden tower shield"
   },
   {
     "id": "art_naito_masatoyo",
@@ -6175,7 +6175,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Cavalry Cavalry Flanker; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, mounted on dark bay warhorse with yari spear"
+    "identity_anchor": "Kami 3–4★ Rare Cavalry Cavalry Flanker; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, mounted on dark bay warhorse with yari spear"
   },
   {
     "id": "art_todo_takatora",
@@ -6197,7 +6197,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Wave-2 Siege Specialist; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, long yari siege spear and black-lacquered targe shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Wave-2 Siege Specialist; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, long yari siege spear and black-lacquered targe shield"
   },
   {
     "id": "art_fukushima_masanori",
@@ -6219,7 +6219,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Early PvE Bruiser; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, jumonji-yari spear and black-lacquered targe shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Early PvE Bruiser; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, jumonji-yari spear and black-lacquered targe shield"
   },
   {
     "id": "art_sakakibara_yasumasa",
@@ -6241,7 +6241,7 @@
       "y": 0
     },
     "rarity": 3,
-    "identity_anchor": "Kami 3-Star Rare Infantry Budget Defensive Shield; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, drawn katana and black-lacquered targe shield"
+    "identity_anchor": "Kami 3–4★ Rare Infantry Budget Defensive Shield; black-lacquered kabuto helm, vermilion-red & black-lacquer samurai do armor, drawn katana and black-lacquered targe shield"
   },
   {
     "id": "art_hoplite_levy",
@@ -10198,7 +10198,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Cavalry Narayani Scout; weathered leather scale armor with bronze guards, saffron travel sash, mounted on light warhorse with cavalry spear"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Cavalry Narayani Scout; weathered leather scale armor with bronze guards, saffron travel sash, mounted on light warhorse with cavalry spear"
   },
   {
     "id": "art_virata",
@@ -10221,7 +10221,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Infantry Matsya King; grounded weathered bronze breastplate, saffron uttariya wrap, bronze war-circlet, round bronze shield and heavy war-mace"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Infantry Matsya King; grounded weathered bronze breastplate, saffron uttariya wrap, bronze war-circlet, round bronze shield and heavy war-mace"
   },
   {
     "id": "art_drupada",
@@ -10244,7 +10244,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Infantry Panchala Veteran King; weathered bronze plate armor, saffron cotton wrap and dhoti, bronze fillet, long ash-shafted bronze-tipped war spear"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Infantry Panchala Veteran King; weathered bronze plate armor, saffron cotton wrap and dhoti, bronze fillet, long ash-shafted bronze-tipped war spear"
   },
   {
     "id": "art_uttara",
@@ -10267,7 +10267,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Cavalry Young Prince Outrider; light weathered leather-and-bronze armor, fluttering saffron uttariya scarf, mounted on swift bay warhorse with throwing javelin"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Cavalry Young Prince Outrider; light weathered leather-and-bronze armor, fluttering saffron uttariya scarf, mounted on swift bay warhorse with throwing javelin"
   },
   {
     "id": "art_jayadratha",
@@ -10359,7 +10359,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Infantry Fierce Kaurava Bruiser; dark-bronze and leather chest-and-arm guards, rugged dark-cotton war-garb, torn saffron waist-sash, heavy spiked dark-bronze war-mace"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Infantry Fierce Kaurava Bruiser; dark-bronze and leather chest-and-arm guards, rugged dark-cotton war-garb, torn saffron waist-sash, heavy spiked dark-bronze war-mace"
   },
   {
     "id": "art_vikarna",
@@ -10382,7 +10382,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Infantry Honorable Kaurava Vanguard; weathered bronze-and-saffron armor, round bronze-rimmed shield, long iron-tipped war spear"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Infantry Honorable Kaurava Vanguard; weathered bronze-and-saffron armor, round bronze-rimmed shield, long iron-tipped war spear"
   },
   {
     "id": "art_iravan",
@@ -10451,7 +10451,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Cavalry Swift Royal Scout; light warhorse with leather tack, flowing saffron travel cloak, weathered bronze-and-leather lamellar armor, scouting spear"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Cavalry Swift Royal Scout; light warhorse with leather tack, flowing saffron travel cloak, weathered bronze-and-leather lamellar armor, scouting spear"
   },
   {
     "id": "art_nila",
@@ -10474,7 +10474,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Infantry Vanara Bridge-Builder; authentic living Vanara monkey-faced warrior, weathered bronze chest-guards and armguards, draped saffron dhoti, heavy iron-bound war-club"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Infantry Vanara Bridge-Builder; authentic living Vanara monkey-faced warrior, weathered bronze chest-guards and armguards, draped saffron dhoti, heavy iron-bound war-club"
   },
   {
     "id": "art_sushena",
@@ -10543,7 +10543,7 @@
     },
     "rarity": 3,
     "season": 2,
-    "identity_anchor": "Deva 3★ Rare Season 2 Mystic Grounded Vedic Astrologer; draped ochre-and-saffron robes, engraved brass astrolabe-scroll, carved wooden staff"
+    "identity_anchor": "Deva 3–4★ Rare Season 2 Mystic Grounded Vedic Astrologer; draped ochre-and-saffron robes, engraved brass astrolabe-scroll, carved wooden staff"
   },
   {
     "id": "art_bharata",
@@ -11217,7 +11217,7 @@
     },
     "rarity": 3,
     "season": 3,
-    "identity_anchor": "Solaris 3★ Rare Left-Handed Slinger Archers (S1: Solaris AI); weathered quilted cotton armor, leather bracers, turquoise-teal (#14B8A6) and gold Andean unku tunic, swinging woven Andean huaraca sling in left hand"
+    "identity_anchor": "Solaris 3–4★ Rare Left-Handed Slinger Archers (S1: Solaris AI); weathered quilted cotton armor, leather bracers, turquoise-teal (#14B8A6) and gold Andean unku tunic, swinging woven Andean huaraca sling in left hand"
   },
   {
     "id": "art_capac_yupanqui",
@@ -11263,7 +11263,7 @@
     },
     "rarity": 3,
     "season": 3,
-    "identity_anchor": "Solaris 3★ Rare Tikal Marksman Archers (S1: Solaris AI); weathered quilted cotton ichcahuipilli, leather and bronze armguards, turquoise-teal (#14B8A6) and gold war-tunic, drawing carved Mayan hardwood bow with single clean bowstring and straight arrow"
+    "identity_anchor": "Solaris 3–4★ Rare Tikal Marksman Archers (S1: Solaris AI); weathered quilted cotton ichcahuipilli, leather and bronze armguards, turquoise-teal (#14B8A6) and gold war-tunic, drawing carved Mayan hardwood bow with single clean bowstring and straight arrow"
   },
   {
     "id": "art_chak_tok_ichaak",
@@ -11585,7 +11585,7 @@
     },
     "rarity": 3,
     "season": 4,
-    "identity_anchor": "Bodhisattva 3★ Rare (3★ Tier) First Shaolin Abbot Infantry (S1: Bodhisattva AI); austere ascetic warrior-monk in coarse hemp and saffron-ochre robes with Lotus Rose-Gold (#F472B6/#EC4899) waist sash, cloth leg-wraps, wooden prayer-beads, practical waxwood and iron-ringed Shaolin bo-staff"
+    "identity_anchor": "Bodhisattva 3–4★ Rare (3★ Tier) First Shaolin Abbot Infantry (S1: Bodhisattva AI); austere ascetic warrior-monk in coarse hemp and saffron-ochre robes with Lotus Rose-Gold (#F472B6/#EC4899) waist sash, cloth leg-wraps, wooden prayer-beads, practical waxwood and iron-ringed Shaolin bo-staff"
   },
   {
     "id": "art_hozoin_inshun",
