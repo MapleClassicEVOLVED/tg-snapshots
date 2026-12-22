@@ -618,6 +618,270 @@
           }
         }
       ]
+    },
+    {
+      "id": "avalon_highlands",
+      "name": "Avalon Highlands",
+      "pantheon": "Celtic",
+      "description": "Emerald mist-swept hills, heather moorland, oats and sheep pastures framed by gnarled ancient oaks and mossy slate ridges.",
+      "palette": {
+        "ground_base": "#2f523a",
+        "ground_warm": "#3d6648",
+        "ground_highlight": "#66946c",
+        "ground_shadow": "#1d3624",
+        "cliff_face": "#58665e",
+        "cliff_rim": "#889c8a",
+        "cliff_shadow": "#242e28",
+        "river_deep": "#0c2830",
+        "river_shallow": "#246468",
+        "river_silt": "#3c4d3e",
+        "shore_sand": "#7c8870",
+        "border": "#10b981"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.21,
+        "lowland_max": 0.48,
+        "midland_max": 0.72,
+        "highland_min": 0.78,
+        "cliff_step_delta": 0.20,
+        "step_height_px": 15
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.34,
+        "silt_width_ratio": 0.32,
+        "ferry_crossing_interval_min": 8,
+        "ferry_crossing_interval_max": 12,
+        "pebble_density": 0.30,
+        "bank_color": "#3c4d3e",
+        "shallow_fringe_width": 20
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.20,
+        "plateau_threshold": 0.78,
+        "max_skirt_level": 2,
+        "skirt_height_px": 15,
+        "south_facing_only": true,
+        "shadow_blur": 6,
+        "face_strata_lines": 3
+      },
+      "resource_yield_modifiers": {
+        "wood": 1.15,
+        "iron": 1.05,
+        "stone": 1.15,
+        "grain": 1.15,
+        "gold": 1.00
+      },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["avalon_highland_oak", "avalon_hawthorn_ridge"],
+          "temperate": ["avalon_gnarled_oak", "avalon_ash_copse"],
+          "moist_lowland": ["avalon_mossy_alder", "avalon_willow_brook"]
+        },
+        "iron": {
+          "dry_highland": ["avalon_slate_iron", "avalon_cairn_vein"],
+          "temperate": ["avalon_bog_iron", "avalon_moor_forge"],
+          "moist_lowland": ["avalon_peat_ore", "avalon_valley_iron"]
+        },
+        "stone": {
+          "dry_highland": ["avalon_mossy_slate", "avalon_dolmen_crag"],
+          "temperate": ["avalon_standing_stone", "avalon_quarry_tor"],
+          "moist_lowland": ["avalon_river_slate", "avalon_moss_boulder"]
+        },
+        "grain": {
+          "dry_highland": ["avalon_heather_pasture", "avalon_highland_oats"],
+          "temperate": ["avalon_oat_field", "avalon_sheep_meadow"],
+          "moist_lowland": ["avalon_clover_glen", "avalon_river_pasture"]
+        },
+        "gold": {
+          "dry_highland": ["avalon_druid_vein", "avalon_tor_quartz"],
+          "temperate": ["avalon_fey_lode", "avalon_glen_gold"],
+          "moist_lowland": ["avalon_stream_placer", "avalon_silver_brook"]
+        },
+        "wilds": {
+          "dry_highland": ["avalon_purple_heather", "avalon_bracken_slope"],
+          "temperate": ["avalon_emerald_meadow", "avalon_clover_clearing"],
+          "moist_lowland": ["avalon_misty_fen", "avalon_rush_bank"]
+        }
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "avalon_gnarled_oak",
+          "name": "Gnarled Highland Oak",
+          "weight": 30,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.25],
+          "contactShadow": { "radX": 24, "radY": 10, "offX": 8, "offY": 6, "alpha": 0.36 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#38633e",
+            "secondaryColor": "#4d3826",
+            "accentColor": "#82a874",
+            "shape": "olive_round"
+          }
+        },
+        {
+          "id": "avalon_mossy_slate",
+          "name": "Mossy Slate Outcrop",
+          "weight": 24,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.15],
+          "contactShadow": { "radX": 18, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.34 },
+          "proceduralFallback": {
+            "type": "rock",
+            "primaryColor": "#66746c",
+            "secondaryColor": "#2e3834",
+            "accentColor": "#8ca67c",
+            "shape": "angular_boulder"
+          }
+        },
+        {
+          "id": "avalon_standing_stone",
+          "name": "Moss-Carved Druid Menhir",
+          "weight": 12,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 16, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "monolith",
+            "primaryColor": "#7d887a",
+            "secondaryColor": "#3a463c",
+            "accentColor": "#4ade80",
+            "shape": "standing_stele"
+          }
+        }
+      ]
+    },
+    {
+      "id": "storm_archipelago",
+      "name": "Storm Archipelago",
+      "pantheon": "Kami",
+      "description": "Volcanic basalt islands terraced with misty rice and tea slopes, ancient coastal cedars, and wind-blown cherry blossoms.",
+      "palette": {
+        "ground_base": "#3b4342",
+        "ground_warm": "#4b5250",
+        "ground_highlight": "#6c7872",
+        "ground_shadow": "#23282a",
+        "cliff_face": "#3c3e46",
+        "cliff_rim": "#6c6e78",
+        "cliff_shadow": "#191a20",
+        "river_deep": "#0b1e2c",
+        "river_shallow": "#1f5468",
+        "river_silt": "#353c40",
+        "shore_sand": "#5a5c62",
+        "border": "#f472b6"
+      },
+      "elevation_thresholds": {
+        "water_level": 0.24,
+        "lowland_max": 0.50,
+        "midland_max": 0.72,
+        "highland_min": 0.77,
+        "cliff_step_delta": 0.21,
+        "step_height_px": 16
+      },
+      "river_bank_rules": {
+        "meander_frequency": 0.38,
+        "silt_width_ratio": 0.30,
+        "ferry_crossing_interval_min": 7,
+        "ferry_crossing_interval_max": 11,
+        "pebble_density": 0.36,
+        "bank_color": "#353c40",
+        "shallow_fringe_width": 20
+      },
+      "cliff_skirt_rules": {
+        "min_height_delta": 0.21,
+        "plateau_threshold": 0.77,
+        "max_skirt_level": 2,
+        "skirt_height_px": 16,
+        "south_facing_only": true,
+        "shadow_blur": 7,
+        "face_strata_lines": 4
+      },
+      "resource_yield_modifiers": {
+        "wood": 1.15,
+        "iron": 1.20,
+        "stone": 1.15,
+        "grain": 1.10,
+        "gold": 1.10
+      },
+      "tile_variants": {
+        "wood": {
+          "dry_highland": ["storm_mountain_cedar", "storm_windswept_pine"],
+          "temperate": ["storm_sacred_cedar", "storm_sakura_grove"],
+          "moist_lowland": ["storm_coastal_cedar", "storm_cherry_bank"]
+        },
+        "iron": {
+          "dry_highland": ["storm_volcanic_iron", "storm_basalt_seam"],
+          "temperate": ["storm_black_sand_iron", "storm_tatara_forge"],
+          "moist_lowland": ["storm_estuary_iron", "storm_shore_ore"]
+        },
+        "stone": {
+          "dry_highland": ["storm_basalt_column", "storm_obsidian_crag"],
+          "temperate": ["storm_volcanic_quarry", "storm_dark_basalt"],
+          "moist_lowland": ["storm_sea_basalt", "storm_mossy_lava_rock"]
+        },
+        "grain": {
+          "dry_highland": ["storm_tea_terrace", "storm_highland_tea"],
+          "temperate": ["storm_stepped_rice", "storm_valley_tea"],
+          "moist_lowland": ["storm_coastal_paddy", "storm_estuary_rice"]
+        },
+        "gold": {
+          "dry_highland": ["storm_caldera_gold", "storm_kami_vein"],
+          "temperate": ["storm_basalt_lode", "storm_ridge_gold"],
+          "moist_lowland": ["storm_black_sand_gold", "storm_cove_placer"]
+        },
+        "wilds": {
+          "dry_highland": ["storm_volcanic_scrub", "storm_wind_grass"],
+          "temperate": ["storm_misty_meadow", "storm_petal_clearing"],
+          "moist_lowland": ["storm_reed_cove", "storm_tidal_grass"]
+        }
+      },
+      "weighted_scatter_props": [
+        {
+          "id": "storm_sacred_cedar",
+          "name": "Ancient Island Cedar",
+          "weight": 28,
+          "minQualityTier": "low",
+          "scaleRange": [0.85, 1.25],
+          "contactShadow": { "radX": 20, "radY": 9, "offX": 7, "offY": 5, "alpha": 0.38 },
+          "proceduralFallback": {
+            "type": "tree",
+            "primaryColor": "#2f5246",
+            "secondaryColor": "#3b2c2a",
+            "accentColor": "#f0a8c2",
+            "shape": "conifer_spire"
+          }
+        },
+        {
+          "id": "storm_volcanic_basalt",
+          "name": "Dark Volcanic Basalt Outcrop",
+          "weight": 24,
+          "minQualityTier": "low",
+          "scaleRange": [0.80, 1.15],
+          "contactShadow": { "radX": 18, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.36 },
+          "proceduralFallback": {
+            "type": "rock",
+            "primaryColor": "#484a52",
+            "secondaryColor": "#1f2128",
+            "accentColor": "#7c7e8a",
+            "shape": "angular_boulder"
+          }
+        },
+        {
+          "id": "storm_torii_shrine",
+          "name": "Weathered Stone Kami Shrine",
+          "weight": 10,
+          "minQualityTier": "medium",
+          "scaleRange": [0.85, 1.10],
+          "contactShadow": { "radX": 16, "radY": 8, "offX": 6, "offY": 5, "alpha": 0.40 },
+          "proceduralFallback": {
+            "type": "shrine",
+            "primaryColor": "#a83c3c",
+            "secondaryColor": "#2f323a",
+            "accentColor": "#f472b6",
+            "shape": "standing_stele"
+          }
+        }
+      ]
     }
   ]
 }

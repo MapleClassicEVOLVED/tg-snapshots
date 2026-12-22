@@ -220,5 +220,327 @@
     "sweep_drill_stamina_cost": 15,
     "sweep_drill_exp_multiplier": 1.0,
     "sweep_drill_resource_bonus_hours": 0.5
-  }
+  },
+  "biome_palettes": {
+    "aegean_coast": {
+      "id": "aegean_coast",
+      "name": "Aegean Coast",
+      "pantheon": "Greek",
+      "short_label": "Aegean",
+      "crops_flora": "Golden wheat & olive groves",
+      "trees_canopy": "Cypress & Mediterranean pine",
+      "stone_ore": "Pale marble & limestone",
+      "ground_colors": {
+        "base": "#4d5b42",
+        "warm": "#5a6a4e",
+        "fertile": "#5f7444",
+        "dry_scrub": "#7f7958",
+        "apron_earth": "#9c8a66",
+        "apron_scree": "#c4baa2",
+        "border": "#d4af37"
+      },
+      "canopy_colors": {
+        "primary": "#5a7852",
+        "secondary": "#3e5538",
+        "accent": "#9eb88c",
+        "trunk": "#5c4630",
+        "crop": "#d9b44a",
+        "rock_stone": "#d8d1be",
+        "rock_iron": "#525860",
+        "ore_vein": "#b5692c",
+        "waystone_glow": "#38bdf8"
+      },
+      "canopy_shape": "cypress_spire",
+      "registered_props": {
+        "lv2_wood_mother": "assets/map/aegean_coast/props/lv2_wood_mother_cypress.webp",
+        "lv2_wood_sapling": "assets/map/aegean_coast/props/lv2_wood_sapling_olive.webp",
+        "lv2_food_scatter": "assets/map/aegean_coast/props/lv2_food_wheat_clump.webp",
+        "lv2_stone_mound": "assets/map/aegean_coast/props/lv2_stone_limestone_mound.webp",
+        "lv2_iron_mound": "assets/map/aegean_coast/props/lv2_iron_ore_mound.webp",
+        "lv4_food_node": "assets/map/aegean_coast/props/lv4_food_olive_farmstead.webp",
+        "lv4_wood_node": "assets/map/aegean_coast/props/lv4_wood_lumber_camp.webp",
+        "lv4_stone_node": "assets/map/aegean_coast/props/lv4_stone_marble_quarry.webp",
+        "lv4_iron_node": "assets/map/aegean_coast/props/lv4_iron_smelter_pit.webp",
+        "lv7_developed": "assets/map/aegean_coast/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/aegean_coast/props/lv10_attuned_waystone.webp"
+      }
+    },
+    "frost_fjord": {
+      "id": "frost_fjord",
+      "name": "Frost-Fjord",
+      "pantheon": "Norse",
+      "short_label": "Fjord",
+      "crops_flora": "Hardy barley/oats & pastures",
+      "trees_canopy": "Snow-dusted spruce & pine",
+      "stone_ore": "Dark granite",
+      "ground_colors": {
+        "base": "#344654",
+        "warm": "#445c6e",
+        "fertile": "#425e58",
+        "dry_scrub": "#54626c",
+        "apron_earth": "#5c646c",
+        "apron_scree": "#8fa0ad",
+        "border": "#38bdf8"
+      },
+      "canopy_colors": {
+        "primary": "#2d4c46",
+        "secondary": "#1d332f",
+        "accent": "#c8dce6",
+        "trunk": "#3c2f26",
+        "crop": "#c2a866",
+        "rock_stone": "#525e68",
+        "rock_iron": "#363e47",
+        "ore_vein": "#7aa2b8",
+        "waystone_glow": "#7dd3fc"
+      },
+      "canopy_shape": "conifer_spire",
+      "registered_props": {}
+    },
+    "nile_basin": {
+      "id": "nile_basin",
+      "name": "Nile Basin",
+      "pantheon": "Egyptian",
+      "short_label": "Nile",
+      "crops_flora": "Floodplain grain, flax & date palms",
+      "trees_canopy": "Riverbank date palms & acacia",
+      "stone_ore": "Warm sandstone & gold-veined rock",
+      "ground_colors": {
+        "base": "#7a5e35",
+        "warm": "#8e6e3e",
+        "fertile": "#5e7840",
+        "dry_scrub": "#a8864c",
+        "apron_earth": "#9c7a48",
+        "apron_scree": "#d4b57a",
+        "border": "#f59e0b"
+      },
+      "canopy_colors": {
+        "primary": "#4f753c",
+        "secondary": "#375228",
+        "accent": "#8bb05c",
+        "trunk": "#6e4e2e",
+        "crop": "#e6c15c",
+        "rock_stone": "#c89f62",
+        "rock_iron": "#6b5038",
+        "ore_vein": "#eab308",
+        "waystone_glow": "#fbbf24"
+      },
+      "canopy_shape": "palm_fronds",
+      "registered_props": {}
+    },
+    "jade_riverlands": {
+      "id": "jade_riverlands",
+      "name": "Jade Riverlands",
+      "pantheon": "Huaxia",
+      "short_label": "Jade",
+      "crops_flora": "Terraced rice paddies",
+      "trees_canopy": "Bamboo & willow groves",
+      "stone_ore": "Misty limestone & jade",
+      "ground_colors": {
+        "base": "#2e4e3e",
+        "warm": "#3c6450",
+        "fertile": "#3b7054",
+        "dry_scrub": "#4d6654",
+        "apron_earth": "#4e6456",
+        "apron_scree": "#84a494",
+        "border": "#34d399"
+      },
+      "canopy_colors": {
+        "primary": "#2f6e52",
+        "secondary": "#1d4a36",
+        "accent": "#76c89d",
+        "trunk": "#3c543c",
+        "crop": "#90be58",
+        "rock_stone": "#6e8e80",
+        "rock_iron": "#3d4f4a",
+        "ore_vein": "#34d399",
+        "waystone_glow": "#34d399"
+      },
+      "canopy_shape": "bamboo_cluster",
+      "registered_props": {}
+    },
+    "avalon_highlands": {
+      "id": "avalon_highlands",
+      "name": "Avalon Highlands",
+      "pantheon": "Celtic",
+      "short_label": "Avalon",
+      "crops_flora": "Oats, heather & sheep pastures",
+      "trees_canopy": "Gnarled oaks",
+      "stone_ore": "Mossy slate",
+      "ground_colors": {
+        "base": "#2f523a",
+        "warm": "#3d6648",
+        "fertile": "#3b6b45",
+        "dry_scrub": "#586048",
+        "apron_earth": "#5c604a",
+        "apron_scree": "#7d887a",
+        "border": "#10b981"
+      },
+      "canopy_colors": {
+        "primary": "#38633e",
+        "secondary": "#244228",
+        "accent": "#82a874",
+        "trunk": "#4d3826",
+        "crop": "#c2a55e",
+        "rock_stone": "#66746c",
+        "rock_iron": "#424a4c",
+        "ore_vein": "#8ca67c",
+        "waystone_glow": "#4ade80"
+      },
+      "canopy_shape": "gnarled_oak",
+      "registered_props": {}
+    },
+    "storm_archipelago": {
+      "id": "storm_archipelago",
+      "name": "Storm Archipelago",
+      "pantheon": "Kami",
+      "short_label": "Storm",
+      "crops_flora": "Terraced rice & tea slopes",
+      "trees_canopy": "Cedar & cherry trees",
+      "stone_ore": "Dark volcanic basalt",
+      "ground_colors": {
+        "base": "#3b4342",
+        "warm": "#4b5250",
+        "fertile": "#44634c",
+        "dry_scrub": "#56504e",
+        "apron_earth": "#4e4a48",
+        "apron_scree": "#6a686e",
+        "border": "#f472b6"
+      },
+      "canopy_colors": {
+        "primary": "#2f5246",
+        "secondary": "#1e3630",
+        "accent": "#f0a8c2",
+        "trunk": "#3b2c2a",
+        "crop": "#8ab864",
+        "rock_stone": "#484a52",
+        "rock_iron": "#2f323a",
+        "ore_vein": "#f472b6",
+        "waystone_glow": "#f472b6"
+      },
+      "canopy_shape": "cedar_sakura",
+      "registered_props": {}
+    }
+  },
+  "modular_tile_tiers": [
+    {
+      "level": 1,
+      "archetype": "wild_ground",
+      "label": "Lv. 1 Wild Hillshaded Ground",
+      "structures_allowed": false,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [0, 0],
+      "stone_iron_mound_range": [0, 0],
+      "mother_tree_count": [0, 0],
+      "clearing_ratio": 0.85,
+      "description": "Wild hillshaded ground with subtle biome grass/scrub only and zero structures."
+    },
+    {
+      "level": 2,
+      "archetype": "natural_scatter",
+      "label": "Lv. 2 Natural Ecological Scatter",
+      "structures_allowed": false,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [3, 6],
+      "stone_iron_mound_range": [2, 4],
+      "mother_tree_count": [1, 2],
+      "clearing_ratio": 0.45,
+      "description": "2-archetype natural scatter: Wood/Food 3-6 trees anchored by 1-2 Mother-Trees with open clearings; Stone/Iron 2-4 low rocky mounds with feathered aprons; zero structures."
+    },
+    {
+      "level": 3,
+      "archetype": "rural_node",
+      "label": "Lv. 3 Frontier Rural Node",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [5, 8],
+      "stone_iron_mound_range": [2, 4],
+      "mother_tree_count": [1, 2],
+      "clearing_ratio": 0.35,
+      "description": "4-path rural node (Food/Wood/Stone/Iron) with early rustic workstead."
+    },
+    {
+      "level": 4,
+      "archetype": "rural_node",
+      "label": "Lv. 4 Established Rural Node",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [6, 10],
+      "stone_iron_mound_range": [3, 5],
+      "mother_tree_count": [1, 2],
+      "clearing_ratio": 0.30,
+      "description": "4-path rural node with active farmstead, logging camp, quarry, or smelter."
+    },
+    {
+      "level": 5,
+      "archetype": "rural_node",
+      "label": "Lv. 5 Prosperous Rural Node",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [8, 12],
+      "stone_iron_mound_range": [3, 5],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.25,
+      "description": "Peak rural 4-path node with full timber/masonry outbuildings and supply carts."
+    },
+    {
+      "level": 6,
+      "archetype": "developed_complex",
+      "label": "Lv. 6 Developed Estate Complex",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [8, 12],
+      "stone_iron_mound_range": [3, 5],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.22,
+      "description": "Developed mini-complex with courtyard apron, colonnaded workhalls, and flanking biome flora."
+    },
+    {
+      "level": 7,
+      "archetype": "developed_complex",
+      "label": "Lv. 7 Grand Regional Works",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [9, 13],
+      "stone_iron_mound_range": [3, 6],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.20,
+      "description": "Multi-building developed regional compound with stone terraces and banners."
+    },
+    {
+      "level": 8,
+      "archetype": "developed_complex",
+      "label": "Lv. 8 Sovereign Domain Complex",
+      "structures_allowed": true,
+      "has_attuned_waystone": false,
+      "wood_food_tree_range": [10, 14],
+      "stone_iron_mound_range": [4, 6],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.18,
+      "description": "Fortified developed mini-complex marking high-yield heartland resource estates."
+    },
+    {
+      "level": 9,
+      "archetype": "mythic_complex",
+      "label": "Lv. 9 Imperial Waystone Complex",
+      "structures_allowed": true,
+      "has_attuned_waystone": true,
+      "wood_food_tree_range": [8, 12],
+      "stone_iron_mound_range": [4, 6],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.20,
+      "description": "Imperial/mythic complex crowned with a glowing Attuned Waystone spire."
+    },
+    {
+      "level": 10,
+      "archetype": "mythic_complex",
+      "label": "Lv. 10 Apex Attuned Waystone Sanctuary",
+      "structures_allowed": true,
+      "has_attuned_waystone": true,
+      "wood_food_tree_range": [8, 12],
+      "stone_iron_mound_range": [4, 6],
+      "mother_tree_count": [2, 2],
+      "clearing_ratio": 0.22,
+      "description": "Apex mythic complex crowned with a radiant levitating Attuned Waystone centerpiece."
+    }
+  ]
 }
