@@ -554,5 +554,99 @@
     "time_multiplier": 1.75,
     "effect_per_level": "+6% faster God Stamina recovery for squads stationed in this Sub-City",
     "max_level_perk": "+35% faster Stamina recovery and -20% Heavy Injury lockout duration for stationed Gods"
+  },
+  {
+    "id": "forward_fortress",
+    "name": "Forward Fortress",
+    "category": "field_structure",
+    "footprint": "1x1",
+    "max_level": 3,
+    "prerequisites": [],
+    "base_cost": {
+      "wood": 2500,
+      "iron": 2500,
+      "stone": 3500,
+      "grain": 1500
+    },
+    "order_cost": 5,
+    "upgrade_order_cost": 1,
+    "cost_multiplier": 1.6,
+    "base_build_seconds": 10800,
+    "outside_county_build_seconds": 16200,
+    "time_multiplier": 1.35,
+    "demolish_seconds": 3600,
+    "demolish_refund_ratio": 0,
+    "vision_radius": 3,
+    "base_durability": 600,
+    "durability_per_level": 250,
+    "squad_slots_by_level": [3, 4, 5],
+    "frontline_draft_cost_per_100": {
+      "wood": 100,
+      "iron": 100,
+      "grain": 120,
+      "gold": 40
+    },
+    "astral_brazier_enabled": true,
+    "effect_per_level": "+1 Squad Slot (3-5), +250 Durability, 3-tile Vision Radius, Supply-Range Reset, and Lit Astral Brazier recall anchor",
+    "max_level_perk": "5 Squad Slots, Frontline Coin Drafting, and Lit Astral Brazier Retreat Anchor"
+  },
+  {
+    "id": "sub_city",
+    "name": "Provincial Sub-City",
+    "category": "field_structure",
+    "footprint": "3x3",
+    "max_level": 5,
+    "prerequisites": [],
+    "fame_required": 6000,
+    "order_cost": 0,
+    "max_orders_bonus": 5,
+    "isolated_barracks": true,
+    "base_cost": {
+      "wood": 8000,
+      "iron": 8000,
+      "stone": 10000,
+      "grain": 6000
+    },
+    "cost_multiplier": 1.75,
+    "base_build_seconds": 14400,
+    "time_multiplier": 1.5,
+    "barracks_defaults": {
+      "initial_troops": 1500,
+      "max_troops": 6000,
+      "conscription_cost_per_100": {
+        "wood": 100,
+        "iron": 100,
+        "grain": 120,
+        "gold": 30
+      }
+    },
+    "center_tile_bonus_unlocks": {
+      "6": {
+        "building_id": "mint_bank",
+        "type": "bank",
+        "name": "Mint & Royal Bank",
+        "coin_yield_bonus_pct_per_lv": 12
+      },
+      "7": {
+        "building_id": "grand_foundry",
+        "type": "workshop",
+        "name": "Grand Foundry",
+        "resource_yield_bonus_pct": 15
+      },
+      "8": {
+        "building_id": "astral_watchtower",
+        "type": "watchtower",
+        "name": "Astral Watchtower",
+        "warning_minutes": 20
+      },
+      "9": {
+        "building_id": "heros_sanctum",
+        "type": "tavern",
+        "name": "Hero's Sanctum",
+        "stamina_regen_bonus_pct": 35
+      }
+    },
+    "effect_per_level": "+5 Max Orders Cap, isolated 3x3 Barracks & Conscription Queue, and Lv. 6-9 Center-Tile Bonus Facility",
+    "max_level_perk": "Unlocks full Lv. 5 Sub-City Bonus Facility and +5 permanent Max Orders Cap"
   }
 ]

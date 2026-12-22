@@ -158,8 +158,16 @@
       "garrison_troops": 0,
       "durability": 600,
       "fame_reward": 0,
-      "capture_bonus": "Resets Distance Fatigue launch distance to 1, stores up to 5 squads, and reveals a 3-tile Vision Radius",
-      "description": "Player-built 1x1 frontline supply hub costing 5 Decrees (3h build inside alliance county, 4.5h outside)."
+      "order_cost": 5,
+      "upgrade_order_cost": 1,
+      "build_seconds_allied_county": 10800,
+      "build_seconds_outside_county": 16200,
+      "demolish_seconds": 3600,
+      "vision_radius": 3,
+      "squad_slots_min": 3,
+      "squad_slots_max": 5,
+      "capture_bonus": "Resets Distance Fatigue launch distance to 1, stores 3-5 squads, reveals a 3-tile Vision Radius, and anchors Astral Brazier recalls",
+      "description": "Player-built 1x1 frontline supply hub costing 5 Orders (3h build inside allied county, 4.5h outside)."
     },
     {
       "id": "npc_city",
@@ -190,5 +198,27 @@
     "perimeter_tiles": 5,
     "sanctuary_warden_fortitude_bonus": 0.35,
     "min_nobility_rank_subjugation": 3
+  },
+  "order_economy": {
+    "base_max_orders": 5,
+    "regen_per_hour": 1,
+    "sub_city_max_orders_bonus": 5,
+    "normal_march_order_cost": 0,
+    "fortress_build_order_cost": 5,
+    "fortress_upgrade_order_cost": 1,
+    "sweep_drill_order_cost": 3,
+    "march_stamina_per_immortal": 15
+  },
+  "legion_orders": {
+    "march_speed_numerator": 3600,
+    "transfer_speed_numerator": 1800,
+    "transfer_speed_multiplier": 2,
+    "garrison_radius": 1,
+    "garrison_interception_policy": "last_in_first_out",
+    "recall_astral_beam_ms": 1800,
+    "sweep_drill_order_cost": 3,
+    "sweep_drill_stamina_cost": 15,
+    "sweep_drill_exp_multiplier": 1.0,
+    "sweep_drill_resource_bonus_hours": 0.5
   }
 }
