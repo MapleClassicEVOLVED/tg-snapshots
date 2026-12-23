@@ -1,10 +1,14 @@
 {
-  "timestampUtc": "2026-12-22T03:32:08.277Z",
+  "timestampUtc": "2026-12-23T04:01:12.678Z",
   "viewport": {
     "width": 1440,
     "height": 900
   },
-  "consoleErrors": [],
+  "consoleErrors": [
+    "",
+    "",
+    "PixiJS Error: Could not initialize shader."
+  ],
   "pageErrors": [],
   "hud": {
     "player": {
@@ -39,9 +43,9 @@
   "telemetry": {
     "canvasCount": 1,
     "canvasSize": "1440x900",
-    "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002544) Direct3D11 vs_5_0 ps_5_0, D3D11)",
-    "fpsEstimate": 62,
-    "jsHeapUsedMB": 61.1,
+    "webglRenderer": null,
+    "fpsEstimate": 61,
+    "jsHeapUsedMB": 56.8,
     "exposedTelemetry": null
   }
 }
