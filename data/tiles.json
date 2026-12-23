@@ -206,6 +206,7 @@
     "normal_march_order_cost": 0,
     "fortress_build_order_cost": 5,
     "fortress_upgrade_order_cost": 1,
+    "resource_sweep_order_cost": 1,
     "sweep_drill_order_cost": 3,
     "march_stamina_per_immortal": 15
   },
@@ -216,6 +217,9 @@
     "garrison_radius": 1,
     "garrison_interception_policy": "last_in_first_out",
     "recall_astral_beam_ms": 1800,
+    "resource_sweep_order_cost": 1,
+    "resource_sweep_stamina_cost": 0,
+    "resource_sweep_yield_hours": 2.0,
     "sweep_drill_order_cost": 3,
     "sweep_drill_stamina_cost": 15,
     "sweep_drill_exp_multiplier": 1.0,
