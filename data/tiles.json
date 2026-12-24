@@ -304,7 +304,14 @@
         "lv2_wood_mother": "assets/map/frost_fjord/props/lv2_wood_mother_spruce.webp",
         "lv2_wood_sapling": "assets/map/frost_fjord/props/lv2_wood_sapling_pine.webp",
         "lv2_stone_mound": "assets/map/frost_fjord/props/lv2_stone_granite_mound.webp",
-        "lv2_iron_mound": "assets/map/frost_fjord/props/lv2_iron_ore_mound.webp"
+        "lv2_iron_mound": "assets/map/frost_fjord/props/lv2_iron_ore_mound.webp",
+        "lv2_food_scatter": "assets/map/frost_fjord/props/lv2_food_barley_clump.webp",
+        "lv4_food_node": "assets/map/frost_fjord/props/lv4_food_longhouse_farm.webp",
+        "lv4_wood_node": "assets/map/frost_fjord/props/lv4_wood_lumber_camp.webp",
+        "lv4_stone_node": "assets/map/frost_fjord/props/lv4_stone_granite_quarry.webp",
+        "lv4_iron_node": "assets/map/frost_fjord/props/lv4_iron_forge_pit.webp",
+        "lv7_developed": "assets/map/frost_fjord/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/frost_fjord/props/lv10_attuned_waystone.webp"
       },
       "cc0_ground_webp": "assets/map/cc0-ground/frost_fjord_ground.webp",
       "cc0_micro_webp": "assets/map/cc0-ground/frost_fjord_micro.webp"
@@ -342,7 +349,14 @@
         "lv2_wood_mother": "assets/map/nile_basin/props/lv2_wood_mother_palm.webp",
         "lv2_wood_sapling": "assets/map/nile_basin/props/lv2_wood_sapling_acacia.webp",
         "lv2_stone_mound": "assets/map/nile_basin/props/lv2_stone_sandstone_mound.webp",
-        "lv2_iron_mound": "assets/map/nile_basin/props/lv2_iron_ore_mound.webp"
+        "lv2_iron_mound": "assets/map/nile_basin/props/lv2_iron_ore_mound.webp",
+        "lv2_food_scatter": "assets/map/nile_basin/props/lv2_food_flax_clump.webp",
+        "lv4_food_node": "assets/map/nile_basin/props/lv4_food_granary_farm.webp",
+        "lv4_wood_node": "assets/map/nile_basin/props/lv4_wood_palm_camp.webp",
+        "lv4_stone_node": "assets/map/nile_basin/props/lv4_stone_sandstone_quarry.webp",
+        "lv4_iron_node": "assets/map/nile_basin/props/lv4_iron_smelter_pit.webp",
+        "lv7_developed": "assets/map/nile_basin/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/nile_basin/props/lv10_attuned_waystone.webp"
       },
       "cc0_ground_webp": "assets/map/cc0-ground/nile_basin_ground.webp",
       "cc0_micro_webp": "assets/map/cc0-ground/nile_basin_micro.webp"
@@ -380,7 +394,14 @@
         "lv2_wood_mother": "assets/map/jade_riverlands/props/lv2_wood_mother_bamboo.webp",
         "lv2_wood_sapling": "assets/map/jade_riverlands/props/lv2_wood_sapling_willow.webp",
         "lv2_stone_mound": "assets/map/jade_riverlands/props/lv2_stone_jade_mound.webp",
-        "lv2_iron_mound": "assets/map/jade_riverlands/props/lv2_iron_ore_mound.webp"
+        "lv2_iron_mound": "assets/map/jade_riverlands/props/lv2_iron_ore_mound.webp",
+        "lv2_food_scatter": "assets/map/jade_riverlands/props/lv2_food_rice_clump.webp",
+        "lv4_food_node": "assets/map/jade_riverlands/props/lv4_food_rice_farmstead.webp",
+        "lv4_wood_node": "assets/map/jade_riverlands/props/lv4_wood_bamboo_camp.webp",
+        "lv4_stone_node": "assets/map/jade_riverlands/props/lv4_stone_jade_quarry.webp",
+        "lv4_iron_node": "assets/map/jade_riverlands/props/lv4_iron_smelter_pit.webp",
+        "lv7_developed": "assets/map/jade_riverlands/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/jade_riverlands/props/lv10_attuned_waystone.webp"
       },
       "cc0_ground_webp": "assets/map/cc0-ground/jade_riverlands_ground.webp",
       "cc0_micro_webp": "assets/map/cc0-ground/jade_riverlands_micro.webp"
@@ -418,7 +439,14 @@
         "lv2_wood_mother": "assets/map/avalon_highlands/props/lv2_wood_mother_oak.webp",
         "lv2_wood_sapling": "assets/map/avalon_highlands/props/lv2_wood_sapling_birch.webp",
         "lv2_stone_mound": "assets/map/avalon_highlands/props/lv2_stone_slate_mound.webp",
-        "lv2_iron_mound": "assets/map/avalon_highlands/props/lv2_iron_ore_mound.webp"
+        "lv2_iron_mound": "assets/map/avalon_highlands/props/lv2_iron_ore_mound.webp",
+        "lv2_food_scatter": "assets/map/avalon_highlands/props/lv2_food_heather_clump.webp",
+        "lv4_food_node": "assets/map/avalon_highlands/props/lv4_food_pasture_farmstead.webp",
+        "lv4_wood_node": "assets/map/avalon_highlands/props/lv4_wood_oak_camp.webp",
+        "lv4_stone_node": "assets/map/avalon_highlands/props/lv4_stone_slate_quarry.webp",
+        "lv4_iron_node": "assets/map/avalon_highlands/props/lv4_iron_smelter_pit.webp",
+        "lv7_developed": "assets/map/avalon_highlands/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/avalon_highlands/props/lv10_attuned_waystone.webp"
       },
       "cc0_ground_webp": "assets/map/cc0-ground/avalon_highlands_ground.webp",
       "cc0_micro_webp": "assets/map/cc0-ground/avalon_highlands_micro.webp"
@@ -456,7 +484,14 @@
         "lv2_wood_mother": "assets/map/storm_archipelago/props/lv2_wood_mother_cedar.webp",
         "lv2_wood_sapling": "assets/map/storm_archipelago/props/lv2_wood_sapling_sakura.webp",
         "lv2_stone_mound": "assets/map/storm_archipelago/props/lv2_stone_basalt_mound.webp",
-        "lv2_iron_mound": "assets/map/storm_archipelago/props/lv2_iron_ore_mound.webp"
+        "lv2_iron_mound": "assets/map/storm_archipelago/props/lv2_iron_ore_mound.webp",
+        "lv2_food_scatter": "assets/map/storm_archipelago/props/lv2_food_tea_clump.webp",
+        "lv4_food_node": "assets/map/storm_archipelago/props/lv4_food_tea_farmstead.webp",
+        "lv4_wood_node": "assets/map/storm_archipelago/props/lv4_wood_cedar_camp.webp",
+        "lv4_stone_node": "assets/map/storm_archipelago/props/lv4_stone_basalt_quarry.webp",
+        "lv4_iron_node": "assets/map/storm_archipelago/props/lv4_iron_smelter_pit.webp",
+        "lv7_developed": "assets/map/storm_archipelago/props/lv7_estate_works.webp",
+        "lv10_waystone": "assets/map/storm_archipelago/props/lv10_attuned_waystone.webp"
       },
       "cc0_ground_webp": "assets/map/cc0-ground/storm_archipelago_ground.webp",
       "cc0_micro_webp": "assets/map/cc0-ground/storm_archipelago_micro.webp"
