@@ -1,5 +1,5 @@
 {
-  "timestampUtc": "2026-12-24T10:53:56.087Z",
+  "timestampUtc": "2026-12-24T14:02:45.312Z",
   "viewport": {
     "width": 1440,
     "height": 900
@@ -39,8 +39,8 @@
   "telemetry": {
     "canvasCount": 1,
     "canvasSize": "1440x900",
-    "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002544) Direct3D11 vs_5_0 ps_5_0, D3D11)",
-    "fpsEstimate": 61,
+    "webglRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "fpsEstimate": 54,
     "jsHeapUsedMB": 56.9,
     "exposedTelemetry": null
   }
