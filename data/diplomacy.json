@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "alliance": {
+    "max_members": 50,
+    "name_min_length": 3,
+    "name_max_length": 32,
+    "tag_min_length": 2,
+    "tag_max_length": 5,
+    "max_pending_invites": 25
+  },
+  "roles": [
+    {
+      "id": "Leader",
+      "rank": 3,
+      "permissions": {
+        "can_invite": true,
+        "can_kick_member": true,
+        "can_kick_officer": true,
+        "can_change_roles": true,
+        "can_set_diplomacy": true,
+        "can_call_rally": true,
+        "can_disband": true
+      }
+    },
+    {
+      "id": "Officer",
+      "rank": 2,
+      "permissions": {
+        "can_invite": true,
+        "can_kick_member": true,
+        "can_kick_officer": false,
+        "can_change_roles": false,
+        "can_set_diplomacy": true,
+        "can_call_rally": true,
+        "can_disband": false
+      }
+    },
+    {
+      "id": "Member",
+      "rank": 1,
+      "permissions": {
+        "can_invite": false,
+        "can_kick_member": false,
+        "can_kick_officer": false,
+        "can_change_roles": false,
+        "can_set_diplomacy": false,
+        "can_call_rally": false,
+        "can_disband": false
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "Ally",
+      "enables_allied_paving": true,
+      "blocks_friendly_attack": true,
+      "shares_allied_rallies": true,
+      "one_way_override": false,
+      "priority": 2,
+      "border_color_hex": "#10b981"
+    },
+    {
+      "id": "NAP",
+      "enables_allied_paving": false,
+      "blocks_friendly_attack": true,
+      "shares_allied_rallies": false,
+      "one_way_override": false,
+      "priority": 1,
+      "border_color_hex": "#f59e0b"
+    },
+    {
+      "id": "Hostile",
+      "enables_allied_paving": false,
+      "blocks_friendly_attack": false,
+      "shares_allied_rallies": false,
+      "one_way_override": true,
+      "priority": 3,
+      "border_color_hex": "#ef4444"
+    },
+    {
+      "id": "Neutral",
+      "enables_allied_paving": false,
+      "blocks_friendly_attack": false,
+      "shares_allied_rallies": false,
+      "one_way_override": false,
+      "priority": 0,
+      "border_color_hex": "#94a3b8"
+    }
+  ],
+  "paving": {
+    "adjacency_mode": "8-way",
+    "allow_ally_bridging": true,
+    "exclude_obstacles": ["water", "mountain"],
+    "respect_capture_truce": true
+  },
+  "rally": {
+    "default_duration_sec": 300,
+    "min_duration_sec": 30,
+    "max_duration_sec": 3600,
+    "max_label_length": 48,
+    "min_join_troops": 100,
+    "default_join_troops": 7500,
+    "expiry_grace_ms": 30000,
+    "allow_paid_speedup": false
+  },
+  "chat": {
+    "channels": ["world", "alliance"],
+    "history_ring_buffer_limit": 100,
+    "max_message_length": 280,
+    "rate_limit_max_messages": 5,
+    "rate_limit_window_ms": 10000,
+    "duplicate_cooldown_ms": 5000,
+    "min_retry_after_ms": 250,
+    "strip_external_urls": true,
+    "timestamp_timezone": "GMT"
+  }
+}
